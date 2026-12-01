@@ -540,18 +540,6 @@
     "newsletter": "design",
     "date": "2026-12-01",
     "section": "News & Trends",
-    "title": "X's Photo Editor Gains New Tools, Now at Par with Basic Photo Editors",
-    "url": "https://www.digitaltrends.com/social-media/xs-photo-editor-gains-new-tools-at-par-with-basic-photo-editors/?utm_source=tldrdesign",
-    "summary": "X's mobile app has added a slew of photo editing tools that put it on par with basic editors like Snapseed and Photoshop Express. An Adjust panel offers Lux, Brightness, Contrast, Saturation, and Warmth, alongside preset filters, Instagram-like caption styles, an eyedropper and selective blur. The update signals a push to make X a central hub for content creation.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://digitaltrends.com/social-media/xs-photo-editor-gains-new-tools-at-par-with-basic-photo-editors"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-01",
-    "section": "News & Trends",
     "title": "Google Home could give its Favorites section a makeover with animated device icons",
     "url": "https://www.androidauthority.com/google-home-favorites-tiles-redesign-gemini-shortcuts-3741217/?utm_source=tldrdesign",
     "summary": "Google is developing a visual refresh of the Google Home app's Favorites section, featuring rounded device and automation tiles with animated icons for select devices. A new Gemini shortcut within the Home and Away switcher could help users troubleshoot unexpected changes in their home's presence status. Google is also experimenting with a swipe-down gesture that launches Ask Home, making the AI assistant easier to access when using a phone one-handed.",
@@ -559,6 +547,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://androidauthority.com/google-home-favorites-tiles-redesign-gemini-shortcuts-3741217"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-01",
+    "section": "News & Trends",
+    "title": "X's Photo Editor Gains New Tools, Now at Par with Basic Photo Editors",
+    "url": "https://www.digitaltrends.com/social-media/xs-photo-editor-gains-new-tools-at-par-with-basic-photo-editors/?utm_source=tldrdesign",
+    "summary": "X's mobile app has added a slew of photo editing tools that put it on par with basic editors like Snapseed and Photoshop Express. An Adjust panel offers Lux, Brightness, Contrast, Saturation, and Warmth, alongside preset filters, Instagram-like caption styles, an eyedropper and selective blur. The update signals a push to make X a central hub for content creation.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://digitaltrends.com/social-media/xs-photo-editor-gains-new-tools-at-par-with-basic-photo-editors"
    },
    {
     "newsletter": "design",
@@ -928,18 +928,6 @@
     "newsletter": "founders",
     "date": "2026-12-01",
     "section": "Strategies & Tactics",
-    "title": "The impact of blocking AI training bots",
-    "url": "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training?utm_source=tldrfounders",
-    "summary": "Sites that block AI training bots sit out of their training runs. Recent data indicates that blocking AI training hurts AI visibility. B2B companies have more to lose than to win when blocking, because brand visibility matters so much more for a vertical with long sales cycles. The training periods now present an opportunity that looks quite similar to SEO patterns of 2 decades ago.",
-    "read_minutes": 12,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://growth-memo.com/p/the-impact-of-blocking-ai-training"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-01",
-    "section": "Strategies & Tactics",
     "title": "I Gave AI the Most Boring Job in Content Marketing",
     "url": "https://inatoncheva.substack.com/p/i-gave-ai-the-most-boring-job-in?utm_source=tldrfounders",
     "summary": "A marketing operator's AI agent now refreshes old articles one at a time, each paired with its target search query. It can finish a run without making any edits at all. It works from a shared GitHub folder that stores editing rules and approved sources. Humans still review major rewrites and sign off on final publication. A WordPress skill then fills the page builder fields and verifies the live page.",
@@ -947,6 +935,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://inatoncheva.substack.com/p/i-gave-ai-the-most-boring-job-in"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-01",
+    "section": "Strategies & Tactics",
+    "title": "The impact of blocking AI training bots",
+    "url": "https://www.growth-memo.com/p/the-impact-of-blocking-ai-training?utm_source=tldrfounders",
+    "summary": "Sites that block AI training bots sit out of their training runs. Recent data indicates that blocking AI training hurts AI visibility. B2B companies have more to lose than to win when blocking, because brand visibility matters so much more for a vertical with long sales cycles. The training periods now present an opportunity that looks quite similar to SEO patterns of 2 decades ago.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://growth-memo.com/p/the-impact-of-blocking-ai-training"
    },
    {
     "newsletter": "founders",
@@ -976,6 +976,18 @@
     "newsletter": "founders",
     "date": "2026-12-01",
     "section": "Miscellaneous",
+    "title": "What Happens When Everyone in Your Company Can Ship Code?",
+    "url": "https://x.com/asheshjain399/status/2126692684547125332?utm_source=tldrfounders",
+    "summary": "Someone in finance at Coram AI built their own finance app. Product designers and product managers at the camera security company ship code to production. Engineers spend much of their time building the safeguards and tests that let everyone else ship. Almost nobody has direct access to customer data now that more people ship. A Slack bot holds everything known about every customer and deal, so anyone can ask why a deal was lost and get an answer in about 30 seconds.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://x.com/asheshjain399/status/2126692684547125332"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-01",
+    "section": "Miscellaneous",
     "title": "Mo Money, Mo Problems. Why For Early Startups, Code, Culture and Customers are More Important Than Capital",
     "url": "https://hunterwalk.com/2026/11/28/mo-money-mo-problems-why-for-early-startups-code-culture-and-customers-are-more-important-than-capital/?utm_source=tldrfounders",
     "summary": "Homebrew's Hunter Walk argues for \"scarcity during experimentation and abundance during scaling,\" because early cash often papers over problems better solved with code, culture, and customers. Tight budgets force founders to define a real minimum viable product and to build culture for the first 20 hires on ownership and mission. In exchange, he says, investors should write non-punitive second checks before a Series A when a company needs more time.",
@@ -995,18 +1007,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://tldr.tech/community/t/what-are-some-use-cases-for-muse-or-other-personal-agents-that-you-use"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-01",
-    "section": "Miscellaneous",
-    "title": "What Happens When Everyone in Your Company Can Ship Code?",
-    "url": "https://x.com/asheshjain399/status/2126692684547125332?utm_source=tldrfounders",
-    "summary": "Someone in finance at Coram AI built their own finance app. Product designers and product managers at the camera security company ship code to production. Engineers spend much of their time building the safeguards and tests that let everyone else ship. Almost nobody has direct access to customer data now that more people ship. A Slack bot holds everything known about every customer and deal, so anyone can ask why a deal was lost and get an answer in about 30 seconds.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://x.com/asheshjain399/status/2126692684547125332"
    },
    {
     "newsletter": "founders",
@@ -1074,18 +1074,6 @@
     "newsletter": "crypto",
     "date": "2026-12-01",
     "section": "Markets & Business",
-    "title": "Justin Sun Accuses WLFI of Investor Fraud, USD1 Depegs",
-    "url": "https://threadreaderapp.com/thread/2126582764484899327.html?utm_source=tldrcrypto",
-    "summary": "Justin Sun accused Trump's family crypto project World Liberty Financial of investor fraud, calling for exchanges to delist $WLFI and USD1 while alleging team members were deleting social media posts to conceal evidence. The token fell 45% on November 28 and USD1 depegged from the dollar. Binance auto-closed perpetual futures positions on both sides of WLFI markets via its auto-deleveraging mechanism, with affected users reporting that profitable positions settled as losses upon closure. WLFI acknowledged the closures but disclaimed any control over Binance's position management, directing affected users to Binance support while Sun's fraud allegations went unaddressed by the team.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2126582764484899327.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-01",
-    "section": "Markets & Business",
     "title": "CFTC nominees clear Senate Agriculture Committee 23-0",
     "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148?utm_source=tldrcrypto",
     "summary": "The Senate Agriculture Committee voted 23-0 on Monday to send two CFTC nominees to the full Senate: Democrat Matthew Rowland and Republican Nathan Anonick. Chair Michael Selig is currently the agency's only commissioner. Lawmakers have focused on how the CFTC will oversee prediction markets. The agency says event contracts are swaps under its jurisdiction, while states and tribal groups call them illegal gambling, and the dispute could reach the Supreme Court.",
@@ -1097,14 +1085,14 @@
    {
     "newsletter": "crypto",
     "date": "2026-12-01",
-    "section": "Innovation & Launches",
-    "title": "Anthropic's upcoming cryptanalysis result doesn't affect BTC/ETH",
-    "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079?utm_source=tldrcrypto",
-    "summary": "Nadim Kobeissi said he has a copy of cryptanalytic research Anthropic plans to publish this week. Kobeissi ruled out RSA as the target and said the result doesn't affect Bitcoin or Ethereum \"as they are deployed today.\" Researcher Michael Debono posted a suspected paper title about quantum algorithms for certain lattice structures, and its hash matches one Kobeissi shared. Separately, a new 21-member Cryptography Incident Review Group that includes Dan Boneh and Matthew Green launched to advise on disclosing cryptographic breaks.",
-    "read_minutes": 3,
+    "section": "Markets & Business",
+    "title": "Justin Sun Accuses WLFI of Investor Fraud, USD1 Depegs",
+    "url": "https://threadreaderapp.com/thread/2126582764484899327.html?utm_source=tldrcrypto",
+    "summary": "Justin Sun accused Trump's family crypto project World Liberty Financial of investor fraud, calling for exchanges to delist $WLFI and USD1 while alleging team members were deleting social media posts to conceal evidence. The token fell 45% on November 28 and USD1 depegged from the dollar. Binance auto-closed perpetual futures positions on both sides of WLFI markets via its auto-deleveraging mechanism, with affected users reporting that profitable positions settled as losses upon closure. WLFI acknowledged the closures but disclaimed any control over Binance's position management, directing affected users to Binance support while Sun's fraud allegations went unaddressed by the team.",
+    "read_minutes": 2,
     "kind": null,
     "sponsored": false,
-    "key": "https://theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079"
+    "key": "https://threadreaderapp.com/thread/2126582764484899327.html"
    },
    {
     "newsletter": "crypto",
@@ -1117,6 +1105,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2127538548119339339.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-01",
+    "section": "Innovation & Launches",
+    "title": "Anthropic's upcoming cryptanalysis result doesn't affect BTC/ETH",
+    "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079?utm_source=tldrcrypto",
+    "summary": "Nadim Kobeissi said he has a copy of cryptanalytic research Anthropic plans to publish this week. Kobeissi ruled out RSA as the target and said the result doesn't affect Bitcoin or Ethereum \"as they are deployed today.\" Researcher Michael Debono posted a suspected paper title about quantum algorithms for certain lattice structures, and its hash matches one Kobeissi shared. Separately, a new 21-member Cryptography Incident Review Group that includes Dan Boneh and Matthew Green launched to advise on disclosing cryptographic breaks.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079"
    },
    {
     "newsletter": "crypto",
@@ -1146,18 +1146,6 @@
     "newsletter": "crypto",
     "date": "2026-12-01",
     "section": "Miscellaneous",
-    "title": "The Coinbase Mafia: 118 Companies, $4.3B Raised",
-    "url": "https://threadreaderapp.com/thread/2126273989735841928.html?utm_source=tldrcrypto",
-    "summary": "Ex-Coinbase employees have founded 118 companies that raised a combined $4.3B, drawing comparisons to the PayPal Mafia. The largest single outcome is in AI, not crypto: fal raised $1.3B at a $16B valuation, accounting for close to half of total capital raised by the cohort. Other standouts include Linear at a $2.5B valuation, stablecoin infrastructure plays such as Open USD (which crossed $1B in circulation), and foundational crypto firms Polychain and Paradigm, both seeded by early Coinbase alumni.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2126273989735841928.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-01",
-    "section": "Miscellaneous",
     "title": "How I Run a Full Solana Validator Setup for Under $500 a Month",
     "url": "https://x.com/Rockooor/status/2126219661217821020?utm_source=tldrcrypto",
     "summary": "The mesh validator runs mainnet and testnet for about 420 EUR a month on Cherry Servers bare metal in Lithuania: a 24-core AMD EPYC 7443P with 256 GB RAM at 287 EUR and a 2014-era Xeon E5-1660 v3 at 129 EUR, both on full Firedancer (FireBAM with Jito BAM and DoubleZero). Vote credits per staked SOL reached 114% of the network median in epoch 1096 on mainnet and 107% of the testnet median in its first full epoch. For upgrades, the operator rents a standby server by the hour with ods (on-demand standby), an open source tool from The Vault, built and tested on mesh, that moves the staked identity and vote history with a voting gap of about 3 seconds on Firedancer and 1 second on Agave. Each upgrade costs 1 to 2 EUR, with the standby ready in 10 to 15 minutes.",
@@ -1165,6 +1153,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://x.com/Rockooor/status/2126219661217821020"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-01",
+    "section": "Miscellaneous",
+    "title": "The Coinbase Mafia: 118 Companies, $4.3B Raised",
+    "url": "https://threadreaderapp.com/thread/2126273989735841928.html?utm_source=tldrcrypto",
+    "summary": "Ex-Coinbase employees have founded 118 companies that raised a combined $4.3B, drawing comparisons to the PayPal Mafia. The largest single outcome is in AI, not crypto: fal raised $1.3B at a $16B valuation, accounting for close to half of total capital raised by the cohort. Other standouts include Linear at a $2.5B valuation, stablecoin infrastructure plays such as Open USD (which crossed $1B in circulation), and foundational crypto firms Polychain and Paradigm, both seeded by early Coinbase alumni.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2126273989735841928.html"
    },
    {
     "newsletter": "crypto",
@@ -1268,18 +1268,6 @@
     "newsletter": "it",
     "date": "2026-12-01",
     "section": "Analysis & Opinions",
-    "title": "The deployment fallacy: Why AI fails in production",
-    "url": "https://www.sdxcentral.com/opinions/the-deployment-fallacy-why-ai-fails-in-production/?utm_source=tldrit",
-    "summary": "Many enterprise AI projects fail in production because organizations treat AI as a conventional software artifact rather than a machine-speed decision engine, a problem known as the deployment fallacy. Successful AI deployments require infrastructure modernization across three areas: shifting from batch to streaming data pipelines, redesigning networks to support lateral east-west traffic, and embedding real-time governance guardrails.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://sdxcentral.com/opinions/the-deployment-fallacy-why-ai-fails-in-production"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-01",
-    "section": "Analysis & Opinions",
     "title": "IT leaders need a plan for the data center backlash",
     "url": "https://www.computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html?utm_source=tldrit",
     "summary": "Growing opposition to data center construction could constrain cloud capacity and increase AI costs. Analysts warn that infrastructure development delays could affect enterprise AI adoption and technology procurement.",
@@ -1287,6 +1275,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-01",
+    "section": "Analysis & Opinions",
+    "title": "The deployment fallacy: Why AI fails in production",
+    "url": "https://www.sdxcentral.com/opinions/the-deployment-fallacy-why-ai-fails-in-production/?utm_source=tldrit",
+    "summary": "Many enterprise AI projects fail in production because organizations treat AI as a conventional software artifact rather than a machine-speed decision engine, a problem known as the deployment fallacy. Successful AI deployments require infrastructure modernization across three areas: shifting from batch to streaming data pipelines, redesigning networks to support lateral east-west traffic, and embedding real-time governance guardrails.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://sdxcentral.com/opinions/the-deployment-fallacy-why-ai-fails-in-production"
    },
    {
     "newsletter": "it",
@@ -1352,18 +1352,6 @@
     "newsletter": "it",
     "date": "2026-12-01",
     "section": "Miscellaneous",
-    "title": "Tabular Data Storage At Scale",
-    "url": "https://aws.amazon.com/s3/features/tables/?utm_source=tldrit",
-    "summary": "Amazon Web Services has introduced S3 Tables, a storage solution optimized for Apache Iceberg tables that offers automated compaction, snapshot management, and unreferenced file removal. The service provides up to 10 times higher transactions per second compared to general-purpose S3 buckets and supports Model Context Protocol to enable AI agents and LLMs to interact with the data.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://aws.amazon.com/s3/features/tables"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-01",
-    "section": "Miscellaneous",
     "title": "Anthropic delays training its next AI model over safety concerns",
     "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81?utm_source=tldrit",
     "summary": "Anthropic has postponed the initial training of its next AI model from November to January. The decision comes amid growing concerns about the safety implications of increasingly capable AI systems.",
@@ -1371,6 +1359,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://apnews.com/article/ef0593546fb705014b86591e35887f81"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-01",
+    "section": "Miscellaneous",
+    "title": "Tabular Data Storage At Scale",
+    "url": "https://aws.amazon.com/s3/features/tables/?utm_source=tldrit",
+    "summary": "Amazon Web Services has introduced S3 Tables, a storage solution optimized for Apache Iceberg tables that offers automated compaction, snapshot management, and unreferenced file removal. The service provides up to 10 times higher transactions per second compared to general-purpose S3 buckets and supports Model Context Protocol to enable AI agents and LLMs to interact with the data.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://aws.amazon.com/s3/features/tables"
    },
    {
     "newsletter": "it",
@@ -1395,6 +1395,200 @@
     "kind": null,
     "sponsored": false,
     "key": "https://aws.amazon.com/events/reinvent/livestream"
+   }
+  ],
+  "infosec": [
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Attacks & Vulnerabilities",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/?utm_source=tldrinfosec",
+    "summary": "Attackers got into College Board through a flaw in its professional account signup page, then used that access to reset students' passwords over Thanksgiving and view names and emails from their registrations. College Board said AI tools helped the attackers find the flaw, though it hasn't shared evidence, and a third-party vendor that stores financial aid documents like tax returns was breached separately around the same time. College Board has paused new signups and the CSS Profile service, and affected students and SAT proctors should expect forced password resets and verify any reset email directly on College Board's site before acting on it.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Attacks & Vulnerabilities",
+    "title": "RuneScape Hack Potentially Exposes Millions of Player Account Emails",
+    "url": "https://www.polygon.com/runescape-hack-exposes/?utm_source=tldrinfosec",
+    "summary": "RuneScape developer Jagex has disclosed that they detected unauthorized access to its systems. Exposed data includes account email addresses, hashed passwords, and MFA information. Jagex said payment information was not exposed and encouraged players to reset their passwords and MFA tokens.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://polygon.com/runescape-hack-exposes"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Attacks & Vulnerabilities",
+    "title": "Hackers Reportedly Breached CIA Intelligence Analysis System",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/?utm_source=tldrinfosec",
+    "summary": "An unauthorized attacker breached an OSINT system used by the CIA to steal unclassified information. The attack reportedly used the ARTEX AI pentesting orchestrator. The CIA stated that no classified data or networks were impacted.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Strategies & Tactics",
+    "title": "Caught in 4K: The Rhysida Files",
+    "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks?utm_source=tldrinfosec",
+    "summary": "A Rhysida affiliate's exposed staging server showed it ran intrusions through OpenCode, an AI coding agent, using Russian-language re-entry prompts and task, fact, and progress files so each new session could pick up where the last one stopped. Every confirmed foothold came from simple gaps: leaked VPN credentials on gateways without MFA, a default admin password, or a Metabase SQL injection (CVE-2026-72898) that forged superuser sessions. From there, the operator turned off Defender through Group Policy and deleted Veeam backups before encrypting. CloudSEK tied the server to Hunt.io's recent reporting and to the TJMG court breach with high confidence. Defenders should enforce MFA on VPNs, patch Metabase and restart it to clear forged sessions, and keep backups under immutable retention.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Strategies & Tactics",
+    "title": "What to Do If RSA Is Broken: A Playbook for the First Hour, Week, Quarter and Year",
+    "url": "https://piszczek.pl/blog/rsa-break-playbook?utm_source=tldrinfosec",
+    "summary": "This preparedness playbook argues that if RSA is ever broken, the first priority is any channel where RSA carried a secret, like static-RSA TLS 1.2 suites, RSA-encrypted mail, and RSA-wrapped data keys, because anything already captured stays exposed no matter what you change later. Signing keys come next, swapped out in order of blast radius from code, firmware, and token signing down, while nobody acts on rumors since no RSA-2048 break had been published as of November 29. It lays out tested commands for the switch: hybrid ML-KEM key exchange in SSH and TLS, Ed25519 or ECDSA keys and certificates, pinned ES256 or EdDSA verifier allow-lists, and recovery keys from a different algorithm family, with NIST IR 8547 deprecating RSA after 2030 as a reason to start now anyway.",
+    "read_minutes": 30,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://piszczek.pl/blog/rsa-break-playbook"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Strategies & Tactics",
+    "title": "How We Built Datadog's Agentic Vulnerability Hunting System",
+    "url": "https://www.datadoghq.com/blog/datadogs-agentic-vulnerability-hunting-system/?utm_source=tldrinfosec",
+    "summary": "Datadog introduced a system of human-reviewed documents called threat packs to turn subject matter experts' expertise into actionable knowledge an agent can use in a vulnerability hunt. A threat pack is a Markdown file that contains information about the system, security invariants, review priorities, and compensating controls. When reviewing code or hunting for vulnerabilities, an LLM can utilize these threat packs to validate findings and reduce false positives.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://datadoghq.com/blog/datadogs-agentic-vulnerability-hunting-system"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Launches & Tools",
+    "title": "Secator",
+    "url": "https://github.com/freelabz/secator?utm_source=tldrinfosec",
+    "summary": "secator is a task and workflow runner used for security assessments. It supports dozens of well-known security tools, and it is designed to improve productivity for pentesters and security researchers.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/freelabz/secator"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Launches & Tools",
+    "title": "IAM Agent Proxy",
+    "url": "https://github.com/engseclabs/iam-agent-proxy?utm_source=tldrinfosec",
+    "summary": "IAM Agent Proxy is a credential injection proxy that supports IAM policy generation and enforcement for least privilege guardrails.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/engseclabs/iam-agent-proxy"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Launches & Tools",
+    "title": "Kitesurf",
+    "url": "https://github.com/cloudflare/kitesurf?utm_source=tldrinfosec",
+    "summary": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers. It parses HTML, applies CSS, runs page JavaScript, and renders screenshots without Chrome or a browser container.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/cloudflare/kitesurf"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Miscellaneous",
+    "title": "Post-quantum cryptography is breaking government censors",
+    "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors?utm_source=tldrinfosec",
+    "summary": "A developer in Turkey traced Discord randomly working without a VPN to post-quantum TLS: the X25519MLKEM768 key share made ClientHello messages too big for one packet, so they were split across two TCP segments. Superonline's PacketLogic DPI boxes had parsing bugs when an extension's length field landed on that split, so they let the traffic through instead of reading the SNI. It only worked when Chromium's extension shuffling put key_share first, which matched the 5.24% success rate the author kept seeing, while Vodafone's middleboxes put the split back together correctly.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Miscellaneous",
+    "title": "Anthropic CEO Delays Model Training, Urges AI Guardrails",
+    "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay?utm_source=tldrinfosec",
+    "summary": "Anthropic CEO Dario Amodei wrote an essay outlining Anthropic's plans to delay pre-training its next AI model to address safety and security concerns and experiment with new guardrails. Amodei stressed that this decision was proactive and outlined a thesis that AI risk depends on the people who build and govern it. Going forward, Anthropic will also adopt an experimental 14-day waiting period after training each model that “advances the frontier” before applying it to research aimed at improving future model capabilities.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://axios.com/2026/11/30/new-essay-pacing-ai-delay"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Miscellaneous",
+    "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+    "url": "https://www.anthropic.com/research/server-firmware-vulnerability?utm_source=tldrinfosec",
+    "summary": "An unreleased internal Anthropic model found CVE-2026-97631 (CVSS 4.0 score of 9.5), a remote code execution flaw in EDK II's PXE network-boot driver that dates back to 2008. A crafted ICMP error sent while a machine boots over the network could overflow a 504-byte buffer before the OS or Secure Boot loads. The flaw had survived years of audits and fuzzing. Google found the same bug on its own around the same time, and although TianoCore merged a fix on October 15, Anthropic expected it to take months to pass through silicon vendors, BIOS vendors, and OEMs before reaching real machines.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://anthropic.com/research/server-firmware-vulnerability"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Quick Links",
+    "title": "Inside Amazon's governed data catalog",
+    "url": "https://aws.amazon.com/sagemaker/lakehouse/?refid=8987dd52-6f33-407a-b89b-a7ba025c913c&trk=dcc16600-9ab5-4188-9a43-a5a11d986542&sc_channel=el/?trk=d18e6b48-8ec2-4b9f-bdf4-5bd8ccb3f2be&sc_channel=display+ads",
+    "summary": "See how Amazon gives teams one place to find data, with the same access rules on every engine. Read the architecture breakdown.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://aws.amazon.com/sagemaker/lakehouse?refid=8987dd52-6f33-407a-b89b-a7ba025c913c"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Quick Links",
+    "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+    "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622?utm_source=tldrinfosec",
+    "summary": "Twenty-one leading cryptographers, including Dan Boneh, Matthew Green, and Chris Peikert, launched the Cryptography Incident Review Group to advise on disclosing cryptographic breaks.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Quick Links",
+    "title": "FBI Launches Campaign Against AI-Enabled Cyberattacks",
+    "url": "https://www.fbi.gov/investigate/cyber/countershift?utm_source=tldrinfosec",
+    "summary": "Countershift is a campaign that will run through March 1 across all 55 field offices to help organizations get ready for AI-driven intrusions.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://fbi.gov/investigate/cyber/countershift"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-01",
+    "section": "Quick Links",
+    "title": "Google expanding SMS verification to reduce Account suspensions",
+    "url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/?utm_source=tldrinfosec",
+    "summary": "Google said it was significantly expanding SMS verification so users can clear suspensions themselves without filing an appeal, after a viral case where its automated abuse detection wrongly disabled an account and flagged it as bot-created.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://9to5google.com/2026/11/29/google-account-suspensions-sms"
    }
   ]
  }
