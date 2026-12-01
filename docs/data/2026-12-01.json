@@ -6,18 +6,6 @@
     "newsletter": "tech",
     "date": "2026-12-01",
     "section": "Big Tech & Startups",
-    "title": "Google Search To Transform Into Personal Knowledge Agent In 2027",
-    "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html?utm_source=tldrnewsletter",
-    "summary": "Google plans to evolve its Search product into a 'personal knowledge agent' next year. The plan is to transform Search into a more proactive personal knowledge agent that knows users' interests, context, favorite creators, and subscriptions, and can eventually act on their behalf. The goal is to evolve Google Search from primarily finding to also doing. Google Search will shift into something that can help users with more personal questions about life, and Search will get better the more they use it.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://seroundtable.com/google-search-personal-knowledge-agent-42644.html"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-01",
-    "section": "Big Tech & Startups",
     "title": "Anthropic delays AI model training to address safety, “self improvement” concerns",
     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/?utm_source=tldrnewsletter",
     "summary": "Anthropic says it will delay its training cycle for its next model from November to January to address safety and alignment concerns. The AI lab claims the delay is not in response to any specific security incident. It is supposed to be a proactive move to give the company more time to fix newly identified security concerns in its internal systems and replace third-party dependencies with internally developed code. If the company's goals on alignment, security, monitoring, and safeguards are not met by January, the model's release will be delayed further.",
@@ -25,6 +13,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-01",
+    "section": "Big Tech & Startups",
+    "title": "Google Search To Transform Into Personal Knowledge Agent In 2027",
+    "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html?utm_source=tldrnewsletter",
+    "summary": "Google plans to evolve its Search product into a 'personal knowledge agent' next year. The plan is to transform Search into a more proactive personal knowledge agent that knows users' interests, context, favorite creators, and subscriptions, and can eventually act on their behalf. The goal is to evolve Google Search from primarily finding to also doing. Google Search will shift into something that can help users with more personal questions about life, and Search will get better the more they use it.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://seroundtable.com/google-search-personal-knowledge-agent-42644.html"
    },
    {
     "newsletter": "tech",
@@ -205,140 +205,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://stratechery.com/2026/agentic-commerce-and-cart-construction"
-   }
-  ],
-  "product": [
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "News & Trends",
-    "title": "Why SaaS can't compete with the AI Labs",
-    "url": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai?utm_source=tldrproduct",
-    "summary": "SaaS companies cannot compete with AI labs because frontier lab subscriptions offer individuals far greater cash efficiency per token than business API pricing. Top product teams are adapting by letting customers bring existing AI plans, charging for outcomes rather than access, and shifting repeat tasks to cheaper traditional automations.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "News & Trends",
-    "title": "If Your Product Is Better and Cheaper, Why Are You Losing Deals? (80 minute video)",
-    "url": "https://www.youtube.com/watch?v=X_T31kFouj8&utm_source=tldrproduct",
-    "summary": "Growing without sacrificing company culture requires understanding competitive losses and strengthening positioning. A three-horizon framework helps teams balance core operations, growth opportunities, and long-term experiments effectively.",
-    "read_minutes": null,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://youtube.com/watch?v=X_T31kFouj8"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Opinions & Tutorials",
-    "title": "Product owners belong in the codebase",
-    "url": "https://arrangeactassert.com/posts/product-owners-belong-in-the-codebase/?utm_source=tldrproduct",
-    "summary": "Product owners should have read access to codebases and use AI tools to answer questions, refine requirements, and slice stories directly from the code. By integrating code into refinement conversations, teams reduce costly handovers. With proper guidance, product owners can even ship small rule tweaks and copy updates themselves.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://arrangeactassert.com/posts/product-owners-belong-in-the-codebase"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Opinions & Tutorials",
-    "title": "How Owner Had Its Support Queue Write the AI Agent's Spec",
-    "url": "https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/?utm_source=tldrproduct",
-    "summary": "Owner built its AI software by analyzing hundreds of thousands of support tickets, grouped into 2,000 operations ranked by time saved. This queue served as the roadmap and eval set, automatically turning post-launch failures into test cases.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Resources & Tools",
-    "title": "How to Stop Looking for 10X Managers & Build Management Capability Instead",
-    "url": "https://www.jrothman.com/mpd/2026/11/how-to-stop-looking-for-10x-managers-build-management-capability-instead/?utm_source=tldrproduct",
-    "summary": "Businesses should reject the '10x manager' myth and instead build capability through regular one-on-ones, information sharing, and clear boundaries.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://jrothman.com/mpd/2026/11/how-to-stop-looking-for-10x-managers-build-management-capability-instead"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Resources & Tools",
-    "title": "The Confetti Was Very Good",
-    "url": "https://medium.productcoalition.com/the-confetti-was-very-good-bf75a5f8ea28?utm_source=tldrproduct",
-    "summary": "B2B SaaS teams often mistake poor trial conversion for an onboarding issue when the root cause is an empty initial experience or misaligned expectations. Studies show upfront pricing can increase engagement and conversion rates by attracting more committed users.",
-    "read_minutes": 12,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://medium.productcoalition.com/the-confetti-was-very-good-bf75a5f8ea28"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Miscellaneous",
-    "title": "A 32-Agent Swarm Made Code 19x Faster. The PM Writes the Mandate Now",
-    "url": "https://falkster.com/blog/pm-transition-the-pm-writes-the-mandate?utm_source=tldrproduct",
-    "summary": "As AI agents handle more development work, PMs must define clear goals, budgets, success criteria, and decision boundaries. To prevent overwhelming human reviewers, teams should automate low-risk decisions while maintaining centralized oversight of agent activity.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://falkster.com/blog/pm-transition-the-pm-writes-the-mandate"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Miscellaneous",
-    "title": "The answer to slop is accountability",
-    "url": "https://lauraesteves.com/programming/the-answer-to-slop-is-accountability?utm_source=tldrproduct",
-    "summary": "Poor-quality AI features persist because product managers and developers lack accountability for the errors those features produce. Tying feature outcomes directly to professional performance evaluations helps eliminate substandard implementations.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://lauraesteves.com/programming/the-answer-to-slop-is-accountability"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Quick Links",
-    "title": "Take AI from pilot to production with AWS",
-    "url": "https://aws.amazon.com/ai/?trk=498846cf-7ad8-47cd-98e7-8ed4a94993f5&sc_channel=display+ads",
-    "summary": "The AWS Generative AI Innovation Center reports a 73% pilot-to-production rate, 2x the industry baseline. See how AWS gets AI into production.",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://aws.amazon.com/ai"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Quick Links",
-    "title": "The Product Backlog Is Not the Plan",
-    "url": "https://www.scrum.org/resources/blog/product-backlog-not-plan?utm_source=tldrproduct",
-    "summary": "Teams should steer using sequential Sprint Goals rather than treating the Product Backlog as a static plan.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://scrum.org/resources/blog/product-backlog-not-plan"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-01",
-    "section": "Quick Links",
-    "title": "Building a product kill function",
-    "url": "https://x.com/gokulr/status/2127073976857821660?utm_source=tldrproduct",
-    "summary": "Startups need a structured process for terminating underperforming products to prevent resource drain and zombie projects.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://x.com/gokulr/status/2127073976857821660"
    }
   ],
   "webdev": [
@@ -533,6 +399,140 @@
     "kind": null,
     "sponsored": false,
     "key": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+   }
+  ],
+  "product": [
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "News & Trends",
+    "title": "Why SaaS can't compete with the AI Labs",
+    "url": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai?utm_source=tldrproduct",
+    "summary": "SaaS companies cannot compete with AI labs because frontier lab subscriptions offer individuals far greater cash efficiency per token than business API pricing. Top product teams are adapting by letting customers bring existing AI plans, charging for outcomes rather than access, and shifting repeat tasks to cheaper traditional automations.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "News & Trends",
+    "title": "If Your Product Is Better and Cheaper, Why Are You Losing Deals? (80 minute video)",
+    "url": "https://www.youtube.com/watch?v=X_T31kFouj8&utm_source=tldrproduct",
+    "summary": "Growing without sacrificing company culture requires understanding competitive losses and strengthening positioning. A three-horizon framework helps teams balance core operations, growth opportunities, and long-term experiments effectively.",
+    "read_minutes": null,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://youtube.com/watch?v=X_T31kFouj8"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Opinions & Tutorials",
+    "title": "Product owners belong in the codebase",
+    "url": "https://arrangeactassert.com/posts/product-owners-belong-in-the-codebase/?utm_source=tldrproduct",
+    "summary": "Product owners should have read access to codebases and use AI tools to answer questions, refine requirements, and slice stories directly from the code. By integrating code into refinement conversations, teams reduce costly handovers. With proper guidance, product owners can even ship small rule tweaks and copy updates themselves.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://arrangeactassert.com/posts/product-owners-belong-in-the-codebase"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Opinions & Tutorials",
+    "title": "How Owner Had Its Support Queue Write the AI Agent's Spec",
+    "url": "https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/?utm_source=tldrproduct",
+    "summary": "Owner built its AI software by analyzing hundreds of thousands of support tickets, grouped into 2,000 operations ranked by time saved. This queue served as the roadmap and eval set, automatically turning post-launch failures into test cases.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Resources & Tools",
+    "title": "How to Stop Looking for 10X Managers & Build Management Capability Instead",
+    "url": "https://www.jrothman.com/mpd/2026/11/how-to-stop-looking-for-10x-managers-build-management-capability-instead/?utm_source=tldrproduct",
+    "summary": "Businesses should reject the '10x manager' myth and instead build capability through regular one-on-ones, information sharing, and clear boundaries.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://jrothman.com/mpd/2026/11/how-to-stop-looking-for-10x-managers-build-management-capability-instead"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Resources & Tools",
+    "title": "The Confetti Was Very Good",
+    "url": "https://medium.productcoalition.com/the-confetti-was-very-good-bf75a5f8ea28?utm_source=tldrproduct",
+    "summary": "B2B SaaS teams often mistake poor trial conversion for an onboarding issue when the root cause is an empty initial experience or misaligned expectations. Studies show upfront pricing can increase engagement and conversion rates by attracting more committed users.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://medium.productcoalition.com/the-confetti-was-very-good-bf75a5f8ea28"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Miscellaneous",
+    "title": "A 32-Agent Swarm Made Code 19x Faster. The PM Writes the Mandate Now",
+    "url": "https://falkster.com/blog/pm-transition-the-pm-writes-the-mandate?utm_source=tldrproduct",
+    "summary": "As AI agents handle more development work, PMs must define clear goals, budgets, success criteria, and decision boundaries. To prevent overwhelming human reviewers, teams should automate low-risk decisions while maintaining centralized oversight of agent activity.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://falkster.com/blog/pm-transition-the-pm-writes-the-mandate"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Miscellaneous",
+    "title": "The answer to slop is accountability",
+    "url": "https://lauraesteves.com/programming/the-answer-to-slop-is-accountability?utm_source=tldrproduct",
+    "summary": "Poor-quality AI features persist because product managers and developers lack accountability for the errors those features produce. Tying feature outcomes directly to professional performance evaluations helps eliminate substandard implementations.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://lauraesteves.com/programming/the-answer-to-slop-is-accountability"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Quick Links",
+    "title": "Take AI from pilot to production with AWS",
+    "url": "https://aws.amazon.com/ai/?trk=498846cf-7ad8-47cd-98e7-8ed4a94993f5&sc_channel=display+ads",
+    "summary": "The AWS Generative AI Innovation Center reports a 73% pilot-to-production rate, 2x the industry baseline. See how AWS gets AI into production.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://aws.amazon.com/ai"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Quick Links",
+    "title": "The Product Backlog Is Not the Plan",
+    "url": "https://www.scrum.org/resources/blog/product-backlog-not-plan?utm_source=tldrproduct",
+    "summary": "Teams should steer using sequential Sprint Goals rather than treating the Product Backlog as a static plan.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://scrum.org/resources/blog/product-backlog-not-plan"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-01",
+    "section": "Quick Links",
+    "title": "Building a product kill function",
+    "url": "https://x.com/gokulr/status/2127073976857821660?utm_source=tldrproduct",
+    "summary": "Startups need a structured process for terminating underperforming products to prevent resource drain and zombie projects.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://x.com/gokulr/status/2127073976857821660"
    }
   ],
   "marketing": [
