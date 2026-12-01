@@ -392,18 +392,6 @@
     "newsletter": "ai",
     "date": "2026-11-30",
     "section": "Quick Links",
-    "title": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls",
-    "url": "https://saybackend.com/blog/code-mode-explained/?utm_source=tldrai",
-    "summary": "AI agents write code directly instead of making tool calls to enhance efficiency and flexibility.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://saybackend.com/blog/code-mode-explained"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-11-30",
-    "section": "Quick Links",
     "title": "R&D compute explains much of Anthropic's acceleration",
     "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration?utm_source=tldrai",
     "summary": "Anthropic's R&D acceleration comes as much from scaling R&D compute as from AI productivity gains.",
@@ -423,6 +411,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://verified-garbage.dev/posts/announcing-verified-garbage"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-11-30",
+    "section": "Quick Links",
+    "title": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls",
+    "url": "https://saybackend.com/blog/code-mode-explained/?utm_source=tldrai",
+    "summary": "AI agents write code directly instead of making tool calls to enhance efficiency and flexibility.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://saybackend.com/blog/code-mode-explained"
    }
   ],
   "webdev": [
@@ -600,18 +600,6 @@
     "newsletter": "infosec",
     "date": "2026-11-30",
     "section": "Attacks & Vulnerabilities",
-    "title": "Hackers infiltrated the Air Force cloud computing system but critical parts not impacted",
-    "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82?utm_source=tldrinfosec",
-    "summary": "Hackers breached the Air Force's Cloud One platform in early 2026. The platform supports operations, logistics, maintenance records, weapons tracking, and personnel data. The Pentagon's Cyber Defense Command says it mitigated the threat, and mission-critical and classified systems were reportedly unaffected. The White House National Security Council and Homeland Security Council are investigating.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-11-30",
-    "section": "Attacks & Vulnerabilities",
     "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
     "url": "https://therecord.media/sap-germany-cyberattack-github?utm_source=tldrinfosec",
     "summary": "Hackers reportedly stole employee authentication tokens for SAP's GitHub development environment, enabling them to copy and modify source code. SAP confirmed the incident and said it found no evidence of access to customer business data, but it has not said whether altered code reached shipped software or whether the intrusion is contained. In response, SAP restricted GitHub access, paused automated build pipelines, and rotated its code-signing keys. SAP customers should watch for re-signed releases and check recent updates against the new signatures.",
@@ -631,6 +619,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-11-30",
+    "section": "Attacks & Vulnerabilities",
+    "title": "Hackers infiltrated the Air Force cloud computing system but critical parts not impacted",
+    "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82?utm_source=tldrinfosec",
+    "summary": "Hackers breached the Air Force's Cloud One platform in early 2026. The platform supports operations, logistics, maintenance records, weapons tracking, and personnel data. The Pentagon's Cyber Defense Command says it mitigated the threat, and mission-critical and classified systems were reportedly unaffected. The White House National Security Council and Homeland Security Council are investigating.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
    },
    {
     "newsletter": "infosec",
@@ -1170,18 +1170,6 @@
     "newsletter": "design",
     "date": "2026-11-30",
     "section": "Opinions & Tutorials",
-    "title": "We Have a Design System. So Why Do Our Products Still Drift?",
-    "url": "https://medium.com/design-ibm/we-have-a-design-system-so-why-do-our-products-still-drift-f4a7d5fe3983?utm_source=tldrdesign",
-    "summary": "Even mature design systems cannot prevent inconsistencies from accumulating as teams independently interpret patterns, detach components, and make decisions under deadline pressure. IBM addresses this problem through independent design quality reviews that evaluate consistency, accessibility, component usage, and interaction patterns before designs reach development. Making reviews a formal requirement for completion, providing structured feedback with severity ratings, and reporting recurring issues to design system teams help maintain consistency without creating unnecessary bottlenecks.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://medium.com/design-ibm/we-have-a-design-system-so-why-do-our-products-still-drift-f4a7d5fe3983"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-11-30",
-    "section": "Opinions & Tutorials",
     "title": "The end of the interface is the beginning of design",
     "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?utm_source=tldrdesign",
     "summary": "As AI agents increasingly generate personalized interfaces, designers may lose direct control over how users experience digital products. Design systems will need to evolve beyond reusable components into ontologies that define the meaning, relationships, intentions, and behavioral rules behind interface elements. This shift moves design away from visual execution and back toward problem-solving, with designers and DesignOps teams responsible for establishing the underlying information structures that enable adaptive experiences.",
@@ -1201,6 +1189,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://falkster.com/blog/evals-for-designers"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-11-30",
+    "section": "Opinions & Tutorials",
+    "title": "We Have a Design System. So Why Do Our Products Still Drift?",
+    "url": "https://medium.com/design-ibm/we-have-a-design-system-so-why-do-our-products-still-drift-f4a7d5fe3983?utm_source=tldrdesign",
+    "summary": "Even mature design systems cannot prevent inconsistencies from accumulating as teams independently interpret patterns, detach components, and make decisions under deadline pressure. IBM addresses this problem through independent design quality reviews that evaluate consistency, accessibility, component usage, and interaction patterns before designs reach development. Making reviews a formal requirement for completion, providing structured feedback with severity ratings, and reporting recurring issues to design system teams help maintain consistency without creating unnecessary bottlenecks.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://medium.com/design-ibm/we-have-a-design-system-so-why-do-our-products-still-drift-f4a7d5fe3983"
    },
    {
     "newsletter": "design",
@@ -1302,18 +1302,6 @@
     "newsletter": "design",
     "date": "2026-11-30",
     "section": "Quick Links",
-    "title": "‘Pay attention and stay curious': Réka Matyas on her charming little worlds filled with spotty dogs and polka-dog cats",
-    "url": "https://www.creativeboom.com/inspiration/pay-attention-and-stay-curious-reka-matyas-on-her-charming-little-worlds-filled-with-spotty-dogs-and-polka-dog-cats/?utm_source=tldrdesign",
-    "summary": "Budapest-based illustrator and motion designer Réka Mátyás transforms everyday observations into whimsical, colorful worlds filled with playful animal characters, unexpected details, and gentle humor that rewards closer attention.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://creativeboom.com/inspiration/pay-attention-and-stay-curious-reka-matyas-on-her-charming-little-worlds-filled-with-spotty-dogs-and-polka-dog-cats"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-11-30",
-    "section": "Quick Links",
     "title": "Walter Isaacson on Curiosity and Creativity in the AI Age",
     "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/?utm_source=tldrdesign",
     "summary": "Curiosity and human judgment matter more than ever when information is right in your pocket.",
@@ -1321,6 +1309,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-11-30",
+    "section": "Quick Links",
+    "title": "‘Pay attention and stay curious': Réka Matyas on her charming little worlds filled with spotty dogs and polka-dog cats",
+    "url": "https://www.creativeboom.com/inspiration/pay-attention-and-stay-curious-reka-matyas-on-her-charming-little-worlds-filled-with-spotty-dogs-and-polka-dog-cats/?utm_source=tldrdesign",
+    "summary": "Budapest-based illustrator and motion designer Réka Mátyás transforms everyday observations into whimsical, colorful worlds filled with playful animal characters, unexpected details, and gentle humor that rewards closer attention.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://creativeboom.com/inspiration/pay-attention-and-stay-curious-reka-matyas-on-her-charming-little-worlds-filled-with-spotty-dogs-and-polka-dog-cats"
    }
   ],
   "marketing": [
@@ -1606,18 +1606,6 @@
     "newsletter": "founders",
     "date": "2026-11-30",
     "section": "Quick Links",
-    "title": "The One-Human Company: Shipping Software From the Client's Inbox",
-    "url": "https://paddo.dev/blog/one-human-company/?utm_source=tldrfounders",
-    "summary": "Clients of a solo software operator keep sending requests over email and chat. Agents check the live system and propose a plan for each request.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://paddo.dev/blog/one-human-company"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-11-30",
-    "section": "Quick Links",
     "title": "Monthly Churn Times 12 Is Not Annual Churn",
     "url": "https://hackernoon.com/monthly-churn-times-12-is-not-annual-churn?utm_source=tldrfounders",
     "summary": "A revenue operations lead shows 2% monthly churn compounds to 21.5% a year and shares SQL to track churn by cohort and tenure.",
@@ -1637,6 +1625,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://tldr.tech/community/t/what-have-you-stopped-paying-for-because-of-ai"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-11-30",
+    "section": "Quick Links",
+    "title": "The One-Human Company: Shipping Software From the Client's Inbox",
+    "url": "https://paddo.dev/blog/one-human-company/?utm_source=tldrfounders",
+    "summary": "Clients of a solo software operator keep sending requests over email and chat. Agents check the live system and propose a plan for each request.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://paddo.dev/blog/one-human-company"
    }
   ],
   "crypto": [
@@ -1668,18 +1668,6 @@
     "newsletter": "crypto",
     "date": "2026-11-30",
     "section": "Innovation & Launches",
-    "title": "How tokenized stocks are actually backed: Ondo, Robinhood, etc.",
-    "url": "https://threadreaderapp.com/thread/2126790072104100312.html?utm_source=tldrcrypto",
-    "summary": "Token Terminal reports that 90.1% of tokenized stock market cap is backed 1:1 by underlying shares, but issuers hold those shares as beneficial owners through Alpaca, with Cede & Co on the transfer agent's register, so token holders hold IOUs rather than registered shares. Ondo, Robinhood, and xStocks holders currently have no claim on the underlying shares, and Ondo tokens redeem only into stablecoins. Backpack tokens can be redeemed for the underlying entitlement under New York UCC Article 8 and moved to other eligible brokerages. bStocks (non-US users only) and Coinbase let KYC'd users burn tokens and move the shares out of Alpaca, which makes Alpaca a shared dependency for almost every issuer.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2126790072104100312.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-11-30",
-    "section": "Innovation & Launches",
     "title": "Pump.fun Adds a Fee to Curb Launch Bundling, Helping PUMP Buybacks",
     "url": "https://x.com/a1lon9/status/2125718869058650591?utm_source=tldrcrypto",
     "summary": "Starting December 4, non-creator wallets that buy or sell a Pump.fun coin in block0, the block where it is created, will pay a flat fee meant to stop developers from sniping their own launches through linked wallets and hiding their total holdings. Creator wallets stay exempt, so a dev who wants the lowest entry has to buy in the open from the dev wallet, and Pump.fun is considering extending the fee to block1 and later blocks. Half of block0 fees will fund programmatic PUMP buybacks and burns, and half will go to ecosystem growth such as Callout Rewards and competitions, with none returned to the coin it came from. The starting rate will be low and announced before rollout. Co-founder Alon expects bundlers to adapt and the fee structure to change as data comes in.",
@@ -1687,6 +1675,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://x.com/a1lon9/status/2125718869058650591"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-11-30",
+    "section": "Innovation & Launches",
+    "title": "How tokenized stocks are actually backed: Ondo, Robinhood, etc.",
+    "url": "https://threadreaderapp.com/thread/2126790072104100312.html?utm_source=tldrcrypto",
+    "summary": "Token Terminal reports that 90.1% of tokenized stock market cap is backed 1:1 by underlying shares, but issuers hold those shares as beneficial owners through Alpaca, with Cede & Co on the transfer agent's register, so token holders hold IOUs rather than registered shares. Ondo, Robinhood, and xStocks holders currently have no claim on the underlying shares, and Ondo tokens redeem only into stablecoins. Backpack tokens can be redeemed for the underlying entitlement under New York UCC Article 8 and moved to other eligible brokerages. bStocks (non-US users only) and Coinbase let KYC'd users burn tokens and move the shares out of Alpaca, which makes Alpaca a shared dependency for almost every issuer.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2126790072104100312.html"
    },
    {
     "newsletter": "crypto",
@@ -1764,13 +1764,13 @@
     "newsletter": "crypto",
     "date": "2026-11-30",
     "section": "Quick Links",
-    "title": "A Record 7.12M BTC Sits on Addresses With Exposed Public Keys",
-    "url": "https://threadreaderapp.com/thread/2125957872651743288.html?utm_source=tldrcrypto",
-    "summary": "The balance on addresses whose public keys are already visible on-chain has climbed almost without pause since late 2023 alongside price, as rumors of AI labs cracking public-key cryptography draw attention to key exposure.",
+    "title": "Polymarket Lists an NVIDIA H100 Compute Perp",
+    "url": "https://threadreaderapp.com/thread/2125959269967417442.html?utm_source=tldrcrypto",
+    "summary": "Traders can go long or short the price per hour to rent an H100 GPU around the clock with no expiry, up to 3x leverage, and a 0.01% taker fee.",
     "read_minutes": 1,
     "kind": null,
     "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2125957872651743288.html"
+    "key": "https://threadreaderapp.com/thread/2125959269967417442.html"
    },
    {
     "newsletter": "crypto",
@@ -1788,40 +1788,16 @@
     "newsletter": "crypto",
     "date": "2026-11-30",
     "section": "Quick Links",
-    "title": "Polymarket Lists an NVIDIA H100 Compute Perp",
-    "url": "https://threadreaderapp.com/thread/2125959269967417442.html?utm_source=tldrcrypto",
-    "summary": "Traders can go long or short the price per hour to rent an H100 GPU around the clock with no expiry, up to 3x leverage, and a 0.01% taker fee.",
+    "title": "A Record 7.12M BTC Sits on Addresses With Exposed Public Keys",
+    "url": "https://threadreaderapp.com/thread/2125957872651743288.html?utm_source=tldrcrypto",
+    "summary": "The balance on addresses whose public keys are already visible on-chain has climbed almost without pause since late 2023 alongside price, as rumors of AI labs cracking public-key cryptography draw attention to key exposure.",
     "read_minutes": 1,
     "kind": null,
     "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2125959269967417442.html"
+    "key": "https://threadreaderapp.com/thread/2125957872651743288.html"
    }
   ],
   "fintech": [
-   {
-    "newsletter": "fintech",
-    "date": "2026-11-30",
-    "section": "News & Trends",
-    "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
-    "url": "https://wsvn.com/news/us-world/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024/?utm_source=tldrfintech",
-    "summary": "The OCC closed Evansville, Indiana-based United Fidelity Bank on Friday after finding it in unsafe or unsound condition. The FDIC handed the bank's roughly $5.9 billion in assets and $5.4 billion in deposits to First Citizens, and its 22 branches reopen as First Citizens by Monday. The FDIC estimates the failure will cost its Deposit Insurance Fund $1.83 billion. That makes it the largest US bank failure by assets since Republic First in April 2024, though the AP report gives no cause beyond the OCC's finding.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://wsvn.com/news/us-world/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024"
-   },
-   {
-    "newsletter": "fintech",
-    "date": "2026-11-30",
-    "section": "News & Trends",
-    "title": "Black Friday was the busiest agentic day so far",
-    "url": "https://x.com/ernietedeschi/status/2126761033972727947?utm_source=tldrfintech",
-    "summary": "Stripe chief economist Ernie Tedeschi says agentic transaction volume on Stripe's Link hit a record on Black Friday. Volume was 36% above the previous daily high and 95% above the prior Friday, and retail's share of agent spending was twice its October average. The update follows data from November 20 that showed daily Link Agent Wallet spend at nearly 80 times its early-September level. Stripe shares growth rates, not dollar totals, and Link is only one slice of agentic payments.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://x.com/ernietedeschi/status/2126761033972727947"
-   },
    {
     "newsletter": "fintech",
     "date": "2026-11-30",
@@ -1849,14 +1825,26 @@
    {
     "newsletter": "fintech",
     "date": "2026-11-30",
-    "section": "Deep Dives & Reports",
-    "title": "Private markets are becoming more accessible, but liquidity remains a challenge",
-    "url": "https://www.cnbc.com/2026/11/27/private-markets-retail-investors-liquidity.html?utm_source=tldrfintech",
-    "summary": "PwC found that 77% of distributors view private-market access as important to future client offerings, yet only 15% of asset managers provide comprehensive retail investor education. Recent withdrawal restrictions at Blackstone, Apollo, and Blue Owl highlight the mismatch between periodic liquidity offered to retail investors and illiquid underlying assets, particularly as 66% of distributors expect private credit to lead client demand for private-market investments.",
-    "read_minutes": 4,
+    "section": "News & Trends",
+    "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
+    "url": "https://wsvn.com/news/us-world/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024/?utm_source=tldrfintech",
+    "summary": "The OCC closed Evansville, Indiana-based United Fidelity Bank on Friday after finding it in unsafe or unsound condition. The FDIC handed the bank's roughly $5.9 billion in assets and $5.4 billion in deposits to First Citizens, and its 22 branches reopen as First Citizens by Monday. The FDIC estimates the failure will cost its Deposit Insurance Fund $1.83 billion. That makes it the largest US bank failure by assets since Republic First in April 2024, though the AP report gives no cause beyond the OCC's finding.",
+    "read_minutes": 2,
     "kind": null,
     "sponsored": false,
-    "key": "https://cnbc.com/2026/11/27/private-markets-retail-investors-liquidity.html"
+    "key": "https://wsvn.com/news/us-world/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024"
+   },
+   {
+    "newsletter": "fintech",
+    "date": "2026-11-30",
+    "section": "News & Trends",
+    "title": "Black Friday was the busiest agentic day so far",
+    "url": "https://x.com/ernietedeschi/status/2126761033972727947?utm_source=tldrfintech",
+    "summary": "Stripe chief economist Ernie Tedeschi says agentic transaction volume on Stripe's Link hit a record on Black Friday. Volume was 36% above the previous daily high and 95% above the prior Friday, and retail's share of agent spending was twice its October average. The update follows data from November 20 that showed daily Link Agent Wallet spend at nearly 80 times its early-September level. Stripe shares growth rates, not dollar totals, and Link is only one slice of agentic payments.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://x.com/ernietedeschi/status/2126761033972727947"
    },
    {
     "newsletter": "fintech",
@@ -1869,6 +1857,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://linas.substack.com/p/weeklyfintechpulse426"
+   },
+   {
+    "newsletter": "fintech",
+    "date": "2026-11-30",
+    "section": "Deep Dives & Reports",
+    "title": "Private markets are becoming more accessible, but liquidity remains a challenge",
+    "url": "https://www.cnbc.com/2026/11/27/private-markets-retail-investors-liquidity.html?utm_source=tldrfintech",
+    "summary": "PwC found that 77% of distributors view private-market access as important to future client offerings, yet only 15% of asset managers provide comprehensive retail investor education. Recent withdrawal restrictions at Blackstone, Apollo, and Blue Owl highlight the mismatch between periodic liquidity offered to retail investors and illiquid underlying assets, particularly as 66% of distributors expect private credit to lead client demand for private-market investments.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://cnbc.com/2026/11/27/private-markets-retail-investors-liquidity.html"
    },
    {
     "newsletter": "fintech",
@@ -1946,18 +1946,6 @@
     "newsletter": "fintech",
     "date": "2026-11-30",
     "section": "Quick Links",
-    "title": "California fines Afterpay $2.7M",
-    "url": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/?utm_source=tldrfintech",
-    "summary": "California's Department of Financial Protection and Innovation fined Block's Afterpay $2.68 million for failing to assess customers' ability to repay.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://paymentsdive.com/news/california-fines-afterpay-27m/875775"
-   },
-   {
-    "newsletter": "fintech",
-    "date": "2026-11-30",
-    "section": "Quick Links",
     "title": "Black Friday online shopping rises to $13.1 billion in the US, Adobe Analytics data shows",
     "url": "https://finance.yahoo.com/markets/articles/black-friday-online-shopping-rises-140859722.html?utm_source=tldrfintech",
     "summary": "US shoppers spent $13.1 billion online on Black Friday.",
@@ -1965,6 +1953,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://finance.yahoo.com/markets/articles/black-friday-online-shopping-rises-140859722.html"
+   },
+   {
+    "newsletter": "fintech",
+    "date": "2026-11-30",
+    "section": "Quick Links",
+    "title": "California fines Afterpay $2.7M",
+    "url": "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/?utm_source=tldrfintech",
+    "summary": "California's Department of Financial Protection and Innovation fined Block's Afterpay $2.68 million for failing to assess customers' ability to repay.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://paymentsdive.com/news/california-fines-afterpay-27m/875775"
    }
   ],
   "it": [
@@ -2032,18 +2032,6 @@
     "newsletter": "it",
     "date": "2026-11-30",
     "section": "Launches & Partnerships",
-    "title": "Elastic previews automated alert investigations and S3 queries",
-    "url": "https://www.elastic.co/blog/whats-new-elastic-9-6-0?utm_source=tldrit",
-    "summary": "Elastic 9.6 introduces AlertZero in technical preview, with agents for triage, hunting, detection, and forensics that teams can configure and review. The release also adds direct querying of S3 data through ES|QL Data Federation, with capabilities arriving serverless ahead of hosted and self-managed deployments expected in early December.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://elastic.co/blog/whats-new-elastic-9-6-0"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-11-30",
-    "section": "Launches & Partnerships",
     "title": "Cloudflare makes websites searchable by AI agents",
     "url": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/?utm_source=tldrit",
     "summary": "Cloudflare's Search for Agents indexes a website and exposes a search endpoint through a dashboard toggle. Agents can discover it automatically and retrieve relevant content as Markdown using keyword or natural-language queries. The feature is available across all plans, subject to usage pricing and limits.",
@@ -2051,6 +2039,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-11-30",
+    "section": "Launches & Partnerships",
+    "title": "Elastic previews automated alert investigations and S3 queries",
+    "url": "https://www.elastic.co/blog/whats-new-elastic-9-6-0?utm_source=tldrit",
+    "summary": "Elastic 9.6 introduces AlertZero in technical preview, with agents for triage, hunting, detection, and forensics that teams can configure and review. The release also adds direct querying of S3 data through ES|QL Data Federation, with capabilities arriving serverless ahead of hosted and self-managed deployments expected in early December.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://elastic.co/blog/whats-new-elastic-9-6-0"
    },
    {
     "newsletter": "it",
@@ -2238,18 +2238,6 @@
     "newsletter": "hardware",
     "date": "2026-11-30",
     "section": "Quick Links",
-    "title": "Harvard's thin-film lithium niobate chip generates ultraviolet light from red light on-chip",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm?utm_source=tldrhardware",
-    "summary": "Inside the chip, two red photons merge into one higher-energy UV photon.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://sciencedaily.com/releases/2026/11/261126063333.htm"
-   },
-   {
-    "newsletter": "hardware",
-    "date": "2026-11-30",
-    "section": "Quick Links",
     "title": "SMIC says chip equipment lead times have stretched to 16 to 24 months",
     "url": "https://www.digitimes.com/news/a20261127PD213/china-semiconductors-capacity-expansion-component-equipment-smic.html?utm_source=tldrhardware",
     "summary": "China's foundries keep adding capacity, but the global equipment supply chain remains tight.",
@@ -2257,6 +2245,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://digitimes.com/news/a20261127PD213/china-semiconductors-capacity-expansion-component-equipment-smic.html"
+   },
+   {
+    "newsletter": "hardware",
+    "date": "2026-11-30",
+    "section": "Quick Links",
+    "title": "Harvard's thin-film lithium niobate chip generates ultraviolet light from red light on-chip",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm?utm_source=tldrhardware",
+    "summary": "Inside the chip, two red photons merge into one higher-energy UV photon.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://sciencedaily.com/releases/2026/11/261126063333.htm"
    }
   ]
  }
