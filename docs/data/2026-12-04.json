@@ -195,140 +195,6 @@
     "key": "https://shreyasdoshi.substack.com/p/what-outlier-career-success-takes"
    }
   ],
-  "product": [
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "News & Trends",
-    "title": "Product Vision & Roadmapping",
-    "url": "https://blog.ravi-mehta.com/p/product-vision-and-roadmapping?utm_source=tldrproduct",
-    "summary": "Effective product vision and roadmapping translate strategy into an aspirational, executable direction by working backward from a long-term North Star. Focusing solely on short-term metrics can mislead teams, especially in rapid AI development where customer problems evolve far slower than technical solutions.",
-    "read_minutes": 15,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.ravi-mehta.com/p/product-vision-and-roadmapping"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "News & Trends",
-    "title": "Make Room for Product Thinking",
-    "url": "https://amycmitchell.substack.com/p/make-room-for-product-thinking?utm_source=tldrproduct",
-    "summary": "Product managers can maintain strategic alignment across functions by translating technical improvements into customer outcomes and business value. A shared Value-to-Commitment Matrix helps teams track functional contributions, monitor value drift, and focus on critical execution exceptions without micromanaging daily details.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://amycmitchell.substack.com/p/make-room-for-product-thinking"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Opinions & Tutorials",
-    "title": "When Growth Was a Product Problem",
-    "url": "https://dataanalysis.substack.com/p/back-to-basics-when-growth-was-product?utm_source=tldrproduct",
-    "summary": "Product growth should be driven by foundational value, retention, and user understanding rather than superficial tactics like paywalls. This piece outlines how to analyze retention curves, measure user engagement without large datasets, predict lifetime value early, and decompose metrics through growth accounting.",
-    "read_minutes": 18,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://dataanalysis.substack.com/p/back-to-basics-when-growth-was-product"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Opinions & Tutorials",
-    "title": "Your Next Customer May Not Be Human",
-    "url": "https://www.forrester.com/blogs/ai-agents-as-customers/?utm_source=tldrproduct",
-    "summary": "As AI agents increasingly interact directly with software, data, and APIs, product managers must optimize experiences for non-human customers. Agents prioritize speed, efficiency, and machine-readable interfaces over human layouts, so companies should expand customer research and build dedicated agent modes alongside traditional interfaces.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://forrester.com/blogs/ai-agents-as-customers"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Resources & Tools",
-    "title": "The PM's second brain: How to cut through the AI noise and lead with context",
-    "url": "https://www.thoughtworks.com/en-us/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context?utm_source=tldrproduct",
-    "summary": "Building a centralized \"Second Brain\" manages context and reduces information overload. Organizing business goals, bets, and research into versioned folders with an automated operations manual enables teams to run discovery and generate structured status reports faster.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thoughtworks.com/en-us/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Resources & Tools",
-    "title": "Burndown Chart: A Complete Guide to Creating, Reading, and Using One",
-    "url": "https://slack.com/blog/productivity/burndown-chart?utm_source=tldrproduct",
-    "summary": "Learn what a burndown chart is, how to create and read one, and when to use it vs. a burn-up chart.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://slack.com/blog/productivity/burndown-chart"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Miscellaneous",
-    "title": "Your Customers Already Told You What to Build",
-    "url": "https://chrislema.com/customers-already-told-you-what-to-build?utm_source=tldrproduct",
-    "summary": "Mapping customer segments to features reveals product strengths, blind spots, and desired functionality. While AI efficiently processes large text volumes, human judgment remains essential for defining segments and making strategic decisions.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://chrislema.com/customers-already-told-you-what-to-build"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Miscellaneous",
-    "title": "Nudge, nudge, shove",
-    "url": "https://jennywanger.com/articles/nudge-nudge-shove/?utm_source=tldrproduct",
-    "summary": "Leaders attempting organizational change often fail by using a sudden, heavy-handed approach that alienates employees and fuels resistance. Instead, break major transitions into smaller, iterative steps called nudges, paired with continuous explanations. This incremental guidance achieves sustainable behavior change far more effectively than mandates.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://jennywanger.com/articles/nudge-nudge-shove"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Quick Links",
-    "title": "Best of AWS re:Invent",
-    "url": "https://aws.amazon.com/best-of-reinvent/?trk=b3cc5abe-9851-467f-80bc-9d5f8ca43dcc&sc_channel=display+ads",
-    "summary": "See what this week's new launches mean for your team, plus 60+ top AWS re:Invent sessions, free and virtual on December 15. Register for free.",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://aws.amazon.com/best-of-reinvent"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Quick Links",
-    "title": "Dylan Field on why early Figma users told him to charge for a free product",
-    "url": "https://threadreaderapp.com/thread/2128255453088080380.html?utm_source=tldrproduct",
-    "summary": "Dylan Field shares that early Figma users urged him to charge for the product, as offering it for free made companies doubt its legitimacy and hindered enterprise adoption.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2128255453088080380.html"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-04",
-    "section": "Quick Links",
-    "title": "How to Build a Software Factory",
-    "url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief?utm_source=tldrproduct",
-    "summary": "This article details how an engineering team achieves extreme throughput by merging tens of thousands of pull requests using automated workflows.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://tomtunguz.com/dan-shiebler-office-hours-debrief"
-   }
-  ],
   "webdev": [
    {
     "newsletter": "webdev",
@@ -691,6 +557,140 @@
     "kind": null,
     "sponsored": false,
     "key": "https://cloudnativenow.com/contributed-content/playwright-api-testing-for-canary-rollouts-gating-promotion-on-real-api-checks"
+   }
+  ],
+  "product": [
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "News & Trends",
+    "title": "Product Vision & Roadmapping",
+    "url": "https://blog.ravi-mehta.com/p/product-vision-and-roadmapping?utm_source=tldrproduct",
+    "summary": "Effective product vision and roadmapping translate strategy into an aspirational, executable direction by working backward from a long-term North Star. Focusing solely on short-term metrics can mislead teams, especially in rapid AI development where customer problems evolve far slower than technical solutions.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.ravi-mehta.com/p/product-vision-and-roadmapping"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "News & Trends",
+    "title": "Make Room for Product Thinking",
+    "url": "https://amycmitchell.substack.com/p/make-room-for-product-thinking?utm_source=tldrproduct",
+    "summary": "Product managers can maintain strategic alignment across functions by translating technical improvements into customer outcomes and business value. A shared Value-to-Commitment Matrix helps teams track functional contributions, monitor value drift, and focus on critical execution exceptions without micromanaging daily details.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://amycmitchell.substack.com/p/make-room-for-product-thinking"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Opinions & Tutorials",
+    "title": "When Growth Was a Product Problem",
+    "url": "https://dataanalysis.substack.com/p/back-to-basics-when-growth-was-product?utm_source=tldrproduct",
+    "summary": "Product growth should be driven by foundational value, retention, and user understanding rather than superficial tactics like paywalls. This piece outlines how to analyze retention curves, measure user engagement without large datasets, predict lifetime value early, and decompose metrics through growth accounting.",
+    "read_minutes": 18,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://dataanalysis.substack.com/p/back-to-basics-when-growth-was-product"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Opinions & Tutorials",
+    "title": "Your Next Customer May Not Be Human",
+    "url": "https://www.forrester.com/blogs/ai-agents-as-customers/?utm_source=tldrproduct",
+    "summary": "As AI agents increasingly interact directly with software, data, and APIs, product managers must optimize experiences for non-human customers. Agents prioritize speed, efficiency, and machine-readable interfaces over human layouts, so companies should expand customer research and build dedicated agent modes alongside traditional interfaces.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://forrester.com/blogs/ai-agents-as-customers"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Resources & Tools",
+    "title": "The PM's second brain: How to cut through the AI noise and lead with context",
+    "url": "https://www.thoughtworks.com/en-us/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context?utm_source=tldrproduct",
+    "summary": "Building a centralized \"Second Brain\" manages context and reduces information overload. Organizing business goals, bets, and research into versioned folders with an automated operations manual enables teams to run discovery and generate structured status reports faster.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thoughtworks.com/en-us/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Resources & Tools",
+    "title": "Burndown Chart: A Complete Guide to Creating, Reading, and Using One",
+    "url": "https://slack.com/blog/productivity/burndown-chart?utm_source=tldrproduct",
+    "summary": "Learn what a burndown chart is, how to create and read one, and when to use it vs. a burn-up chart.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://slack.com/blog/productivity/burndown-chart"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Miscellaneous",
+    "title": "Your Customers Already Told You What to Build",
+    "url": "https://chrislema.com/customers-already-told-you-what-to-build?utm_source=tldrproduct",
+    "summary": "Mapping customer segments to features reveals product strengths, blind spots, and desired functionality. While AI efficiently processes large text volumes, human judgment remains essential for defining segments and making strategic decisions.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://chrislema.com/customers-already-told-you-what-to-build"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Miscellaneous",
+    "title": "Nudge, nudge, shove",
+    "url": "https://jennywanger.com/articles/nudge-nudge-shove/?utm_source=tldrproduct",
+    "summary": "Leaders attempting organizational change often fail by using a sudden, heavy-handed approach that alienates employees and fuels resistance. Instead, break major transitions into smaller, iterative steps called nudges, paired with continuous explanations. This incremental guidance achieves sustainable behavior change far more effectively than mandates.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://jennywanger.com/articles/nudge-nudge-shove"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Quick Links",
+    "title": "Best of AWS re:Invent",
+    "url": "https://aws.amazon.com/best-of-reinvent/?trk=b3cc5abe-9851-467f-80bc-9d5f8ca43dcc&sc_channel=display+ads",
+    "summary": "See what this week's new launches mean for your team, plus 60+ top AWS re:Invent sessions, free and virtual on December 15. Register for free.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://aws.amazon.com/best-of-reinvent"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Quick Links",
+    "title": "Dylan Field on why early Figma users told him to charge for a free product",
+    "url": "https://threadreaderapp.com/thread/2128255453088080380.html?utm_source=tldrproduct",
+    "summary": "Dylan Field shares that early Figma users urged him to charge for the product, as offering it for free made companies doubt its legitimacy and hindered enterprise adoption.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2128255453088080380.html"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-04",
+    "section": "Quick Links",
+    "title": "How to Build a Software Factory",
+    "url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief?utm_source=tldrproduct",
+    "summary": "This article details how an engineering team achieves extreme throughput by merging tens of thousands of pull requests using automated workflows.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://tomtunguz.com/dan-shiebler-office-hours-debrief"
    }
   ],
   "marketing": [
