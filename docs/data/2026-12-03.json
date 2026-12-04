@@ -502,18 +502,6 @@
     "newsletter": "webdev",
     "date": "2026-12-03",
     "section": "Miscellaneous",
-    "title": "Anthropic & OpenAI Should Release Their Secret Internal Models",
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap?utm_source=tldrdev",
-    "summary": "Dwarkesh Patel proposes amending Dario Amodei's pacing waiting period so frontier labs cannot use a new model for recursive self-improvement until it has been publicly deployed for 90 days. He argues that requiring public-grade alignment first reduces misalignment risk, alerts the public and lawmakers, and cools winner-take-all race dynamics, and urges Anthropic and OpenAI to start their waiting clocks only after external release.",
-    "read_minutes": 18,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://dwarkesh.com/p/no-internal-external-gap"
-   },
-   {
-    "newsletter": "webdev",
-    "date": "2026-12-03",
-    "section": "Miscellaneous",
     "title": "TLA+ Model Checking 4,600x Faster on a GPU",
     "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/?utm_source=tldrdev",
     "summary": "warpspec compiles a TLA+ spec into a bit-packed no_std Rust state machine and searches its state graph on an NVIDIA GPU or across CPU cores. On PaxosCommit, an RTX 5090 finished in 3.65 seconds versus 4 hours and 40 minutes for TLC, while reporting the same distinct states, generated states, and search depth.",
@@ -533,6 +521,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.cloudflare.com/varlock-joins-cloudflare"
+   },
+   {
+    "newsletter": "webdev",
+    "date": "2026-12-03",
+    "section": "Miscellaneous",
+    "title": "Anthropic & OpenAI Should Release Their Secret Internal Models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap?utm_source=tldrdev",
+    "summary": "Dwarkesh Patel proposes amending Dario Amodei's pacing waiting period so frontier labs cannot use a new model for recursive self-improvement until it has been publicly deployed for 90 days. He argues that requiring public-grade alignment first reduces misalignment risk, alerts the public and lawmakers, and cools winner-take-all race dynamics, and urges Anthropic and OpenAI to start their waiting clocks only after external release.",
+    "read_minutes": 18,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://dwarkesh.com/p/no-internal-external-gap"
    },
    {
     "newsletter": "webdev",
