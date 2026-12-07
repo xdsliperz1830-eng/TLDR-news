@@ -837,6 +837,188 @@
     "key": "https://arxiv.org/abs/2612.04701"
    }
   ],
+  "design": [
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "News & Trends",
+    "title": "Amid Reorganization, Automattic Buys an AI Design Tool for WordPress",
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/?utm_source=tldrdesign",
+    "summary": "WordPress.com parent Automattic has acquired Miles, an AI design agent that turns prompts, existing sites or documents into a design brief and website direction. Finished designs export as block WordPress themes for further editing. The deal lands amid executive departures, boardroom drama, and multiple layoffs at the company.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "News & Trends",
+    "title": "Figma Brings Its Live Design Canvas into ChatGPT",
+    "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT?utm_source=tldrdesign",
+    "summary": "Figma's updated plugin brings its design canvas into ChatGPT, where teammates can work on the same file together. Users can select elements to give ChatGPT context, edit designs directly, or ask it to work with frames, components, variables and auto layout. The code editor for code layers and file access settings still require Figma's browser or desktop app.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "News & Trends",
+    "title": "Spotify Wrapped Adds Audio-Reactive Visuals and New Listening Stories",
+    "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/?utm_source=tldrdesign",
+    "summary": "Spotify's 2026 Wrapped uses map-inspired graphics and visuals that react to audio. New features include shareable artist trading cards, a Time Machine for revisiting past listening habits, and Audio Twin, which anonymously pairs listeners in different countries with similar music taste. Wrapped Party also lets friends join within 24 hours instead of requiring everyone to play at the same time.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Opinions & Tutorials",
+    "title": "How can ‘good taste' become your ultimate competitive advantage?",
+    "url": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage?utm_source=tldrdesign",
+    "summary": "As generative AI makes design production faster and more accessible, discerning which ideas are worth pursuing becomes an increasingly valuable skill. Design teams can differentiate their organizations by articulating distinctive design principles, cultivating creative judgment across departments, and ensuring that products retain a recognizable brand personality. Connecting design quality to measurable business outcomes and customer experience metrics helps establish taste as a strategic competency rather than a subjective aesthetic preference.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Opinions & Tutorials",
+    "title": "The Discipline of Deletion",
+    "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion?utm_source=tldrdesign",
+    "summary": "AI lets student teams build polished apps quickly, yet impressive is not the same as valuable when features pile up without adding up. With creation now cheap, the central design skill shifts toward reduction: spotting what doesn't belong and taking it away. Every element should be questioned until each remaining decision can be justified.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://gabrielvaldivia.com/notes/the-discipline-of-deletion"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Opinions & Tutorials",
+    "title": "Design systems are also beautiful",
+    "url": "https://www.robin-cannon.com/p/design-systems-are-also-beautiful?utm_source=tldrdesign",
+    "summary": "As design systems become increasingly structured for AI consumption, their underlying organization offers opportunities to appreciate them beyond their role as technical infrastructure. Robin Cannon developed an interactive visualization tool that transforms public design system documentation into three-dimensional constellations, with points representing actual pages and connections reflecting existing links. The AI-assisted development process also revealed the limitations of technically sound specifications, as repeated iterations required human creative direction to move from functional but uninspiring interfaces toward the intended visual experience.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://robin-cannon.com/p/design-systems-are-also-beautiful"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Launches & Tools",
+    "title": "Close Q4 with proof. Start 2027 ready to scale.",
+    "url": "https://advertise.tldr.tech/book-a-campaign/?utm_source=tldrdesign&utm_medium=newsletter&utm_campaign=secondary12072026&sp=14vzokhUWr3pHvk9sTi4FOjL",
+    "summary": "Reach 8 million developers, AI experts, security engineers, and founders across 14 newsletters. Plaid built $382K in pipeline from one placement. Book your Q4 campaign .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://advertise.tldr.tech/book-a-campaign"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Launches & Tools",
+    "title": "The Fastest Way to Edit Your Website",
+    "url": "https://letter.dev/commandl?utm_source=tldrdesign",
+    "summary": "Press ⌘L on your own site. Type over the words, and circle what's wrong or talk it through. Then, Letter opens the pull request.",
+    "read_minutes": null,
+    "kind": "website",
+    "sponsored": false,
+    "key": "https://letter.dev/commandl"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Launches & Tools",
+    "title": "Build Terminal Apps with HTML, CSS, and DOM",
+    "url": "https://termdom.org/?utm_source=tldrdesign",
+    "summary": "TermDOM renders HTML and CSS in the terminal. It draws a real DOM and redraws when it changes, so you can write terminal apps with plain JavaScript or any frontend framework.",
+    "read_minutes": null,
+    "kind": "website",
+    "sponsored": false,
+    "key": "https://termdom.org/"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Launches & Tools",
+    "title": "Design Custom Chat Widgets for n8n",
+    "url": "https://n8nchatui.com/?utm_source=tldrdesign",
+    "summary": "Easily design and customize beautiful chat widgets for your n8n workflows, and embed them into any website without writing a single line of code.",
+    "read_minutes": null,
+    "kind": "website",
+    "sponsored": false,
+    "key": "https://n8nchatui.com/"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Miscellaneous",
+    "title": "A Design System AI Can Build From",
+    "url": "https://nayaramarques.com/design-system?utm_source=tldrdesign",
+    "summary": "Component libraries alone leave AI tools guessing which component fits a job and building missing parts without saying so. The framework adds a contract for every component, rules written as concrete values, automated checks that score each screen, and triage for new parts. In a test of one feature built three times each way, only the framework sent every new part to triage with a label.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://nayaramarques.com/design-system"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Miscellaneous",
+    "title": "Design Systems 101",
+    "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=tldrdesign",
+    "summary": "Design systems help organizations manage design at scale through reusable components, interface patterns, style guides, and shared implementation standards that reduce redundancy and improve consistency. Effective systems require dedicated multidisciplinary teams, continuous maintenance, clear documentation, and organizational support to remain useful as products evolve. Organizations can adopt an existing system, customize one, or develop their own, depending on their resources, requirements, and desired level of brand differentiation.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://nngroup.com/articles/design-systems-101"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Miscellaneous",
+    "title": "Play draws on the language of protest to rebrand Midi Health",
+    "url": "https://www.designweek.co.uk/play-draws-on-the-language-of-protest-to-rebrand-midi-health/?utm_source=tldrdesign",
+    "summary": "Studio Play has redesigned Midi Health's visual identity and digital experience as the company expands from specialized menopause care into a comprehensive women's healthcare platform. Moving away from subdued wellness branding, the identity draws inspiration from protest graphics and introduces a custom variable typeface based on Dinamo's ABC Repro that adapts between assertive campaign messaging and reassuring patient communications. The redesign also restructures the digital journey from homepage to appointment booking, helping patients better understand their symptoms and feel confident seeking care.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://designweek.co.uk/play-draws-on-the-language-of-protest-to-rebrand-midi-health"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Adobe Isn't \"Just Ticking a Box\" – How Diversity is Shaping Its Products",
+    "url": "https://www.creativebloq.com/features/adobe-isnt-just-ticking-a-box-how-diversity-is-shaping-its-products?utm_source=tldrdesign",
+    "summary": "Adobe's Black Employee Network, led by Karen Robinson, frames inclusivity as essential to building tools that serve every community rather than a box to tick.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://creativebloq.com/features/adobe-isnt-just-ticking-a-box-how-diversity-is-shaping-its-products"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "50 Artists Were Commissioned by Rockstar to Create the In-Game Murals Seen in GTA VI",
+    "url": "https://mymodernmet.com/gta-vi-artists-murals/?utm_source=tldrdesign",
+    "summary": "Rockstar commissioned 50 street artists, curated by agency 1XRUN, to paint the murals of GTA VI's Stockyard District, a digital take on Miami's Wynwood.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://mymodernmet.com/gta-vi-artists-murals"
+   }
+  ],
   "marketing": [
    {
     "newsletter": "marketing",
@@ -1007,188 +1189,6 @@
     "key": "https://mashable.com/tech/holiday-commercials-say-no-to-ai"
    }
   ],
-  "design": [
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "News & Trends",
-    "title": "Amid Reorganization, Automattic Buys an AI Design Tool for WordPress",
-    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/?utm_source=tldrdesign",
-    "summary": "WordPress.com parent Automattic has acquired Miles, an AI design agent that turns prompts, existing sites or documents into a design brief and website direction. Finished designs export as block WordPress themes for further editing. The deal lands amid executive departures, boardroom drama, and multiple layoffs at the company.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "News & Trends",
-    "title": "Spotify Wrapped Adds Audio-Reactive Visuals and New Listening Stories",
-    "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/?utm_source=tldrdesign",
-    "summary": "Spotify's 2026 Wrapped uses map-inspired graphics and visuals that react to audio. New features include shareable artist trading cards, a Time Machine for revisiting past listening habits, and Audio Twin, which anonymously pairs listeners in different countries with similar music taste. Wrapped Party also lets friends join within 24 hours instead of requiring everyone to play at the same time.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "News & Trends",
-    "title": "Figma Brings Its Live Design Canvas into ChatGPT",
-    "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT?utm_source=tldrdesign",
-    "summary": "Figma's updated plugin brings its design canvas into ChatGPT, where teammates can work on the same file together. Users can select elements to give ChatGPT context, edit designs directly, or ask it to work with frames, components, variables and auto layout. The code editor for code layers and file access settings still require Figma's browser or desktop app.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Opinions & Tutorials",
-    "title": "How can ‘good taste' become your ultimate competitive advantage?",
-    "url": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage?utm_source=tldrdesign",
-    "summary": "As generative AI makes design production faster and more accessible, discerning which ideas are worth pursuing becomes an increasingly valuable skill. Design teams can differentiate their organizations by articulating distinctive design principles, cultivating creative judgment across departments, and ensuring that products retain a recognizable brand personality. Connecting design quality to measurable business outcomes and customer experience metrics helps establish taste as a strategic competency rather than a subjective aesthetic preference.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Opinions & Tutorials",
-    "title": "The Discipline of Deletion",
-    "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion?utm_source=tldrdesign",
-    "summary": "AI lets student teams build polished apps quickly, yet impressive is not the same as valuable when features pile up without adding up. With creation now cheap, the central design skill shifts toward reduction: spotting what doesn't belong and taking it away. Every element should be questioned until each remaining decision can be justified.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://gabrielvaldivia.com/notes/the-discipline-of-deletion"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Opinions & Tutorials",
-    "title": "Design systems are also beautiful",
-    "url": "https://www.robin-cannon.com/p/design-systems-are-also-beautiful?utm_source=tldrdesign",
-    "summary": "As design systems become increasingly structured for AI consumption, their underlying organization offers opportunities to appreciate them beyond their role as technical infrastructure. Robin Cannon developed an interactive visualization tool that transforms public design system documentation into three-dimensional constellations, with points representing actual pages and connections reflecting existing links. The AI-assisted development process also revealed the limitations of technically sound specifications, as repeated iterations required human creative direction to move from functional but uninspiring interfaces toward the intended visual experience.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://robin-cannon.com/p/design-systems-are-also-beautiful"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Launches & Tools",
-    "title": "Close Q4 with proof. Start 2027 ready to scale.",
-    "url": "https://advertise.tldr.tech/book-a-campaign/?utm_source=tldrdesign&utm_medium=newsletter&utm_campaign=secondary12072026&sp=14vzokhUWr3pHvk9sTi4FOjL",
-    "summary": "Reach 8 million developers, AI experts, security engineers, and founders across 14 newsletters. Plaid built $382K in pipeline from one placement. Book your Q4 campaign .",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://advertise.tldr.tech/book-a-campaign"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Launches & Tools",
-    "title": "The Fastest Way to Edit Your Website",
-    "url": "https://letter.dev/commandl?utm_source=tldrdesign",
-    "summary": "Press ⌘L on your own site. Type over the words, and circle what's wrong or talk it through. Then, Letter opens the pull request.",
-    "read_minutes": null,
-    "kind": "website",
-    "sponsored": false,
-    "key": "https://letter.dev/commandl"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Launches & Tools",
-    "title": "Build Terminal Apps with HTML, CSS, and DOM",
-    "url": "https://termdom.org/?utm_source=tldrdesign",
-    "summary": "TermDOM renders HTML and CSS in the terminal. It draws a real DOM and redraws when it changes, so you can write terminal apps with plain JavaScript or any frontend framework.",
-    "read_minutes": null,
-    "kind": "website",
-    "sponsored": false,
-    "key": "https://termdom.org/"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Launches & Tools",
-    "title": "Design Custom Chat Widgets for n8n",
-    "url": "https://n8nchatui.com/?utm_source=tldrdesign",
-    "summary": "Easily design and customize beautiful chat widgets for your n8n workflows, and embed them into any website without writing a single line of code.",
-    "read_minutes": null,
-    "kind": "website",
-    "sponsored": false,
-    "key": "https://n8nchatui.com/"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Miscellaneous",
-    "title": "A Design System AI Can Build From",
-    "url": "https://nayaramarques.com/design-system?utm_source=tldrdesign",
-    "summary": "Component libraries alone leave AI tools guessing which component fits a job and building missing parts without saying so. The framework adds a contract for every component, rules written as concrete values, automated checks that score each screen, and triage for new parts. In a test of one feature built three times each way, only the framework sent every new part to triage with a label.",
-    "read_minutes": 15,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://nayaramarques.com/design-system"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Miscellaneous",
-    "title": "Design Systems 101",
-    "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=tldrdesign",
-    "summary": "Design systems help organizations manage design at scale through reusable components, interface patterns, style guides, and shared implementation standards that reduce redundancy and improve consistency. Effective systems require dedicated multidisciplinary teams, continuous maintenance, clear documentation, and organizational support to remain useful as products evolve. Organizations can adopt an existing system, customize one, or develop their own, depending on their resources, requirements, and desired level of brand differentiation.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://nngroup.com/articles/design-systems-101"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Miscellaneous",
-    "title": "Play draws on the language of protest to rebrand Midi Health",
-    "url": "https://www.designweek.co.uk/play-draws-on-the-language-of-protest-to-rebrand-midi-health/?utm_source=tldrdesign",
-    "summary": "Studio Play has redesigned Midi Health's visual identity and digital experience as the company expands from specialized menopause care into a comprehensive women's healthcare platform. Moving away from subdued wellness branding, the identity draws inspiration from protest graphics and introduces a custom variable typeface based on Dinamo's ABC Repro that adapts between assertive campaign messaging and reassuring patient communications. The redesign also restructures the digital journey from homepage to appointment booking, helping patients better understand their symptoms and feel confident seeking care.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://designweek.co.uk/play-draws-on-the-language-of-protest-to-rebrand-midi-health"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Quick Links",
-    "title": "Adobe Isn't \"Just Ticking a Box\" – How Diversity is Shaping Its Products",
-    "url": "https://www.creativebloq.com/features/adobe-isnt-just-ticking-a-box-how-diversity-is-shaping-its-products?utm_source=tldrdesign",
-    "summary": "Adobe's Black Employee Network, led by Karen Robinson, frames inclusivity as essential to building tools that serve every community rather than a box to tick.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://creativebloq.com/features/adobe-isnt-just-ticking-a-box-how-diversity-is-shaping-its-products"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Quick Links",
-    "title": "50 Artists Were Commissioned by Rockstar to Create the In-Game Murals Seen in GTA VI",
-    "url": "https://mymodernmet.com/gta-vi-artists-murals/?utm_source=tldrdesign",
-    "summary": "Rockstar commissioned 50 street artists, curated by agency 1XRUN, to paint the murals of GTA VI's Stockyard District, a digital take on Miami's Wynwood.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://mymodernmet.com/gta-vi-artists-murals"
-   }
-  ],
   "founders": [
    {
     "newsletter": "founders",
@@ -1206,18 +1206,6 @@
     "newsletter": "founders",
     "date": "2026-12-07",
     "section": "Headlines & Trends",
-    "title": "AI is making capital & labor interchangeable",
-    "url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable?utm_source=tldrfounders",
-    "summary": "Capital and labor used to convert into each other slowly and through people. Capital can now buy cognitive labor directly. This makes the two far more fungible than classical economic frameworks anticipated.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-07",
-    "section": "Headlines & Trends",
     "title": "Shopify's VP Product on how AI agents change e-commerce",
     "url": "https://www.growth-memo.com/p/special-episode-shopifys-vp-product?utm_source=tldrfounders",
     "summary": "Shopify's AI-driven orders surged 3.3x year-over-year in Q3, though the volume remains low. AI shoppers increasingly bypass homepages, landing directly on product pages, requiring merchants to enhance their product pages with richer content. Shopify's Catalog aids in discovering niche products, particularly benefiting long-tail merchants, while agentic shopping mainly impacts staple goods rather than discretionary items.",
@@ -1225,6 +1213,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://growth-memo.com/p/special-episode-shopifys-vp-product"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-07",
+    "section": "Headlines & Trends",
+    "title": "AI is making capital & labor interchangeable",
+    "url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable?utm_source=tldrfounders",
+    "summary": "Capital and labor used to convert into each other slowly and through people. Capital can now buy cognitive labor directly. This makes the two far more fungible than classical economic frameworks anticipated.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable"
    },
    {
     "newsletter": "founders",
@@ -1594,18 +1594,6 @@
     "newsletter": "it",
     "date": "2026-12-07",
     "section": "News & Trends",
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/?utm_source=tldrit",
-    "summary": "Anything is discontinuing its AI application development platform, with editing ending December 11 and hosting ending January 4. The shutdown highlights the operational risks of building business applications on emerging AI platforms. Application portability, source code ownership, and infrastructure independence deserve greater consideration when evaluating low-code and AI development tools.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-07",
-    "section": "News & Trends",
     "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/?utm_source=tldrit",
     "summary": "Google plans to stop trusting certificate authority keys using ECDSA P-256 beginning March 15, accelerating its transition toward post-quantum cryptography. The announcement follows growing concerns about recent AI-driven cryptographic research. Enterprise IT teams should begin reviewing their certificate inventories, certificate chains, and dependencies on affected certificate authorities.",
@@ -1613,6 +1601,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-07",
+    "section": "News & Trends",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/?utm_source=tldrit",
+    "summary": "Anything is discontinuing its AI application development platform, with editing ending December 11 and hosting ending January 4. The shutdown highlights the operational risks of building business applications on emerging AI platforms. Application portability, source code ownership, and infrastructure independence deserve greater consideration when evaluating low-code and AI development tools.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
    },
    {
     "newsletter": "it",
@@ -1678,18 +1678,6 @@
     "newsletter": "it",
     "date": "2026-12-07",
     "section": "Launches & Partnerships",
-    "title": "The 10 Hottest Networking Startups Of 2026",
-    "url": "https://www.crn.com/news/networking/2026/the-10-hottest-networking-startups-of-2026?utm_source=tldrit",
-    "summary": "CRN highlights ten emerging networking companies addressing AI infrastructure, optical interconnects, private 5G, and network automation. The list includes Aria Networks, Highway 9 Networks, NetBox Labs, Nexthop, and Upscale AI. The growing investment in networking startups reflects the increasingly important role of connectivity and data movement in enterprise infrastructure performance.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://crn.com/news/networking/2026/the-10-hottest-networking-startups-of-2026"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-07",
-    "section": "Launches & Partnerships",
     "title": "AWS Expands Amazon Quick With AI-Native Apps, Industry Tools That Hold Partner Opportunities",
     "url": "https://www.crn.com/news/ai/2026/aws-expands-amazon-quick-with-ai-native-productivity-apps-new-partner-opportunities?utm_source=tldrit",
     "summary": "AWS is expanding Amazon Quick into a broader workplace productivity platform with AI-native documents, spreadsheets, and presentations. Quick Docs has begun rolling out, while Quick Sheets and Quick Slides are expected to enter preview in January. AWS is also partnering with HP to bring Quick to select AI PCs, positioning itself more directly against established enterprise productivity platforms.",
@@ -1697,6 +1685,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://crn.com/news/ai/2026/aws-expands-amazon-quick-with-ai-native-productivity-apps-new-partner-opportunities"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-07",
+    "section": "Launches & Partnerships",
+    "title": "The 10 Hottest Networking Startups Of 2026",
+    "url": "https://www.crn.com/news/networking/2026/the-10-hottest-networking-startups-of-2026?utm_source=tldrit",
+    "summary": "CRN highlights ten emerging networking companies addressing AI infrastructure, optical interconnects, private 5G, and network automation. The list includes Aria Networks, Highway 9 Networks, NetBox Labs, Nexthop, and Upscale AI. The growing investment in networking startups reflects the increasingly important role of connectivity and data movement in enterprise infrastructure performance.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://crn.com/news/networking/2026/the-10-hottest-networking-startups-of-2026"
    },
    {
     "newsletter": "it",
