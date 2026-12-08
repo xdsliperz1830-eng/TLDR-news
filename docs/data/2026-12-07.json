@@ -219,6 +219,236 @@
     "key": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
    }
   ],
+  "ai": [
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "",
+    "title": "\"Where Did My Tokens Go?\" - watch CJ Avilla from Anthropic debug with Sentry",
+    "url": "https://sentry.io/resources/claude-otel-workshop/?utm_source=tldr&utm_medium=paid-community&utm_campaign=agenttracing-fy27q4-anthropicworkshop&utm_content=newsletter-ai-primary-ondemand-register_header_where_my_tokens&utm_term=2026-12-07",
+    "summary": "CJ Avilla - member of technical staff from Anthropic - sent his Claude Platform OpenTelemetry data to Sentry and found an old project still burning tokens . This recorded workshop (ungated) follows that trace, and the next one. You'll learn how to find ghost token burn, implement Sentry tracing on Claude agent tool calls, and where to fix problems - the prompt, the tool, or the service behind it. Watch the recorded workshop - no email required",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://sentry.io/resources/claude-otel-workshop"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Headlines & Launches",
+    "title": "OpenAI and Anthropic Joint Statement on Cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/?utm_source=tldrai",
+    "summary": "OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models. The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Headlines & Launches",
+    "title": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says",
+    "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/?utm_source=tldrai",
+    "summary": "Google CEO Sundar Pichai posted on X that Gemini app usage is at all-time highs following the release of Gemini 4 Neon. Neon is relatively affordable, extremely fast, remarkably intelligent, and free of affect. Google has processed over 100 trillion cumulative tokens so far on Neon, which launched last month. Google AI Ultra subscribers, who pay $100 per month, have more than doubled.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Deep Dives & Analysis",
+    "title": "Benchmarking the benchmarks",
+    "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/?utm_source=tldrai",
+    "summary": "Official benchmark verifiers inaccurately assess solutions, failing to approve nearly 30% of valid ones and inappropriately passing 21% of faulty ones. This inaccuracy skews model rankings, favoring weaker models and penalizing stronger ones, as seen in several benchmarks like Terminal-Bench and Harvey LAB. Attempts to patch these grading issues result in unresolved discrepancies and introduce new errors, highlighting the structural limits of static verification in handling complex, open-ended tasks.",
+    "read_minutes": 37,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://fidian.ai/blog/benchmarking-the-benchmarks"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Deep Dives & Analysis",
+    "title": "Inference Routing",
+    "url": "https://ss.ekzhang.com/p/inference-routing?utm_source=tldrai",
+    "summary": "Inference routing is about pooling compute to serve LLM inference. Systems that route requests and scale compute need to support new hardware and parallelism strategies, and have creative economics to smooth out load. We are still missing a true understanding of inference performance. This post provides an overview of the field that covers the inference performance model, local routing and KV cache systems, global routing, model routing, security, and much more.",
+    "read_minutes": 30,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ss.ekzhang.com/p/inference-routing"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Deep Dives & Analysis",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=tldrai",
+    "summary": "Labs should consider using pretraining loss as a metric to pace AI development. Despite its benefits, loss doesn't account for reinforcement learning (RL) progress and can be manipulated, incentivizing more RL use, which might pose more risks. Combining loss with other metrics like capability indexes and enforcing transparency could create a balanced pacing strategy for AI advancements.",
+    "read_minutes": 17,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://anthropic.com/research/measuring-capabilities-pacing-frontier"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Engineering & Research",
+    "title": "For teams running SAP + AWS processes, the hardest part is the handoff",
+    "url": "https://www.redwood.com/resource/aws-step-functions-sap-orchestration/?utm_source=tldr&utm_medium=listing&utm_campaign=ai_secondary&sp=h1475RQLg2B2-o2h4Spbri9s",
+    "summary": "Polling SAP from Step Functions every minute for six hours means 1,000+ state transitions, hundreds of Lambda invocations per run and risks false alarms. See how RunMyJobs by Redwood works alongside Step Functions to hand off between SAP and AWS. Read the ungated guide or schedule an AWS orchestration demo .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://redwood.com/resource/aws-step-functions-sap-orchestration"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Engineering & Research",
+    "title": "Google DeepMind's Formal Papers",
+    "url": "https://github.com/google-deepmind/formal-papers?utm_source=tldrai",
+    "summary": "Formal Papers is Google DeepMind's open collection of math and computer science papers rewritten in Lean, a language whose proofs a computer can check. AI systems wrote the Lean versions autonomously, drawing on a shared library of reusable definitions and theorems.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/google-deepmind/formal-papers"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Engineering & Research",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://microsoft.github.io/FreeHand/?utm_source=tldrai",
+    "summary": "Freehand is a general-purpose harness that gives models a shell, their own memory, and a meter, and lets the model decide everything else. It makes models better, cheaper, and faster at the same time. Freehand outscores the first-party harnesses of every model in tests and runs fastest on average.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://microsoft.github.io/FreeHand"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Engineering & Research",
+    "title": "OpenAI Preprint Claims to Disprove Smooth Poincaré Conjecture",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026?utm_source=tldrai",
+    "summary": "OpenAI posted an AI-written preprint claiming to disprove the smooth four-dimensional Poincaré conjecture. It constructs exotic four-spheres, shapes the conjecture says cannot exist. OpenAI cautions that results in its math repository that aren't formally verified could have errors.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Miscellaneous",
+    "title": "OpenAI Is Restricting Independent Evaluators, Apollo Says",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/?utm_source=tldrai",
+    "summary": "OpenAI has limited Apollo Research's safety evaluation to a narrow slice of one model's training, an Apollo executive says. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement learning run to date.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Miscellaneous",
+    "title": "Juice",
+    "url": "https://tryjuice.ai/manifesto?utm_source=tldrai",
+    "summary": "Juice is a new kind of LLM trained to behave and reason as a designer. It is trained to be an advisor for when designers need help with taste. The model is currently available as a research preview app. Users can copy code and use community designs as inspiration and references for their next idea.",
+    "read_minutes": null,
+    "kind": "website",
+    "sponsored": false,
+    "key": "https://tryjuice.ai/manifesto"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Going viral shouldn't mean going down",
+    "url": "https://ad.doubleclick.net/ddm/trackclk/N572608.5847589TLDRMEDIALLC/B37008924.458219085;dc_trk_aid=652494889;dc_trk_cid=266009823;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+    "summary": "Microsoft Azure autoscales when traffic spikes—adjusting capacity automatically so you can skip the scramble. With more global regions than any other cloud provider, you've always got room to grow. Scale with Azure →",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://ad.doubleclick.net/ddm/trackclk/N572608.5847589TLDRMEDIALLC/B37008924.458219085;dc_trk_aid=652494889;dc_trk_cid=266009823;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "50% off DeepSeek V4.1 Flash 1017 - API",
+    "url": "https://verda.com/models/deepseek-v4-1-flash?utm_source=tldr&utm_medium=email&utm_campaign=tldr_inference_q4_2026&utm_content=quicklinks_20261203_headline",
+    "summary": "Verda Inference offers model APIs with optimized performance at unbeatable prices. DeepSeek V4.1 Flash 1017 pricing per 1M tokens: $0.30 → $0.15 input $0.012 → $0.006 cached input $1.20 → $0.60 output You can get an extra 75% off your next top-up. Use our code TLDR-75 at the checkout. Try model API →",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://verda.com/models/deepseek-v4-1-flash"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Training reasoning models without annotated rationales",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/?utm_source=tldrai",
+    "summary": "Commitment tuning is a Google method that trains reasoning models using only questions and their final answers.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Higgs Realtime 1.5: smarter, faster, cheaper",
+    "url": "https://www.boson.ai/blog/higgs-realtime-1-5?utm_source=tldrai",
+    "summary": "Higgs Realtime allows developers to build realtime voice assistants over WebSocket with streaming audio, text, turn detection, and tool calling.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://boson.ai/blog/higgs-realtime-1-5"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Colossus 2",
+    "url": "https://threadreaderapp.com/thread/2129507934644396418.html?utm_source=tldrai",
+    "summary": "Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2129507934644396418.html"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Intelligence as a Resource",
+    "url": "https://arxiv.org/abs/2612.04545?utm_source=tldrai",
+    "summary": "An engineering- and institution-centered ontology better captures how frontier AIs operate and inherently preserves far greater human agency over their governance than alternatives.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://arxiv.org/abs/2612.04545"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "The Case for AI Systems Engineering",
+    "url": "https://latent.space/p/aisys/?utm_source=tldrai",
+    "summary": "AI Systems Engineering should adopt a systems thinking approach to address the constraints of AI implementation.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://latent.space/p/aisys"
+   }
+  ],
   "webdev": [
    {
     "newsletter": "webdev",
@@ -514,18 +744,6 @@
     "newsletter": "infosec",
     "date": "2026-12-07",
     "section": "Strategies & Tactics",
-    "title": "The Clock Starts Before Day Zero",
-    "url": "https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/?utm_source=tldrinfosec",
-    "summary": "Amazon's honeypots caught an exploitation attempt against PHP2Shell (CVE-2026-109618/109619) four days before PHP published its advisories, and Chainguard shipped patched images six hours before PHP did. KEV analysis found that about one in five KEV additions over three years landed on or before the day the CVE record went public, while Project Zero's deadline is set to drop from 90 days to 30 by 2028. Vulnerability teams should start measuring exposure from the earliest public signal, such as leaked IDs, pre-announcements, or distributor builds, and should watch vendor advisories rather than only CVE feeds, keeping a mitigation path ready before the patch exists.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-07",
-    "section": "Strategies & Tactics",
     "title": "What 22 AI Agent Attacks on Active Directory Did, and Where SlashID Catches Them",
     "url": "https://www.slashid.dev/blog/ai-agents-active-directory-takeover/?utm_source=tldrinfosec",
     "summary": "SlashID pointed ARTEX and a 450-line single-agent loop, driven by five models, at a three-domain AD lab 22 times, and the agents took a first domain in a median of 19 minutes using only old misconfigurations. The usual chain was a web shell, a local admin password reused by the domain admin, forged cross-trust tickets or ESC1/ESC4 certificates to reach the forest root, and finally a stolen CA key through a LAPS read. SlashID is a vendor and ran its own lab, but the defender lessons hold regardless: deploy LAPS everywhere, treat CAs and child-domain admins as tier 0, fix vulnerable templates, turn off RC4, and automate responses, since the median warning before a domain fell was about 10 minutes.",
@@ -533,6 +751,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://slashid.dev/blog/ai-agents-active-directory-takeover"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-07",
+    "section": "Strategies & Tactics",
+    "title": "The Clock Starts Before Day Zero",
+    "url": "https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/?utm_source=tldrinfosec",
+    "summary": "Amazon's honeypots caught an exploitation attempt against PHP2Shell (CVE-2026-109618/109619) four days before PHP published its advisories, and Chainguard shipped patched images six hours before PHP did. KEV analysis found that about one in five KEV additions over three years landed on or before the day the CVE record went public, while Project Zero's deadline is set to drop from 90 days to 30 by 2028. Vulnerability teams should start measuring exposure from the earliest public signal, such as leaked IDs, pre-announcements, or distributor builds, and should watch vendor advisories rather than only CVE feeds, keeping a mitigation path ready before the patch exists.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero"
    },
    {
     "newsletter": "infosec",
@@ -545,18 +775,6 @@
     "kind": "sponsor",
     "sponsored": true,
     "key": "https://sentra.io/lp/forrester-2026"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-07",
-    "section": "Launches & Tools",
-    "title": "policy-bot",
-    "url": "https://github.com/palantir/policy-bot?utm_source=tldrinfosec",
-    "summary": "policy-bot is a GitHub app for enforcing approval policies on pull requests. It does this by creating a status check, which can be configured as a required status check.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/palantir/policy-bot"
    },
    {
     "newsletter": "infosec",
@@ -585,6 +803,18 @@
    {
     "newsletter": "infosec",
     "date": "2026-12-07",
+    "section": "Launches & Tools",
+    "title": "policy-bot",
+    "url": "https://github.com/palantir/policy-bot?utm_source=tldrinfosec",
+    "summary": "policy-bot is a GitHub app for enforcing approval policies on pull requests. It does this by creating a status check, which can be configured as a required status check.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/palantir/policy-bot"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-07",
     "section": "Miscellaneous",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren't an immediate threat'",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/?utm_source=tldrinfosec",
@@ -598,18 +828,6 @@
     "newsletter": "infosec",
     "date": "2026-12-07",
     "section": "Miscellaneous",
-    "title": "Session Desktop Keeps Its Database Key in Plain Text",
-    "url": "https://chocapikk.com/posts/2026/session-desktop-database-key-plaintext/?utm_source=tldrinfosec",
-    "summary": "Unless the user set an app password, Session Desktop saved the raw SQLCipher key for its encrypted message database in plain text in config.json, in the same profile folder as the database. That meant infostealers, synced backups, or anyone with access to the files could read every message and attachment. This was a design Session inherited from Signal Desktop, which moved its key into the OS keychain in 2024, while Session's mobile apps already kept their keys in the Android Keystore and iOS Keychain. Lobstein also measured Session's onion-routing network and found 1,230 nodes, with twelve operator addresses running half of them, four hosting providers holding 71%, and 15% of nodes sharing infrastructure with the project's official seed servers.",
-    "read_minutes": 21,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://chocapikk.com/posts/2026/session-desktop-database-key-plaintext"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-07",
-    "section": "Miscellaneous",
     "title": "Chrome will stop trusting popular HTTPS certificates in March",
     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/?utm_source=tldrinfosec",
     "summary": "Google will stop trusting ECDSA P-256 CA keys in Chrome on March 15, 2027. Sites with certificate chains containing a P-256 CA will trigger a full-page warning. In November, 27.5 percent of new TLS certificates were signed by P-256-issuing CAs. Google tells authorities to move to CNSA 1.0 keys as HSTS sites with unupdated certificates will become unreachable in Chrome.",
@@ -617,6 +835,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-07",
+    "section": "Miscellaneous",
+    "title": "Session Desktop Keeps Its Database Key in Plain Text",
+    "url": "https://chocapikk.com/posts/2026/session-desktop-database-key-plaintext/?utm_source=tldrinfosec",
+    "summary": "Unless the user set an app password, Session Desktop saved the raw SQLCipher key for its encrypted message database in plain text in config.json, in the same profile folder as the database. That meant infostealers, synced backups, or anyone with access to the files could read every message and attachment. This was a design Session inherited from Signal Desktop, which moved its key into the OS keychain in 2024, while Session's mobile apps already kept their keys in the Android Keystore and iOS Keychain. Lobstein also measured Session's onion-routing network and found 1,230 nodes, with twelve operator addresses running half of them, four hosting providers holding 71%, and 15% of nodes sharing infrastructure with the project's official seed servers.",
+    "read_minutes": 21,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://chocapikk.com/posts/2026/session-desktop-database-key-plaintext"
    },
    {
     "newsletter": "infosec",
@@ -646,18 +876,6 @@
     "newsletter": "infosec",
     "date": "2026-12-07",
     "section": "Quick Links",
-    "title": "Woolworths says 14 million Australian customers' data exposed in cyber breach",
-    "url": "https://www.reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/?utm_source=tldrinfosec",
-    "summary": "Woolworths confirmed hackers accessed a database holding personal records for 14 million Australian customers, about half the population.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-07",
-    "section": "Quick Links",
     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
     "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html?utm_source=tldrinfosec",
     "summary": "Italian vendor Robco SpA hid UltraMob in a MySupport app on Apple's App Store for six months which was downloaded fewer than 5,000 times and stole WhatsApp chats, photos, contacts, location, and microphone audio.",
@@ -665,6 +883,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Woolworths says 14 million Australian customers' data exposed in cyber breach",
+    "url": "https://www.reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/?utm_source=tldrinfosec",
+    "summary": "Woolworths confirmed hackers accessed a database holding personal records for 14 million Australian customers, about half the population.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04"
    }
   ],
   "devops": [
@@ -1084,18 +1314,6 @@
     "newsletter": "design",
     "date": "2026-12-07",
     "section": "Opinions & Tutorials",
-    "title": "How can ‘good taste' become your ultimate competitive advantage?",
-    "url": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage?utm_source=tldrdesign",
-    "summary": "As generative AI makes design production faster and more accessible, discerning which ideas are worth pursuing becomes an increasingly valuable skill. Design teams can differentiate their organizations by articulating distinctive design principles, cultivating creative judgment across departments, and ensuring that products retain a recognizable brand personality. Connecting design quality to measurable business outcomes and customer experience metrics helps establish taste as a strategic competency rather than a subjective aesthetic preference.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-07",
-    "section": "Opinions & Tutorials",
     "title": "The Discipline of Deletion",
     "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion?utm_source=tldrdesign",
     "summary": "AI lets student teams build polished apps quickly, yet impressive is not the same as valuable when features pile up without adding up. With creation now cheap, the central design skill shifts toward reduction: spotting what doesn't belong and taking it away. Every element should be questioned until each remaining decision can be justified.",
@@ -1115,6 +1333,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://robin-cannon.com/p/design-systems-are-also-beautiful"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-07",
+    "section": "Opinions & Tutorials",
+    "title": "How can ‘good taste' become your ultimate competitive advantage?",
+    "url": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage?utm_source=tldrdesign",
+    "summary": "As generative AI makes design production faster and more accessible, discerning which ideas are worth pursuing becomes an increasingly valuable skill. Design teams can differentiate their organizations by articulating distinctive design principles, cultivating creative judgment across departments, and ensuring that products retain a recognizable brand personality. Connecting design quality to measurable business outcomes and customer experience metrics helps establish taste as a strategic competency rather than a subjective aesthetic preference.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage"
    },
    {
     "newsletter": "design",
@@ -1544,18 +1774,6 @@
     "newsletter": "founders",
     "date": "2026-12-07",
     "section": "Quick Links",
-    "title": "Let a Bot Manage Your Email",
-    "url": "https://davidcummings.org/2026/12/05/let-a-bot-manage-your-email?utm_source=tldrfounders",
-    "summary": "Proactive AI agents can efficiently manage and prioritize email communication.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://davidcummings.org/2026/12/05/let-a-bot-manage-your-email"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-07",
-    "section": "Quick Links",
     "title": "Your attention costs $100k",
     "url": "https://tornikeo.com/your-attention-costs-100k?utm_source=tldrfounders",
     "summary": "For an AI launch on X, cluster launch posts in the first hour instead of spreading them across the week.",
@@ -1599,21 +1817,21 @@
     "kind": null,
     "sponsored": false,
     "key": "https://shopify.engineering/bfcm-war-room"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Let a Bot Manage Your Email",
+    "url": "https://davidcummings.org/2026/12/05/let-a-bot-manage-your-email?utm_source=tldrfounders",
+    "summary": "Proactive AI agents can efficiently manage and prioritize email communication.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://davidcummings.org/2026/12/05/let-a-bot-manage-your-email"
    }
   ],
   "crypto": [
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-07",
-    "section": "Markets & Business",
-    "title": "NSA weighs limits on AI cryptography research",
-    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823?utm_source=tldrcrypto",
-    "summary": "The NSA has shared proposed rules with AI companies. The proposals would require security clearances for staff doing sensitive cryptography work, limit commercial models' ability to find algorithm weaknesses, and give the NSA a first look at major code-breaking findings. Google halted cryptography research in November, and OpenAI and Anthropic also paused similar work, reportedly at the NSA's request. It couldn't be confirmed whether the proposals will become binding or who would enforce them. In a joint statement, OpenAI and Anthropic said they are adding safeguards against their models helping with attacks, and quoted cryptographer Shafi Goldwasser, warning that slowing legitimate research won't stop adversaries.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
-   },
    {
     "newsletter": "crypto",
     "date": "2026-12-07",
@@ -1625,6 +1843,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-07",
+    "section": "Markets & Business",
+    "title": "NSA weighs limits on AI cryptography research",
+    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823?utm_source=tldrcrypto",
+    "summary": "The NSA has shared proposed rules with AI companies. The proposals would require security clearances for staff doing sensitive cryptography work, limit commercial models' ability to find algorithm weaknesses, and give the NSA a first look at major code-breaking findings. Google halted cryptography research in November, and OpenAI and Anthropic also paused similar work, reportedly at the NSA's request. It couldn't be confirmed whether the proposals will become binding or who would enforce them. In a joint statement, OpenAI and Anthropic said they are adding safeguards against their models helping with attacks, and quoted cryptographer Shafi Goldwasser, warning that slowing legitimate research won't stop adversaries.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
    },
    {
     "newsletter": "crypto",
@@ -2078,18 +2308,6 @@
     "newsletter": "it",
     "date": "2026-12-07",
     "section": "Miscellaneous",
-    "title": "How Much Energy and Water Does One AI Prompt Actually Use?",
-    "url": "https://www.artificialintelligencemadesimple.com/p/how-much-energy-and-water-does-one?utm_source=tldrit",
-    "summary": "Published estimates of the energy and water resource costs of AI prompts vary wildly due to the differences in methodology, such as whether off-site electricity generation is included in water calculations. It is estimated that a standard prompt consumes roughly 0.24 to 0.42 Wh of electricity and 1.2 to 2.0 mL of water on the average US grid, with electricity generation accounting for the vast majority of water consumption. Token length, context size, and extensive reasoning chains can dramatically increase active GPU energy consumption per query.",
-    "read_minutes": 18,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://artificialintelligencemadesimple.com/p/how-much-energy-and-water-does-one"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-07",
-    "section": "Miscellaneous",
     "title": "What's new in Windows 365: November 2026 recap",
     "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/what%E2%80%99s-new-in-windows-365-november-2026-recap/4558779?utm_source=tldrit",
     "summary": "Microsoft's latest Windows 365 roundup covers improvements to cloud streaming, endpoint protection, provisioning, monitoring, and license utilization. Application protection policies for unmanaged Windows devices are now in public preview, alongside AI-assisted Cloud PC troubleshooting within Intune. Microsoft is also expanding capabilities for AI agents to interact with legacy enterprise applications through governed Cloud PCs.",
@@ -2097,6 +2315,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/what%E2%80%99s-new-in-windows-365-november-2026-recap/4558779"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-07",
+    "section": "Miscellaneous",
+    "title": "How Much Energy and Water Does One AI Prompt Actually Use?",
+    "url": "https://www.artificialintelligencemadesimple.com/p/how-much-energy-and-water-does-one?utm_source=tldrit",
+    "summary": "Published estimates of the energy and water resource costs of AI prompts vary wildly due to the differences in methodology, such as whether off-site electricity generation is included in water calculations. It is estimated that a standard prompt consumes roughly 0.24 to 0.42 Wh of electricity and 1.2 to 2.0 mL of water on the average US grid, with electricity generation accounting for the vast majority of water consumption. Token length, context size, and extensive reasoning chains can dramatically increase active GPU energy consumption per query.",
+    "read_minutes": 18,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://artificialintelligencemadesimple.com/p/how-much-energy-and-water-does-one"
    },
    {
     "newsletter": "it",
@@ -2284,18 +2514,6 @@
     "newsletter": "hardware",
     "date": "2026-12-07",
     "section": "Quick Links",
-    "title": "Micron Is \"Pretty Much Out\" of Smartphone Storage",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-pretty-much-mobile-nand-130525592.html?utm_source=tldrhardware",
-    "summary": "Micron CEO Sanjay Mehrotra confirmed the company has all but stopped making mobile NAND and is putting its flash into data center SSDs for AI, though it still makes mobile DRAM.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://finance.yahoo.com/markets/stocks/articles/micron-pretty-much-mobile-nand-130525592.html"
-   },
-   {
-    "newsletter": "hardware",
-    "date": "2026-12-07",
-    "section": "Quick Links",
     "title": "Cornell Gets $15M to Build a Computing Stack for Sand-Grain-Sized Robots",
     "url": "https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots?utm_source=tldrhardware",
     "summary": "Cornell's NSF-funded Mikros project, with UVA, Berkeley, and Maryland, aims to build hardware and software that let swarms of 40 to 70 micron robots run programs on their own within tight limits on size, power, and compute.",
@@ -2303,236 +2521,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots"
-   }
-  ],
-  "ai": [
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "",
-    "title": "\"Where Did My Tokens Go?\" - watch CJ Avilla from Anthropic debug with Sentry",
-    "url": "https://sentry.io/resources/claude-otel-workshop/?utm_source=tldr&utm_medium=paid-community&utm_campaign=agenttracing-fy27q4-anthropicworkshop&utm_content=newsletter-ai-primary-ondemand-register_header_where_my_tokens&utm_term=2026-12-07",
-    "summary": "CJ Avilla - member of technical staff from Anthropic - sent his Claude Platform OpenTelemetry data to Sentry and found an old project still burning tokens . This recorded workshop (ungated) follows that trace, and the next one. You'll learn how to find ghost token burn, implement Sentry tracing on Claude agent tool calls, and where to fix problems - the prompt, the tool, or the service behind it. Watch the recorded workshop - no email required",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://sentry.io/resources/claude-otel-workshop"
    },
    {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Headlines & Launches",
-    "title": "OpenAI and Anthropic Joint Statement on Cryptography",
-    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/?utm_source=tldrai",
-    "summary": "OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models. The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Headlines & Launches",
-    "title": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says",
-    "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/?utm_source=tldrai",
-    "summary": "Google CEO Sundar Pichai posted on X that Gemini app usage is at all-time highs following the release of Gemini 4 Neon. Neon is relatively affordable, extremely fast, remarkably intelligent, and free of affect. Google has processed over 100 trillion cumulative tokens so far on Neon, which launched last month. Google AI Ultra subscribers, who pay $100 per month, have more than doubled.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Deep Dives & Analysis",
-    "title": "Benchmarking the benchmarks",
-    "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/?utm_source=tldrai",
-    "summary": "Official benchmark verifiers inaccurately assess solutions, failing to approve nearly 30% of valid ones and inappropriately passing 21% of faulty ones. This inaccuracy skews model rankings, favoring weaker models and penalizing stronger ones, as seen in several benchmarks like Terminal-Bench and Harvey LAB. Attempts to patch these grading issues result in unresolved discrepancies and introduce new errors, highlighting the structural limits of static verification in handling complex, open-ended tasks.",
-    "read_minutes": 37,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://fidian.ai/blog/benchmarking-the-benchmarks"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Deep Dives & Analysis",
-    "title": "Inference Routing",
-    "url": "https://ss.ekzhang.com/p/inference-routing?utm_source=tldrai",
-    "summary": "Inference routing is about pooling compute to serve LLM inference. Systems that route requests and scale compute need to support new hardware and parallelism strategies, and have creative economics to smooth out load. We are still missing a true understanding of inference performance. This post provides an overview of the field that covers the inference performance model, local routing and KV cache systems, global routing, model routing, security, and much more.",
-    "read_minutes": 30,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://ss.ekzhang.com/p/inference-routing"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Deep Dives & Analysis",
-    "title": "Measuring model capabilities for pacing the frontier",
-    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=tldrai",
-    "summary": "Labs should consider using pretraining loss as a metric to pace AI development. Despite its benefits, loss doesn't account for reinforcement learning (RL) progress and can be manipulated, incentivizing more RL use, which might pose more risks. Combining loss with other metrics like capability indexes and enforcing transparency could create a balanced pacing strategy for AI advancements.",
-    "read_minutes": 17,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://anthropic.com/research/measuring-capabilities-pacing-frontier"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Engineering & Research",
-    "title": "For teams running SAP + AWS processes, the hardest part is the handoff",
-    "url": "https://www.redwood.com/resource/aws-step-functions-sap-orchestration/?utm_source=tldr&utm_medium=listing&utm_campaign=ai_secondary&sp=h1475RQLg2B2-o2h4Spbri9s",
-    "summary": "Polling SAP from Step Functions every minute for six hours means 1,000+ state transitions, hundreds of Lambda invocations per run and risks false alarms. See how RunMyJobs by Redwood works alongside Step Functions to hand off between SAP and AWS. Read the ungated guide or schedule an AWS orchestration demo .",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://redwood.com/resource/aws-step-functions-sap-orchestration"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Engineering & Research",
-    "title": "Google DeepMind's Formal Papers",
-    "url": "https://github.com/google-deepmind/formal-papers?utm_source=tldrai",
-    "summary": "Formal Papers is Google DeepMind's open collection of math and computer science papers rewritten in Lean, a language whose proofs a computer can check. AI systems wrote the Lean versions autonomously, drawing on a shared library of reusable definitions and theorems.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/google-deepmind/formal-papers"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Engineering & Research",
-    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-    "url": "https://microsoft.github.io/FreeHand/?utm_source=tldrai",
-    "summary": "Freehand is a general-purpose harness that gives models a shell, their own memory, and a meter, and lets the model decide everything else. It makes models better, cheaper, and faster at the same time. Freehand outscores the first-party harnesses of every model in tests and runs fastest on average.",
-    "read_minutes": 12,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://microsoft.github.io/FreeHand"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Engineering & Research",
-    "title": "OpenAI Preprint Claims to Disprove Smooth Poincaré Conjecture",
-    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026?utm_source=tldrai",
-    "summary": "OpenAI posted an AI-written preprint claiming to disprove the smooth four-dimensional Poincaré conjecture. It constructs exotic four-spheres, shapes the conjecture says cannot exist. OpenAI cautions that results in its math repository that aren't formally verified could have errors.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Miscellaneous",
-    "title": "OpenAI Is Restricting Independent Evaluators, Apollo Says",
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/?utm_source=tldrai",
-    "summary": "OpenAI has limited Apollo Research's safety evaluation to a narrow slice of one model's training, an Apollo executive says. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement learning run to date.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Miscellaneous",
-    "title": "Juice",
-    "url": "https://tryjuice.ai/manifesto?utm_source=tldrai",
-    "summary": "Juice is a new kind of LLM trained to behave and reason as a designer. It is trained to be an advisor for when designers need help with taste. The model is currently available as a research preview app. Users can copy code and use community designs as inspiration and references for their next idea.",
-    "read_minutes": null,
-    "kind": "website",
-    "sponsored": false,
-    "key": "https://tryjuice.ai/manifesto"
-   },
-   {
-    "newsletter": "ai",
+    "newsletter": "hardware",
     "date": "2026-12-07",
     "section": "Quick Links",
-    "title": "50% off DeepSeek V4.1 Flash 1017 - API",
-    "url": "https://verda.com/models/deepseek-v4-1-flash?utm_source=tldr&utm_medium=email&utm_campaign=tldr_inference_q4_2026&utm_content=quicklinks_20261203_headline",
-    "summary": "Verda Inference offers model APIs with optimized performance at unbeatable prices. DeepSeek V4.1 Flash 1017 pricing per 1M tokens: $0.30 → $0.15 input $0.012 → $0.006 cached input $1.20 → $0.60 output You can get an extra 75% off your next top-up. Use our code TLDR-75 at the checkout. Try model API →",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://verda.com/models/deepseek-v4-1-flash"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Quick Links",
-    "title": "Going viral shouldn't mean going down",
-    "url": "https://ad.doubleclick.net/ddm/trackclk/N572608.5847589TLDRMEDIALLC/B37008924.458219085;dc_trk_aid=652494889;dc_trk_cid=266009823;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
-    "summary": "Microsoft Azure autoscales when traffic spikes—adjusting capacity automatically so you can skip the scramble. With more global regions than any other cloud provider, you've always got room to grow. Scale with Azure →",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://ad.doubleclick.net/ddm/trackclk/N572608.5847589TLDRMEDIALLC/B37008924.458219085;dc_trk_aid=652494889;dc_trk_cid=266009823;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Quick Links",
-    "title": "Training reasoning models without annotated rationales",
-    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/?utm_source=tldrai",
-    "summary": "Commitment tuning is a Google method that trains reasoning models using only questions and their final answers.",
-    "read_minutes": 7,
+    "title": "Micron Is \"Pretty Much Out\" of Smartphone Storage",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-pretty-much-mobile-nand-130525592.html?utm_source=tldrhardware",
+    "summary": "Micron CEO Sanjay Mehrotra confirmed the company has all but stopped making mobile NAND and is putting its flash into data center SSDs for AI, though it still makes mobile DRAM.",
+    "read_minutes": 3,
     "kind": null,
     "sponsored": false,
-    "key": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Quick Links",
-    "title": "Higgs Realtime 1.5: smarter, faster, cheaper",
-    "url": "https://www.boson.ai/blog/higgs-realtime-1-5?utm_source=tldrai",
-    "summary": "Higgs Realtime allows developers to build realtime voice assistants over WebSocket with streaming audio, text, turn detection, and tool calling.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://boson.ai/blog/higgs-realtime-1-5"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Quick Links",
-    "title": "The Case for AI Systems Engineering",
-    "url": "https://latent.space/p/aisys/?utm_source=tldrai",
-    "summary": "AI Systems Engineering should adopt a systems thinking approach to address the constraints of AI implementation.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://latent.space/p/aisys"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Quick Links",
-    "title": "Colossus 2",
-    "url": "https://threadreaderapp.com/thread/2129507934644396418.html?utm_source=tldrai",
-    "summary": "Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2129507934644396418.html"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Quick Links",
-    "title": "Intelligence as a Resource",
-    "url": "https://arxiv.org/abs/2612.04545?utm_source=tldrai",
-    "summary": "An engineering- and institution-centered ontology better captures how frontier AIs operate and inherently preserves far greater human agency over their governance than alternatives.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://arxiv.org/abs/2612.04545"
+    "key": "https://finance.yahoo.com/markets/stocks/articles/micron-pretty-much-mobile-nand-130525592.html"
    }
   ]
  }
