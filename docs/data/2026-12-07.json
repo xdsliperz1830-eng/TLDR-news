@@ -416,18 +416,6 @@
     "newsletter": "ai",
     "date": "2026-12-07",
     "section": "Quick Links",
-    "title": "Colossus 2",
-    "url": "https://threadreaderapp.com/thread/2129507934644396418.html?utm_source=tldrai",
-    "summary": "Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2129507934644396418.html"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-07",
-    "section": "Quick Links",
     "title": "Intelligence as a Resource",
     "url": "https://arxiv.org/abs/2612.04545?utm_source=tldrai",
     "summary": "An engineering- and institution-centered ontology better captures how frontier AIs operate and inherently preserves far greater human agency over their governance than alternatives.",
@@ -447,6 +435,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://latent.space/p/aisys"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-07",
+    "section": "Quick Links",
+    "title": "Colossus 2",
+    "url": "https://threadreaderapp.com/thread/2129507934644396418.html?utm_source=tldrai",
+    "summary": "Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2129507934644396418.html"
    }
   ],
   "webdev": [
