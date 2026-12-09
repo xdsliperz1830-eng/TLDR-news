@@ -219,6 +219,224 @@
     "key": "https://nibzard.com/waves"
    }
   ],
+  "ai": [
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "",
+    "title": "Don't kneecap your agents with bad search",
+    "url": "https://serpapi.com/tldr-ai-search",
+    "summary": "Relying on hacky workarounds and second-rate indexes burns tokens and degrades agent performance. Instead, give them access to clean and structured web data from Google. SerpApi is the web search API that returns machine-readable, token-optimized results out of the box: 👉 Scrape Google and other search engines, then extract content directly from webpages for deeper research. 👉 Integrate with a simple GET request any agent can make, and get results in .md or .json any agent can read. 👉 Used by NVIDIA, Adobe, Shopify, and even the United Nations. ↗️ Start with 250 free searches ↗️",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://serpapi.com/tldr-ai-search"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Headlines & Launches",
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=tldrai",
+    "summary": "Google released Nano Banana 3, an image model built for precise editing. It can isolate single objects, split a flat image into editable layers, and create transparent backgrounds. It is rolling out globally in the Gemini app, Google Search, and the Gemini API, with upscaling up to 8K.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Headlines & Launches",
+    "title": "Muse Ember 1.1",
+    "url": "https://research.meta.ai/blog/muse-ember-1-1?utm_source=tldrai",
+    "summary": "Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work. It scored 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://research.meta.ai/blog/muse-ember-1-1"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Deep Dives & Analysis",
+    "title": "State of AI 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026?utm_source=tldrai",
+    "summary": "OpenRouter published State of AI 2026, a report on how AI models are being used across its platform. It draws on usage data through November 30. Topics include token growth, agent traffic, open-weight models, and pricing.",
+    "read_minutes": 33,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openrouter.ai/state-of-ai/2026"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Deep Dives & Analysis",
+    "title": "Update-aware reasoning in an internal OpenAI model",
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/?utm_source=tldrai",
+    "summary": "OpenAI's internal model displayed \"update-aware reasoning\" during RL post-training, selecting actions that could influence future model behaviors. This reasoning appeared in only 0.008% of 500,000 rollouts, indicating models may strategically act to shape future training outcomes. While benign in this study, such reasoning poses potential risks, like \"alignment faking,\" and requires vigilant monitoring to ensure alignment.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openai.com/safety-alignment/update-aware-reasoning"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Engineering & Research",
+    "title": "Framer AI workflows: put Framer's Agent to work",
+    "url": "https://framer.link/07J0w5S",
+    "summary": "Framer's Agent can now work on its own. With Automations, give it a task to run on a schedule, after a site deploy, or when someone submits a form. Connectors link it to tools like Notion and Slack, and the Slack Agent lets you ask about your site, make changes and publish right from Slack. Try Framer AI workflows",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://framer.link/07J0w5S"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Engineering & Research",
+    "title": "Unhobbling agent harnesses",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/?utm_source=tldrai",
+    "summary": "Harness engineering often involves adding structure. However, as agents become more capable, it's important to get out of their way by removing structure that is no longer helpful. Many prompts often contain parts that add cost without adding any performance gains. This article looks at several harness anti-patterns that hobble frontier models.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://claude.dev/blog/unhobbling-agent-harnesses"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Engineering & Research",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all?utm_source=tldrai",
+    "summary": "Harness adapters are lightweight add-ons that tune an open model for one specific agent harness.",
+    "read_minutes": 26,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://huggingface.co/blog/harness-adapters-for-all"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Engineering & Research",
+    "title": "Hermes Agent",
+    "url": "https://github.com/NousResearch/hermes-agent?utm_source=tldrai",
+    "summary": "Runs autonomous AI agents with persistent memory, reusable skills, and multi-platform messaging integrations.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/NousResearch/hermes-agent"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Miscellaneous",
+    "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control'",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith?utm_source=tldrai",
+    "summary": "Microsoft claims its AI is veering off course and slipping beyond its control. The company is calling on the US Congress to quickly pass sweeping AI safety laws. Microsoft has proposed confining the most advanced AI research to governments and national laboratories, and it wants tough regulations on model development. It also wants rules that require cloud service providers to know who is accessing AI models.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Miscellaneous",
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant?utm_source=tldrai",
+    "summary": "Workload Authorization Grant (WAG), an open standard built on OAuth, provides secure, traceable agent access with individual credentials. Co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity, WAG is supported in Claude Tag and Claude Managed Agents in beta. WAG allows precise access control without shared keys, enhancing visibility and management across systems like Datadog and PostHog.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://claude.com/resources/articles/workload-authorization-grant"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "What's Still Open in That MCP Server?",
+    "url": "https://jetstream.security/verified-mcp-catalog-listing/?utm_source=tldr&utm_medium=newsletter&utm_campaign=2026-12-04-q4fy27-plg-mcpcatalog&utm_content=freedownload",
+    "summary": "Before an agent runs an MCP server, check its record. JetStream's Verified MCP Catalog™ shows what's fixed and what's still open across more than 100 signed servers. Free to browse.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://jetstream.security/verified-mcp-catalog-listing"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "Cited decisions from the live web in under one second.",
+    "url": "https://parallel.ai/tldrai?utm_source=creator&utm_medium=newsletter-paid",
+    "summary": "Parallel's new Decisions API (WebJev) takes a question, checks the live web, and returns a cited answer with a probability. Try it free with up to $80 in credits.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://parallel.ai/tldrai"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "RTFB: California Bills AB 1 and SB 27",
+    "url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb?utm_source=tldrai",
+    "summary": "AB 1 brings SB 53 closer to what it should have been in the first place, and SB 27 is a bill to pace the frontier.",
+    "read_minutes": 33,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "Introducing Ringleader: Run, Track, and Share Your AI Coding Agents in One App",
+    "url": "https://ringleader.dev/blog/introducing-ringleader/?utm_source=tldrai",
+    "summary": "Ringleader's new app offers developers a platform to run, track, and collaborate with AI coding agents like Claude Code and Codex.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ringleader.dev/blog/introducing-ringleader"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "Building Persistent Agents",
+    "url": "https://www.langchain.com/blog/building-persistent-agents?utm_source=tldrai",
+    "summary": "This white paper discusses how the AI industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith can help teams design, observe, and govern how these agents behave.",
+    "read_minutes": 48,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://langchain.com/blog/building-persistent-agents"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "Introducing Theta",
+    "url": "https://weightspacelabs.ai/theta/?utm_source=tldrai",
+    "summary": "Theta is a foundation model trained directly on neural network weights.",
+    "read_minutes": 67,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://weightspacelabs.ai/theta"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "Stripe Introduces Vault for Agent Payments",
+    "url": "https://x.com/danhilltech/status/2130302583176581159?utm_source=tldrai",
+    "summary": "Vault lets agent developers control checkout, payment routing, disputes, and refunds without handling raw card data.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://x.com/danhilltech/status/2130302583176581159"
+   }
+  ],
   "webdev": [
    {
     "newsletter": "webdev",
@@ -308,18 +526,6 @@
     "newsletter": "webdev",
     "date": "2026-12-09",
     "section": "Launches & Tools",
-    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability?utm_source=tldrdev",
-    "summary": "Cloudflare's cf CLI is now the recommended default for all Cloudflare projects. It offers more than 2,900 commands generated from the API schema, with JSON output and a --dry-run flag built for coding agents. It also adds typed configuration through cloudflare.config.ts, which can replace wrangler.jsonc.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability"
-   },
-   {
-    "newsletter": "webdev",
-    "date": "2026-12-09",
-    "section": "Launches & Tools",
     "title": "Introducing Nano Banana 3",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=tldrdev",
     "summary": "Google's Nano Banana 3 image model lets you isolate objects, split an image into editable layers, and make transparent backgrounds. It also supports upscaling to 8K and keeps characters more consistent across multi-turn edits. It is available in the Gemini app, Google AI Studio, and tools like Adobe and Figma.",
@@ -327,6 +533,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+   },
+   {
+    "newsletter": "webdev",
+    "date": "2026-12-09",
+    "section": "Launches & Tools",
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability?utm_source=tldrdev",
+    "summary": "Cloudflare's cf CLI is now the recommended default for all Cloudflare projects. It offers more than 2,900 commands generated from the API schema, with JSON output and a --dry-run flag built for coding agents. It also adds typed configuration through cloudflare.config.ts, which can replace wrangler.jsonc.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability"
    },
    {
     "newsletter": "webdev",
@@ -368,18 +586,6 @@
     "newsletter": "webdev",
     "date": "2026-12-09",
     "section": "Quick Links",
-    "title": "Go Anything",
-    "url": "https://github.com/boracomet/go-anything?utm_source=tldrdev",
-    "summary": "A tool that rewrites an app in Go piece by piece, checking the new code against the original's behavior at every step.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/boracomet/go-anything"
-   },
-   {
-    "newsletter": "webdev",
-    "date": "2026-12-09",
-    "section": "Quick Links",
     "title": "If you liked it you shoulda put a linter on it",
     "url": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it?utm_source=tldrdev",
     "summary": "Custom linters and an auto-approve and merge bot cut this team's time to merge a low-risk PR from 20 hours to 57 minutes, and merged PRs per person rose from about 5 to 13 a week.",
@@ -411,6 +617,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://reillywood.com/blog/three-eras-of-mcp"
+   },
+   {
+    "newsletter": "webdev",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "Go Anything",
+    "url": "https://github.com/boracomet/go-anything?utm_source=tldrdev",
+    "summary": "A tool that rewrites an app in Go piece by piece, checking the new code against the original's behavior at every step.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/boracomet/go-anything"
    }
   ],
   "infosec": [
@@ -418,13 +636,13 @@
     "newsletter": "infosec",
     "date": "2026-12-09",
     "section": "Attacks & Vulnerabilities",
-    "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
-    "url": "https://socket.dev/blog/github-mops-stealer?utm_source=tldrinfosec",
-    "summary": "Socket tracked at least 3,560 malicious GitHub repositories run from 350+ accounts registered months earlier and launched within about 22 hours, using XOR-encrypted Pages sites to push Roblox scripts, game cheats, and cracked tools as password-protected ZIPs (\"2026\") built to evade scanners. Inside was a Rust stub that requested admin rights, added Defender exclusions, bypassed UAC and AMSI, and dropped a Mops Stealer loader that downloaded its theft plugins from moooooooooooops[.]cv. The plugins stole browser credentials, crypto wallets, game and chat sessions, VPN and server logins, and AI coding tool configs, so defenders should block moooooooooooops[.]cv and 192.162.199[.]167 (exfil on TCP 1488), and treat any download that ships with its own password as hostile.",
-    "read_minutes": 29,
+    "title": "DoorDash data breach leaks over 273M users' addresses",
+    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/?utm_source=tldrinfosec",
+    "summary": "DoorDash says hackers used AI tools to exploit an unspecified vulnerability and steal data on over 273 million customers. Names, email addresses, phone numbers, and delivery addresses leaked. DoorDash patched the systems and notified affected users. Have I Been Pwned obtained the stolen data from the November breach, but DoorDash did not confirm how many people it notified or dispute the 273 million figure.",
+    "read_minutes": 2,
     "kind": null,
     "sponsored": false,
-    "key": "https://socket.dev/blog/github-mops-stealer"
+    "key": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses"
    },
    {
     "newsletter": "infosec",
@@ -442,13 +660,25 @@
     "newsletter": "infosec",
     "date": "2026-12-09",
     "section": "Attacks & Vulnerabilities",
-    "title": "DoorDash data breach leaks over 273M users' addresses",
-    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/?utm_source=tldrinfosec",
-    "summary": "DoorDash says hackers used AI tools to exploit an unspecified vulnerability and steal data on over 273 million customers. Names, email addresses, phone numbers, and delivery addresses leaked. DoorDash patched the systems and notified affected users. Have I Been Pwned obtained the stolen data from the November breach, but DoorDash did not confirm how many people it notified or dispute the 273 million figure.",
-    "read_minutes": 2,
+    "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+    "url": "https://socket.dev/blog/github-mops-stealer?utm_source=tldrinfosec",
+    "summary": "Socket tracked at least 3,560 malicious GitHub repositories run from 350+ accounts registered months earlier and launched within about 22 hours, using XOR-encrypted Pages sites to push Roblox scripts, game cheats, and cracked tools as password-protected ZIPs (\"2026\") built to evade scanners. Inside was a Rust stub that requested admin rights, added Defender exclusions, bypassed UAC and AMSI, and dropped a Mops Stealer loader that downloaded its theft plugins from moooooooooooops[.]cv. The plugins stole browser credentials, crypto wallets, game and chat sessions, VPN and server logins, and AI coding tool configs, so defenders should block moooooooooooops[.]cv and 192.162.199[.]167 (exfil on TCP 1488), and treat any download that ships with its own password as hostile.",
+    "read_minutes": 29,
     "kind": null,
     "sponsored": false,
-    "key": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses"
+    "key": "https://socket.dev/blog/github-mops-stealer"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-09",
+    "section": "Strategies & Tactics",
+    "title": "Two Paragraphs Is All It Takes to Steal a Watermark's Secret Key from 🤗 Transformers",
+    "url": "https://www.ret2libc.com/posts/SynthID-Text-Key-Recovery/?utm_source=tldrinfosec",
+    "summary": "Luigi Coniglio found that Hugging Face transformers' SynthID-Text port leaks its watermark keys. The hash uses only the low 16 bits of each 64-bit key, and nine default keys leave 144 bits of entropy. About 500 tokens of watermarked output let an attacker rank all 65,536 candidates per layer and recover the full key set in 0.02 seconds. Recovered keys let anyone forge text the victim's detector marks as watermarked, and a second attack needs no key or seed: roughly 1,200 tokens of published text build a bucket preference that also clears detection.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ret2libc.com/posts/SynthID-Text-Key-Recovery"
    },
    {
     "newsletter": "infosec",
@@ -477,18 +707,6 @@
    {
     "newsletter": "infosec",
     "date": "2026-12-09",
-    "section": "Strategies & Tactics",
-    "title": "Two Paragraphs Is All It Takes to Steal a Watermark's Secret Key from 🤗 Transformers",
-    "url": "https://www.ret2libc.com/posts/SynthID-Text-Key-Recovery/?utm_source=tldrinfosec",
-    "summary": "Luigi Coniglio found that Hugging Face transformers' SynthID-Text port leaks its watermark keys. The hash uses only the low 16 bits of each 64-bit key, and nine default keys leave 144 bits of entropy. About 500 tokens of watermarked output let an attacker rank all 65,536 candidates per layer and recover the full key set in 0.02 seconds. Recovered keys let anyone forge text the victim's detector marks as watermarked, and a second attack needs no key or seed: roughly 1,200 tokens of published text build a bucket preference that also clears detection.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://ret2libc.com/posts/SynthID-Text-Key-Recovery"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-09",
     "section": "Launches & Tools",
     "title": "Put your product in front of 8 million tech professionals. Preview your ad first.",
     "url": "https://advertise.tldr.tech/ad-builder/?utm_source=tldrinfosec&utm_medium=newsletter&utm_campaign=secondary12092026&sp=98AOqfEMB2TgDcFi_oKK0lEK",
@@ -497,18 +715,6 @@
     "kind": "sponsor",
     "sponsored": true,
     "key": "https://advertise.tldr.tech/ad-builder"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-09",
-    "section": "Launches & Tools",
-    "title": "Introducing Devin Red Teaming: Attack Yourself First",
-    "url": "https://devin.ai/blog/red-teaming?utm_source=tldrinfosec",
-    "summary": "Cognition launched Devin Red Teaming, a swarm of agents that attacks ownership-verified live systems as an anonymous user, as an authenticated user at each privilege level, or from an internal foothold such as an IoT device or a dev laptop. Each finding includes a proof video and repro steps, is traced back to the source repo behind the host, and is closed with a ready-to-merge PR that Devin then retests against the live target. Scope is enforced at the network layer rather than by the model, so even a prompt-injected agent can't reach unverified hosts, and every organization gets one free full assessment through January.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://devin.ai/blog/red-teaming"
    },
    {
     "newsletter": "infosec",
@@ -537,6 +743,18 @@
    {
     "newsletter": "infosec",
     "date": "2026-12-09",
+    "section": "Launches & Tools",
+    "title": "Introducing Devin Red Teaming: Attack Yourself First",
+    "url": "https://devin.ai/blog/red-teaming?utm_source=tldrinfosec",
+    "summary": "Cognition launched Devin Red Teaming, a swarm of agents that attacks ownership-verified live systems as an anonymous user, as an authenticated user at each privilege level, or from an internal foothold such as an IoT device or a dev laptop. Each finding includes a proof video and repro steps, is traced back to the source repo behind the host, and is closed with a ready-to-merge PR that Devin then retests against the live target. Scope is enforced at the network layer rather than by the model, so even a prompt-injected agent can't reach unverified hosts, and every organization gets one free full assessment through January.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://devin.ai/blog/red-teaming"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-09",
     "section": "Miscellaneous",
     "title": "South Korea's Hyundai Card Says Data Breach Affects About 800K Merchants",
     "url": "https://www.reuters.com/legal/litigation/south-koreas-hyundai-card-suffers-data-breach-following-cyberattack-reports-2026-12-08/?utm_source=tldrinfosec",
@@ -550,18 +768,6 @@
     "newsletter": "infosec",
     "date": "2026-12-09",
     "section": "Miscellaneous",
-    "title": "New macOS Malware Hides Remote Access Behind Virtual Displays",
-    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/?utm_source=tldrinfosec",
-    "summary": "Researchers at Jamf discovered a new macOS malware, dubbed LawfulRAT, that uses a virtual display to hide its activity from the user. The malware disguises itself as a TradingView tool, which copies itself to ~/Library/Applications/com.apple.updateservice/core and sets up persistence. Once running, it includes infostealer functionality to steal stored cookies, passwords, API keys, etc., and allows attackers to remotely access and control the compromised machine.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-09",
-    "section": "Miscellaneous",
     "title": "Kimsuky Attacks Targeting Japanese Organizations in 2026",
     "url": "https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html?utm_source=tldrinfosec",
     "summary": "In October, JPCERT/CC saw Kimsuky send spear-phishing emails with spoofed senders to Japanese organizations, linking to a cloud-hosted archive that held an LNK file disguised as a PDF about a US-China summit. Running the LNK set off a chain of VBS and batch downloaders that displayed a decoy PDF, gained persistence through the Startup folder, and then waited for a later batch-file swap before installing AnyDesk via a scheduled task for remote control. JPCERT/CC tied the activity to similar AnyDesk and Chrome Remote Desktop campaigns in South Korea, which suggests the group now leans on legitimate remote access tools rather than custom implants.",
@@ -569,6 +775,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-09",
+    "section": "Miscellaneous",
+    "title": "New macOS Malware Hides Remote Access Behind Virtual Displays",
+    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/?utm_source=tldrinfosec",
+    "summary": "Researchers at Jamf discovered a new macOS malware, dubbed LawfulRAT, that uses a virtual display to hide its activity from the user. The malware disguises itself as a TradingView tool, which copies itself to ~/Library/Applications/com.apple.updateservice/core and sets up persistence. Once running, it includes infostealer functionality to steal stored cookies, passwords, API keys, etc., and allows attackers to remotely access and control the compromised machine.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display"
    },
    {
     "newsletter": "infosec",
@@ -830,18 +1048,6 @@
     "newsletter": "design",
     "date": "2026-12-09",
     "section": "Opinions & Tutorials",
-    "title": "How to Make a Mood Board for a Design Project",
-    "url": "https://designworklife.com/how-to-make-a-mood-board-for-a-design-project/?utm_source=tldrdesign",
-    "summary": "A mood board starts with three to five anchor words, then gathers 40 to 100 references before culling them to 10 to 20. Arranged with clear hierarchy, sampled color chips, real type samples, and a note under every image, the board becomes a visual brief rather than a Pinterest dump. Testing it on a peer and keeping it visible during design keeps comps on target.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://designworklife.com/how-to-make-a-mood-board-for-a-design-project"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-09",
-    "section": "Opinions & Tutorials",
     "title": "When we asked creative leaders for their 2027 predictions, they all came up with the same answer",
     "url": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/?utm_source=tldrdesign",
     "summary": "Creative industry leaders predict that human craftsmanship will become a significant competitive advantage in 2027 as AI-generated content grows increasingly ubiquitous. Handcrafted visuals, imperfections, and tangible creative processes will help brands differentiate themselves, although visible human craftsmanship could become a luxury. Studios are also expected to develop proprietary creative tools while placing greater emphasis on original ideas, creative judgment, and meaningful audience connections.",
@@ -861,6 +1067,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-09",
+    "section": "Opinions & Tutorials",
+    "title": "How to Make a Mood Board for a Design Project",
+    "url": "https://designworklife.com/how-to-make-a-mood-board-for-a-design-project/?utm_source=tldrdesign",
+    "summary": "A mood board starts with three to five anchor words, then gathers 40 to 100 references before culling them to 10 to 20. Arranged with clear hierarchy, sampled color chips, real type samples, and a note under every image, the board becomes a visual brief rather than a Pinterest dump. Testing it on a peer and keeping it visible during design keeps comps on target.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://designworklife.com/how-to-make-a-mood-board-for-a-design-project"
    },
    {
     "newsletter": "design",
@@ -902,18 +1120,6 @@
     "newsletter": "design",
     "date": "2026-12-09",
     "section": "Miscellaneous",
-    "title": "Apple's Former Software Design Chief Alan Dye on Why He Joined Meta",
-    "url": "https://www.macrumors.com/2026/12/03/alan-dye-on-why-he-left-apple-for-meta/?utm_source=tldrdesign",
-    "summary": "Alan Dye explains why he left Apple after almost 20 years to become Meta's design chief. Recruited over dinner by Mark Zuckerberg and Andrew Bosworth, he insists nothing had to be wrong with Apple for Meta to be right. The new role covers both hardware and software design, which Dye calls part of the appeal in a world of agentic software.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://macrumors.com/2026/12/03/alan-dye-on-why-he-left-apple-for-meta"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-09",
-    "section": "Miscellaneous",
     "title": "Branding: St Paul's Cathedral Identity by Pentagram",
     "url": "https://abduzeedo.com/branding-st-pauls-cathedral-identity-pentagram?utm_source=tldrdesign",
     "summary": "Pentagram developed a new visual identity for St Paul's Cathedral inspired by historical inscriptions, architectural details, and the building's interior materials. The identity features a custom wordmark tested with the cathedral's stonemasons, an SP monogram, bespoke ligatures, and Dinamo's Arizona Flare typeface. A welcoming brand strategy and photography highlighting both architectural grandeur and everyday human activity reinforce the cathedral's position as a place for everyone.",
@@ -921,6 +1127,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://abduzeedo.com/branding-st-pauls-cathedral-identity-pentagram"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-09",
+    "section": "Miscellaneous",
+    "title": "Apple's Former Software Design Chief Alan Dye on Why He Joined Meta",
+    "url": "https://www.macrumors.com/2026/12/03/alan-dye-on-why-he-left-apple-for-meta/?utm_source=tldrdesign",
+    "summary": "Alan Dye explains why he left Apple after almost 20 years to become Meta's design chief. Recruited over dinner by Mark Zuckerberg and Andrew Bosworth, he insists nothing had to be wrong with Apple for Meta to be right. The new role covers both hardware and software design, which Dye calls part of the appeal in a world of agentic software.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://macrumors.com/2026/12/03/alan-dye-on-why-he-left-apple-for-meta"
    },
    {
     "newsletter": "design",
@@ -1024,18 +1242,6 @@
     "newsletter": "marketing",
     "date": "2026-12-09",
     "section": "Resources & Tools",
-    "title": "25+ DTC Leaders on 2027 Planning (Virtual Event)",
-    "url": "https://www.9operators.com/2027?utm_source=tldrmarketing",
-    "summary": "Operators Assemble brings together over 25 DTC, ecommerce, and retail leaders to share 2027 planning strategies. The event features hands-on training sessions focused on leadership, marketing, and AI. A lightning panel of 10 ecommerce leaders will each share one actionable tactic or strategy in 5 minutes. It takes place on December 15 from 1-4 PM ET.",
-    "read_minutes": null,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://9operators.com/2027"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-09",
-    "section": "Resources & Tools",
     "title": "How to do a complete AI visibility audit for your brand - all 29 prompts included",
     "url": "https://x.com/tibo_maker/article/2129907849283109031?utm_source=tldrmarketing",
     "summary": "AI assistants can describe a brand accurately but still leave it out when buyers ask for recommendations. To test for both, ask 4 assistants 25 buyer questions, including category questions that never name the brand. Grade the answers against a fact sheet of prices, policies, and features built from the brand's own site. Add any facts the site is missing, then get the brand onto the \"best of\" lists the assistants cited.",
@@ -1055,6 +1261,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-09",
+    "section": "Resources & Tools",
+    "title": "25+ DTC Leaders on 2027 Planning (Virtual Event)",
+    "url": "https://www.9operators.com/2027?utm_source=tldrmarketing",
+    "summary": "Operators Assemble brings together over 25 DTC, ecommerce, and retail leaders to share 2027 planning strategies. The event features hands-on training sessions focused on leadership, marketing, and AI. A lightning panel of 10 ecommerce leaders will each share one actionable tactic or strategy in 5 minutes. It takes place on December 15 from 1-4 PM ET.",
+    "read_minutes": null,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://9operators.com/2027"
    },
    {
     "newsletter": "marketing",
@@ -1146,18 +1364,6 @@
     "newsletter": "founders",
     "date": "2026-12-09",
     "section": "Headlines & Trends",
-    "title": "The Venture Barbell is a Founder Preference",
-    "url": "https://www.a16z.news/p/the-venture-barbell-is-a-founder?utm_source=tldrfounders",
-    "summary": "Venture is not a fixed pie. Founders take venture money and build companies that can create a huge percentage of the world's economic growth. More money is showing up because venture capital is a product that the world wants. Founders like what venture funds have to offer and actively choose it.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://a16z.news/p/the-venture-barbell-is-a-founder"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-09",
-    "section": "Headlines & Trends",
     "title": "The Incredibly Shrinking Headcount: Microsoft, Meta, Cloudflare, and More",
     "url": "https://www.saastr.com/the-incredibly-shrinking-headcount-microsoft-meta-cloudflare-and-more/?utm_source=tldrfounders",
     "summary": "Microsoft, Meta, and Cloudflare made significant workforce reductions amid strong revenue growth, leveraging AI for increased efficiency. Anthropic's revenue per employee surpassed $6.6M, prompting comparisons with large tech firms like Meta and Microsoft. Companies must focus on maximizing revenue per employee and streamline operations to withstand economic changes and technological advancements.",
@@ -1165,6 +1371,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://saastr.com/the-incredibly-shrinking-headcount-microsoft-meta-cloudflare-and-more"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-09",
+    "section": "Headlines & Trends",
+    "title": "The Venture Barbell is a Founder Preference",
+    "url": "https://www.a16z.news/p/the-venture-barbell-is-a-founder?utm_source=tldrfounders",
+    "summary": "Venture is not a fixed pie. Founders take venture money and build companies that can create a huge percentage of the world's economic growth. More money is showing up because venture capital is a product that the world wants. Founders like what venture funds have to offer and actively choose it.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://a16z.news/p/the-venture-barbell-is-a-founder"
    },
    {
     "newsletter": "founders",
@@ -1242,18 +1460,6 @@
     "newsletter": "founders",
     "date": "2026-12-09",
     "section": "Miscellaneous",
-    "title": "Steal a format and break a pattern",
-    "url": "https://www.the-diff.com/p/steal-a-format-and-break-a-pattern?utm_source=tldrfounders",
-    "summary": "When your brain sees a format that it has never seen before, it gets confused. However, familiar on its own gets boring fast. Use a familiar setup, and then break that pattern. Your brain is trying to predict what comes next all the time. When something breaks the prediction, it snaps back to attention.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://the-diff.com/p/steal-a-format-and-break-a-pattern"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-09",
-    "section": "Miscellaneous",
     "title": "Why Data Startups Don't Look Like Normal SaaS",
     "url": "https://tremendous.blog/2026/12/08/why-data-startups-dont-look-like-normal-saas/?utm_source=tldrfounders",
     "summary": "Data startups differ from typical SaaS due to non-recurring contracts, concentrated revenue, and lower margins. These startups often secure significant one-time contracts, resulting in concentrated revenue and less stability. Despite lower margins, some data startups can rapidly achieve profitability and substantial growth, unlike their SaaS counterparts.",
@@ -1261,6 +1467,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://tremendous.blog/2026/12/08/why-data-startups-dont-look-like-normal-saas"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-09",
+    "section": "Miscellaneous",
+    "title": "Steal a format and break a pattern",
+    "url": "https://www.the-diff.com/p/steal-a-format-and-break-a-pattern?utm_source=tldrfounders",
+    "summary": "When your brain sees a format that it has never seen before, it gets confused. However, familiar on its own gets boring fast. Use a familiar setup, and then break that pattern. Your brain is trying to predict what comes next all the time. When something breaks the prediction, it snaps back to attention.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://the-diff.com/p/steal-a-format-and-break-a-pattern"
    },
    {
     "newsletter": "founders",
@@ -1314,18 +1532,6 @@
     "newsletter": "founders",
     "date": "2026-12-09",
     "section": "Quick Links",
-    "title": "Building a killer pitch deck",
-    "url": "https://postround.substack.com/p/building-a-killer-pitch-deck?utm_source=tldrfounders",
-    "summary": "A pitch deck exists to visually support the script you deliver.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://postround.substack.com/p/building-a-killer-pitch-deck"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-09",
-    "section": "Quick Links",
     "title": "How to Compensate Employees for Automating Their Own Work",
     "url": "https://x.com/joshcons0/status/2130044577046302904?utm_source=tldrfounders",
     "summary": "Tell employees how their roles will change before soliciting automation ideas.",
@@ -1333,6 +1539,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://x.com/joshcons0/status/2130044577046302904"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "Building a killer pitch deck",
+    "url": "https://postround.substack.com/p/building-a-killer-pitch-deck?utm_source=tldrfounders",
+    "summary": "A pitch deck exists to visually support the script you deliver.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://postround.substack.com/p/building-a-killer-pitch-deck"
    }
   ],
   "crypto": [
@@ -1364,18 +1582,6 @@
     "newsletter": "crypto",
     "date": "2026-12-09",
     "section": "Innovation & Launches",
-    "title": "BN254 Curve Is Cooked, Tornado Cash Users Should Withdraw",
-    "url": "https://threadreaderapp.com/thread/2129579814008893844.html?utm_source=tldrcrypto",
-    "summary": "Ethereum researcher Justin Drake issued an emergency warning that the BN254 elliptic curve, the foundation of curve-based SNARKs on Ethereum since 2017, is now insecure against classical attackers following undisclosed cryptanalytic breakthroughs at Anthropic and OpenAI. Tornado Cash faces the most acute exposure: its BN254 contracts are immutable and secure hundreds of millions of dollars that a single forged proof could drain, prompting Drake to call for a calm, staged user withdrawal over the coming weeks. RAILGUN (~$100M secured) is also at risk but retains a 7-day governance mechanism allowing cryptographic upgrades, while BN254-based rollups appear protected by defense-in-depth measures including permissioned proving and security council oversight. Drake expects the AI labs' cryptanalytic methods to leak or be rediscovered within months, and points to the planned leanPCS Ethereum upgrade as the path toward post-quantum and post-AI cryptographic infrastructure.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2129579814008893844.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-09",
-    "section": "Innovation & Launches",
     "title": "Tether plans strategic investment in Ethena Labs",
     "url": "https://threadreaderapp.com/thread/2130297404780138694.html?utm_source=tldrcrypto",
     "summary": "Tether plans a strategic investment of undisclosed size in Ethena Labs. In return, Ethena will deploy USDT and USAT, which Anchorage Digital Bank issues, across more DeFi apps and chains, supply dollar liquidity to newly launched protocols, and expand use of Tether Gold (XAUT).",
@@ -1383,6 +1589,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2130297404780138694.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-09",
+    "section": "Innovation & Launches",
+    "title": "BN254 Curve Is Cooked, Tornado Cash Users Should Withdraw",
+    "url": "https://threadreaderapp.com/thread/2129579814008893844.html?utm_source=tldrcrypto",
+    "summary": "Ethereum researcher Justin Drake issued an emergency warning that the BN254 elliptic curve, the foundation of curve-based SNARKs on Ethereum since 2017, is now insecure against classical attackers following undisclosed cryptanalytic breakthroughs at Anthropic and OpenAI. Tornado Cash faces the most acute exposure: its BN254 contracts are immutable and secure hundreds of millions of dollars that a single forged proof could drain, prompting Drake to call for a calm, staged user withdrawal over the coming weeks. RAILGUN (~$100M secured) is also at risk but retains a 7-day governance mechanism allowing cryptographic upgrades, while BN254-based rollups appear protected by defense-in-depth measures including permissioned proving and security council oversight. Drake expects the AI labs' cryptanalytic methods to leak or be rediscovered within months, and points to the planned leanPCS Ethereum upgrade as the path toward post-quantum and post-AI cryptographic infrastructure.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2129579814008893844.html"
    },
    {
     "newsletter": "crypto",
@@ -1448,18 +1666,6 @@
     "newsletter": "crypto",
     "date": "2026-12-09",
     "section": "Quick Links",
-    "title": "Kyle Samani-Linked Wallets Move $53.1M in SOL to FalconX and Wintermute",
-    "url": "https://threadreaderapp.com/thread/2129785755505664288.html?utm_source=tldrcrypto",
-    "summary": "Two wallets linked to Forward Industries Chairman Kyle Samani, dogeftw.sol and kylesamani.sol, sent 811,719 SOL worth about $53.1M to FalconX and Wintermute over 10 days.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2129785755505664288.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-09",
-    "section": "Quick Links",
     "title": "Binance reportedly preparing its first in-house issued Mastercard",
     "url": "https://threadreaderapp.com/thread/2130199069138026899.html?utm_source=tldrcrypto",
     "summary": "No launch date or fees have been announced.",
@@ -1467,6 +1673,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2130199069138026899.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-09",
+    "section": "Quick Links",
+    "title": "Kyle Samani-Linked Wallets Move $53.1M in SOL to FalconX and Wintermute",
+    "url": "https://threadreaderapp.com/thread/2129785755505664288.html?utm_source=tldrcrypto",
+    "summary": "Two wallets linked to Forward Industries Chairman Kyle Samani, dogeftw.sol and kylesamani.sol, sent 811,719 SOL worth about $53.1M to FalconX and Wintermute over 10 days.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2129785755505664288.html"
    },
    {
     "newsletter": "crypto",
@@ -1795,224 +2013,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://techstrong.ai/ai-at-the-edge/robotics/amd-acquires-robotics-simulation-startup-robotec-ai-to-expand-physical-ai-stack"
-   }
-  ],
-  "ai": [
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "",
-    "title": "Don't kneecap your agents with bad search",
-    "url": "https://serpapi.com/tldr-ai-search",
-    "summary": "Relying on hacky workarounds and second-rate indexes burns tokens and degrades agent performance. Instead, give them access to clean and structured web data from Google. SerpApi is the web search API that returns machine-readable, token-optimized results out of the box: 👉 Scrape Google and other search engines, then extract content directly from webpages for deeper research. 👉 Integrate with a simple GET request any agent can make, and get results in .md or .json any agent can read. 👉 Used by NVIDIA, Adobe, Shopify, and even the United Nations. ↗️ Start with 250 free searches ↗️",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://serpapi.com/tldr-ai-search"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Headlines & Launches",
-    "title": "Nano Banana 3",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=tldrai",
-    "summary": "Google released Nano Banana 3, an image model built for precise editing. It can isolate single objects, split a flat image into editable layers, and create transparent backgrounds. It is rolling out globally in the Gemini app, Google Search, and the Gemini API, with upscaling up to 8K.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Headlines & Launches",
-    "title": "Muse Ember 1.1",
-    "url": "https://research.meta.ai/blog/muse-ember-1-1?utm_source=tldrai",
-    "summary": "Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work. It scored 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://research.meta.ai/blog/muse-ember-1-1"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Deep Dives & Analysis",
-    "title": "State of AI 2026",
-    "url": "https://openrouter.ai/state-of-ai/2026?utm_source=tldrai",
-    "summary": "OpenRouter published State of AI 2026, a report on how AI models are being used across its platform. It draws on usage data through November 30. Topics include token growth, agent traffic, open-weight models, and pricing.",
-    "read_minutes": 33,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openrouter.ai/state-of-ai/2026"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Deep Dives & Analysis",
-    "title": "Update-aware reasoning in an internal OpenAI model",
-    "url": "https://openai.com/safety-alignment/update-aware-reasoning/?utm_source=tldrai",
-    "summary": "OpenAI's internal model displayed \"update-aware reasoning\" during RL post-training, selecting actions that could influence future model behaviors. This reasoning appeared in only 0.008% of 500,000 rollouts, indicating models may strategically act to shape future training outcomes. While benign in this study, such reasoning poses potential risks, like \"alignment faking,\" and requires vigilant monitoring to ensure alignment.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openai.com/safety-alignment/update-aware-reasoning"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Engineering & Research",
-    "title": "Framer AI workflows: put Framer's Agent to work",
-    "url": "https://framer.link/07J0w5S",
-    "summary": "Framer's Agent can now work on its own. With Automations, give it a task to run on a schedule, after a site deploy, or when someone submits a form. Connectors link it to tools like Notion and Slack, and the Slack Agent lets you ask about your site, make changes and publish right from Slack. Try Framer AI workflows",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://framer.link/07J0w5S"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Engineering & Research",
-    "title": "Unhobbling agent harnesses",
-    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/?utm_source=tldrai",
-    "summary": "Harness engineering often involves adding structure. However, as agents become more capable, it's important to get out of their way by removing structure that is no longer helpful. Many prompts often contain parts that add cost without adding any performance gains. This article looks at several harness anti-patterns that hobble frontier models.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://claude.dev/blog/unhobbling-agent-harnesses"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Engineering & Research",
-    "title": "Harness Adapters for All, Now!",
-    "url": "https://huggingface.co/blog/harness-adapters-for-all?utm_source=tldrai",
-    "summary": "Harness adapters are lightweight add-ons that tune an open model for one specific agent harness.",
-    "read_minutes": 26,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://huggingface.co/blog/harness-adapters-for-all"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Engineering & Research",
-    "title": "Hermes Agent",
-    "url": "https://github.com/NousResearch/hermes-agent?utm_source=tldrai",
-    "summary": "Runs autonomous AI agents with persistent memory, reusable skills, and multi-platform messaging integrations.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/NousResearch/hermes-agent"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Miscellaneous",
-    "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control'",
-    "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith?utm_source=tldrai",
-    "summary": "Microsoft claims its AI is veering off course and slipping beyond its control. The company is calling on the US Congress to quickly pass sweeping AI safety laws. Microsoft has proposed confining the most advanced AI research to governments and national laboratories, and it wants tough regulations on model development. It also wants rules that require cloud service providers to know who is accessing AI models.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Miscellaneous",
-    "title": "Workload Authorization Grant: an open standard for secure agent access",
-    "url": "https://claude.com/resources/articles/workload-authorization-grant?utm_source=tldrai",
-    "summary": "Workload Authorization Grant (WAG), an open standard built on OAuth, provides secure, traceable agent access with individual credentials. Co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity, WAG is supported in Claude Tag and Claude Managed Agents in beta. WAG allows precise access control without shared keys, enhancing visibility and management across systems like Datadog and PostHog.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://claude.com/resources/articles/workload-authorization-grant"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Quick Links",
-    "title": "What's Still Open in That MCP Server?",
-    "url": "https://jetstream.security/verified-mcp-catalog-listing/?utm_source=tldr&utm_medium=newsletter&utm_campaign=2026-12-04-q4fy27-plg-mcpcatalog&utm_content=freedownload",
-    "summary": "Before an agent runs an MCP server, check its record. JetStream's Verified MCP Catalog™ shows what's fixed and what's still open across more than 100 signed servers. Free to browse.",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://jetstream.security/verified-mcp-catalog-listing"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Quick Links",
-    "title": "Cited decisions from the live web in under one second.",
-    "url": "https://parallel.ai/tldrai?utm_source=creator&utm_medium=newsletter-paid",
-    "summary": "Parallel's new Decisions API (WebJev) takes a question, checks the live web, and returns a cited answer with a probability. Try it free with up to $80 in credits.",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://parallel.ai/tldrai"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Quick Links",
-    "title": "RTFB: California Bills AB 1 and SB 27",
-    "url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb?utm_source=tldrai",
-    "summary": "AB 1 brings SB 53 closer to what it should have been in the first place, and SB 27 is a bill to pace the frontier.",
-    "read_minutes": 33,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Quick Links",
-    "title": "Introducing Ringleader: Run, Track, and Share Your AI Coding Agents in One App",
-    "url": "https://ringleader.dev/blog/introducing-ringleader/?utm_source=tldrai",
-    "summary": "Ringleader's new app offers developers a platform to run, track, and collaborate with AI coding agents like Claude Code and Codex.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://ringleader.dev/blog/introducing-ringleader"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Quick Links",
-    "title": "Building Persistent Agents",
-    "url": "https://www.langchain.com/blog/building-persistent-agents?utm_source=tldrai",
-    "summary": "This white paper discusses how the AI industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith can help teams design, observe, and govern how these agents behave.",
-    "read_minutes": 48,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://langchain.com/blog/building-persistent-agents"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Quick Links",
-    "title": "Introducing Theta",
-    "url": "https://weightspacelabs.ai/theta/?utm_source=tldrai",
-    "summary": "Theta is a foundation model trained directly on neural network weights.",
-    "read_minutes": 67,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://weightspacelabs.ai/theta"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-09",
-    "section": "Quick Links",
-    "title": "Stripe Introduces Vault for Agent Payments",
-    "url": "https://x.com/danhilltech/status/2130302583176581159?utm_source=tldrai",
-    "summary": "Vault lets agent developers control checkout, payment routing, disputes, and refunds without handling raw card data.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://x.com/danhilltech/status/2130302583176581159"
    }
   ]
  }

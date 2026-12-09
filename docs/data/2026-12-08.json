@@ -792,18 +792,6 @@
     "newsletter": "infosec",
     "date": "2026-12-08",
     "section": "Launches & Tools",
-    "title": "NightFalcon",
-    "url": "https://github.com/intuit/NightFalcon?utm_source=tldrinfosec",
-    "summary": "NightFalcon, an open-source harness from Intuit built with OpenAI's cybersecurity team, enforces a nine-phase adversarial code review in Claude Code, Codex, or Cursor, tracing untrusted input to sensitive sinks across several repos. Each P0 to P2 finding goes through a blind Devil's Advocate debate and then gets a generated PoC checked by two blind reviewers, and the tool covers BOLA relationship paths, business-logic invariants, and dependency risk. Its output is per-repo Markdown, JSON, and SARIF plus an HTML executive report and a receipt tied to the analyzed commit, and since it is LLM-driven, the authors themselves suggest three or four runs to weed out false positives.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/intuit/NightFalcon"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-08",
-    "section": "Launches & Tools",
     "title": "Perspectivegraph",
     "url": "https://github.com/luiacuaniello/perspectivegraph?utm_source=tldrinfosec",
     "summary": "PerspectiveGraph finds the routes an attacker could follow from the internet, through permissions that are too broad, to your sensitive data. It builds them from what you already have, the output of Trivy, Semgrep, Cloud Custodian and Falco plus your AWS accounts and Kubernetes clusters, then shows every hop of each route and writes the change that closes it. In a pull request, the check fails only when that change opens a route or makes one easier.",
@@ -811,6 +799,18 @@
     "kind": "github repo",
     "sponsored": false,
     "key": "https://github.com/luiacuaniello/perspectivegraph"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-08",
+    "section": "Launches & Tools",
+    "title": "NightFalcon",
+    "url": "https://github.com/intuit/NightFalcon?utm_source=tldrinfosec",
+    "summary": "NightFalcon, an open-source harness from Intuit built with OpenAI's cybersecurity team, enforces a nine-phase adversarial code review in Claude Code, Codex, or Cursor, tracing untrusted input to sensitive sinks across several repos. Each P0 to P2 finding goes through a blind Devil's Advocate debate and then gets a generated PoC checked by two blind reviewers, and the tool covers BOLA relationship paths, business-logic invariants, and dependency risk. Its output is per-repo Markdown, JSON, and SARIF plus an HTML executive report and a receipt tied to the analyzed commit, and since it is LLM-driven, the authors themselves suggest three or four runs to weed out false positives.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/intuit/NightFalcon"
    },
    {
     "newsletter": "infosec",
