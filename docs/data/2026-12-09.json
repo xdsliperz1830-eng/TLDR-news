@@ -1048,18 +1048,6 @@
     "newsletter": "founders",
     "date": "2026-12-09",
     "section": "Miscellaneous",
-    "title": "Strategic Impact",
-    "url": "https://blog.ravi-mehta.com/p/strategic-impact?utm_source=tldrfounders",
-    "summary": "Strategic impact is the ability to understand and contribute to the strategy for a team and company, and to bring that strategy to fruition through the consistent delivery of business outcomes over time. Strategy is critical for product people because the product is often the cornerstone of how the company achieves its goals. Understanding the strategy is only the first step: the important part is turning that strategy into results. The way you turn strategy into results is by consistently delivering.",
-    "read_minutes": 22,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.ravi-mehta.com/p/strategic-impact"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-09",
-    "section": "Miscellaneous",
     "title": "Why Data Startups Don't Look Like Normal SaaS",
     "url": "https://tremendous.blog/2026/12/08/why-data-startups-dont-look-like-normal-saas/?utm_source=tldrfounders",
     "summary": "Data startups differ from typical SaaS due to non-recurring contracts, concentrated revenue, and lower margins. These startups often secure significant one-time contracts, resulting in concentrated revenue and less stability. Despite lower margins, some data startups can rapidly achieve profitability and substantial growth, unlike their SaaS counterparts.",
@@ -1067,6 +1055,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://tremendous.blog/2026/12/08/why-data-startups-dont-look-like-normal-saas"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-09",
+    "section": "Miscellaneous",
+    "title": "Strategic Impact",
+    "url": "https://blog.ravi-mehta.com/p/strategic-impact?utm_source=tldrfounders",
+    "summary": "Strategic impact is the ability to understand and contribute to the strategy for a team and company, and to bring that strategy to fruition through the consistent delivery of business outcomes over time. Strategy is critical for product people because the product is often the cornerstone of how the company achieves its goals. Understanding the strategy is only the first step: the important part is turning that strategy into results. The way you turn strategy into results is by consistently delivering.",
+    "read_minutes": 22,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.ravi-mehta.com/p/strategic-impact"
    },
    {
     "newsletter": "founders",
