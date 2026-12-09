@@ -18,18 +18,6 @@
     "newsletter": "tech",
     "date": "2026-12-09",
     "section": "Big Tech & Startups",
-    "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTkyNiwiZXhwIjoxNzk3NDAwNzI2LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.ETBmTBS1P6QF2ftJMojKEMsVfHJpx78Vn07lqAKvR7o&utm_source=tldrnewsletter",
-    "summary": "Apple's engineering teams are aiming to have a robotic version of the HomeView device ready for a consumer release before the end of 2027. The company may preview the device as early as its Worldwide Developers Conference in June, but the decision isn't final. Apple is testing a version that runs a variation of the upcoming iOS 28, due to be released next September. The robotic device will be bigger than the current HomeView, and it will have a robotic limb that can move the screen around.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-09",
-    "section": "Big Tech & Startups",
     "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/?utm_source=tldrnewsletter",
     "summary": "Nano Banana 3 is now rolling out. The new model promises better accuracy, better multi-turn editing, and support for transparency and layers. The model preserves details across multiple editing steps, allowing users to refine images without the slippage common in other models. It features enhanced object recognition, so users don't need to edit the entire image to make changes.",
@@ -37,6 +25,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-09",
+    "section": "Big Tech & Startups",
+    "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTkyNiwiZXhwIjoxNzk3NDAwNzI2LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.ETBmTBS1P6QF2ftJMojKEMsVfHJpx78Vn07lqAKvR7o&utm_source=tldrnewsletter",
+    "summary": "Apple's engineering teams are aiming to have a robotic version of the HomeView device ready for a consumer release before the end of 2027. The company may preview the device as early as its Worldwide Developers Conference in June, but the decision isn't final. Apple is testing a version that runs a variation of the upcoming iOS 28, due to be released next September. The robotic device will be bigger than the current HomeView, and it will have a robotic limb that can move the screen around.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen"
    },
    {
     "newsletter": "tech",
