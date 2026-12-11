@@ -78,18 +78,6 @@
     "newsletter": "tech",
     "date": "2026-12-10",
     "section": "Programming, Design & Data Science",
-    "title": "What every Agent Harness is missing",
-    "url": "https://glass.ramp.com/news/what-every-agent-harness-is-missing?utm_source=tldrnewsletter",
-    "summary": "Companies need to control their intelligence and become less dependent on others' harnesses. Stop burying the model call under unnecessary abstractions. Harnesses should be legible and reverse-engineerable, and every abstraction added on top of them needs to earn its place. A clean harness with plugins that have clear boundaries allows for the whole team to contribute, not just the engineers.",
-    "read_minutes": 11,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://glass.ramp.com/news/what-every-agent-harness-is-missing"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-10",
-    "section": "Programming, Design & Data Science",
     "title": "GPUI Has Its Own Repository",
     "url": "https://zed.dev/blog/gpui-own-repository?utm_source=tldrnewsletter",
     "summary": "GPUI has moved out of Zed's repository into its own under an Apache 2.0 license. This allows both Zed and Delta to pull from there. The repository includes an AGENTS.md and a set of skills for coding agents. A new release of GPUI is available on crates.io.",
@@ -97,6 +85,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://zed.dev/blog/gpui-own-repository"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-10",
+    "section": "Programming, Design & Data Science",
+    "title": "What every Agent Harness is missing",
+    "url": "https://glass.ramp.com/news/what-every-agent-harness-is-missing?utm_source=tldrnewsletter",
+    "summary": "Companies need to control their intelligence and become less dependent on others' harnesses. Stop burying the model call under unnecessary abstractions. Harnesses should be legible and reverse-engineerable, and every abstraction added on top of them needs to earn its place. A clean harness with plugins that have clear boundaries allows for the whole team to contribute, not just the engineers.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://glass.ramp.com/news/what-every-agent-harness-is-missing"
    },
    {
     "newsletter": "tech",
@@ -1058,18 +1058,6 @@
     "newsletter": "data",
     "date": "2026-12-10",
     "section": "Quick Links",
-    "title": "The Parquet Writer Defaults Matrix: Row Group and Page Size Defaults by Writer After the HDFS-Era Advice Was Retired",
-    "url": "https://iceberglakehouse.com/posts/parquet-writer-defaults-matrix?utm_source=tldrdata",
-    "summary": "Parquet no longer has one canonical row-group and page-size recipe, which makes writer defaults far more consequential than many teams realize.",
-    "read_minutes": 13,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://iceberglakehouse.com/posts/parquet-writer-defaults-matrix"
-   },
-   {
-    "newsletter": "data",
-    "date": "2026-12-10",
-    "section": "Quick Links",
     "title": "pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really)",
     "url": "https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres?utm_source=tldrdata",
     "summary": "pgEdge released ColdFront 1.0, which moves cold rows out of Postgres into Apache Iceberg while queries and writes still go through one table.",
@@ -1077,6 +1065,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres"
+   },
+   {
+    "newsletter": "data",
+    "date": "2026-12-10",
+    "section": "Quick Links",
+    "title": "The Parquet Writer Defaults Matrix: Row Group and Page Size Defaults by Writer After the HDFS-Era Advice Was Retired",
+    "url": "https://iceberglakehouse.com/posts/parquet-writer-defaults-matrix?utm_source=tldrdata",
+    "summary": "Parquet no longer has one canonical row-group and page-size recipe, which makes writer defaults far more consequential than many teams realize.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://iceberglakehouse.com/posts/parquet-writer-defaults-matrix"
    }
   ],
   "design": [
@@ -1228,6 +1228,18 @@
     "newsletter": "design",
     "date": "2026-12-10",
     "section": "Quick Links",
+    "title": "The 50 Fonts That Will Shape Design in 2027",
+    "url": "https://www.creativeboom.com/inspiration/top-50-fonts-in-2027/?utm_source=tldrdesign",
+    "summary": "Human-made type, reworked classics and fonts with an origin story lead the 50 typefaces designers plan to reach for in 2027, with Söhne the most-mentioned pick.",
+    "read_minutes": 18,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://creativeboom.com/inspiration/top-50-fonts-in-2027"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-10",
+    "section": "Quick Links",
     "title": "These Incredible Pixel Portraits are Created Using Computer Code Instead of Traditional Drawing",
     "url": "https://designyoutrust.com/2026/12/these-incredible-pixel-portraits-are-created-using-computer-code-instead-of-traditional-drawing/?utm_source=tldrdesign",
     "summary": "Copenhagen-based designer Tameem Sankari builds expressive human faces in code from tiny squares, dots, symbols, and geometric patterns instead of brushstrokes.",
@@ -1247,18 +1259,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-10",
-    "section": "Quick Links",
-    "title": "The 50 Fonts That Will Shape Design in 2027",
-    "url": "https://www.creativeboom.com/inspiration/top-50-fonts-in-2027/?utm_source=tldrdesign",
-    "summary": "Human-made type, reworked classics and fonts with an origin story lead the 50 typefaces designers plan to reach for in 2027, with Söhne the most-mentioned pick.",
-    "read_minutes": 18,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://creativeboom.com/inspiration/top-50-fonts-in-2027"
    }
   ],
   "marketing": [
@@ -1726,18 +1726,6 @@
     "newsletter": "crypto",
     "date": "2026-12-10",
     "section": "Miscellaneous",
-    "title": "Binance patches flaw that exposed users' real time trades and positions",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665?utm_source=tldrcrypto",
-    "summary": "The Global Cybersecurity Alliance reported that Binance's push notification system did not verify user identity, letting outsiders without accounts read notifications. Researchers pulled more than 63,000 in about three minutes, covering orders, trades, positions, deposits, withdrawals, and security alerts. In a one-hour simulated session, using the data returned nearly 19% versus 2.6% from public data. Binance was notified December 8 and fixed it immediately, saying no funds were affected. It is unclear how long the flaw existed or whether anyone else exploited it.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-10",
-    "section": "Miscellaneous",
     "title": "Ethereum Foundation and Bitmine fund DC policy group as Ethereum enters \"war mode\"",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585?utm_source=tldrcrypto",
     "summary": "The Decentralization Research Center, a Washington nonprofit, secured undisclosed 2027 funding from the Ethereum Foundation and Bitmine and public backing from more than 20 Ethereum groups. It does research and policy work on AI, digital assets, and digital identity. The Foundation has shifted resources into \"war mode\" over cryptographic and AI threats and targets a Q1 2027 mainnet release of Hegotá for post-quantum security on the execution layer. Vitalik Buterin said validator cryptography is \"no longer comfortably safe.\" Bitmine holds 6.1M ETH worth $8.9B, with 5.23M staked, as it seeks 5% of supply.",
@@ -1745,6 +1733,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-10",
+    "section": "Miscellaneous",
+    "title": "Binance patches flaw that exposed users' real time trades and positions",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665?utm_source=tldrcrypto",
+    "summary": "The Global Cybersecurity Alliance reported that Binance's push notification system did not verify user identity, letting outsiders without accounts read notifications. Researchers pulled more than 63,000 in about three minutes, covering orders, trades, positions, deposits, withdrawals, and security alerts. In a one-hour simulated session, using the data returned nearly 19% versus 2.6% from public data. Binance was notified December 8 and fixed it immediately, saying no funds were affected. It is unclear how long the flaw existed or whether anyone else exploited it.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665"
    },
    {
     "newsletter": "crypto",
@@ -1896,18 +1896,6 @@
     "newsletter": "fintech",
     "date": "2026-12-10",
     "section": "Miscellaneous",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/?utm_source=tldrfintech",
-    "summary": "OpenAI and Anthropic say researchers at both firms separately found long-standing weaknesses in the math behind some internet cryptography that pose no immediate public threat, and they are withholding their methods while backing a faster move to post-quantum standards.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
-   },
-   {
-    "newsletter": "fintech",
-    "date": "2026-12-10",
-    "section": "Miscellaneous",
     "title": "Mastercard fights to retain Capital One's credit card business",
     "url": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/?utm_source=tldrfintech",
     "summary": "Capital One has already migrated its debit card portfolio to Discover following its $35 billion acquisition and is now testing credit cards on its own network, including a Quicksilver card with enhanced cashback rewards. The potential migration threatens Mastercard's transaction volume and pricing power, while allowing Capital One to capture more payment economics by vertically integrating card issuance and network processing.",
@@ -1915,6 +1903,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576"
+   },
+   {
+    "newsletter": "fintech",
+    "date": "2026-12-10",
+    "section": "Miscellaneous",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/?utm_source=tldrfintech",
+    "summary": "OpenAI and Anthropic say researchers at both firms separately found long-standing weaknesses in the math behind some internet cryptography that pose no immediate public threat, and they are withholding their methods while backing a faster move to post-quantum standards.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
    },
    {
     "newsletter": "fintech",
