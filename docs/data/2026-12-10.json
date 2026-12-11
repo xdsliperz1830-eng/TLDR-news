@@ -219,6 +219,224 @@
     "key": "https://thepragmaticcto.com/p/llms-and-operator-skill"
    }
   ],
+  "ai": [
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "",
+    "title": "Wispr Flow's new speech-to-text model made fewer errors than Google's and OpenAI's. Say your prompts instead of typing them",
+    "url": "https://ref.wisprflow.ai/tldr-dec10-ai-primary-headline?sp=eHtquESR0dzBMyLPqck4EzlO",
+    "summary": "Canto-2 is the new speech-to-text model inside Wispr Flow . On real-world English dictation it made fewer errors than every other model tested, including Google Gemini 3.1 Pro and OpenAI GPT Transcribe. Across 14 languages, it had the lowest average error rate of the leading models tested. Day to day, that means you talk through the goal, the constraints and the file names, and clean, formatted text shows up in Claude, Cursor or ChatGPT, 4x faster than typing. It uses your personal dictionary, so library names and teammates' names come out right. Mac, Windows, iPhone and Android. Try Wispr Flow free | See the Canto-2 results",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://ref.wisprflow.ai/tldr-dec10-ai-primary-headline"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Headlines & Launches",
+    "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
+    "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/?utm_source=tldrai",
+    "summary": "Explore is a new page for finding tools that other people have made with Claude. It can help teams find useful dashboards, calculators, and task trackers instead of building the same thing twice. Companies on Team and Enterprise plans get their own Explore page. Ultra subscribers can secure a username for the Explore feature.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Headlines & Launches",
+    "title": "Midjourney V9 Adds Live Previews and Thinking Mode",
+    "url": "https://x.com/midjourney/status/2130759354194518145?utm_source=tldrai",
+    "summary": "Midjourney's V9 image models preview images as users type and offer a thinking mode for longer, more complex prompts. The release also adds a 4K upscaler, a new image editing model, and improved typography.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://x.com/midjourney/status/2130759354194518145"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Deep Dives & Analysis",
+    "title": "Using Claude to Find a Dwarf Planet Candidate",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data?utm_source=tldrai",
+    "summary": "Claude Fable 5.2 found a bright dwarf planet candidate beyond Neptune in public telescope data in just under five hours. A researcher new to planet hunting had asked it to look for the hypothetical Planet 9.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Deep Dives & Analysis",
+    "title": "Why Is 1M Tokens the New Ceiling?",
+    "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/?utm_source=tldrai",
+    "summary": "The context window has hovered around the 1-million-token ceiling for nearly three years. Bigger context windows allow agents to work longer before they have to sacrifice context. However, larger context windows can result in security issues and task drift. The three fundamental problems with going much past a million tokens are memory, compute, and quality.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Deep Dives & Analysis",
+    "title": "The State of AI Usage in 2026",
+    "url": "https://llmgateway.io/blog/state-of-ai-usage-2026?utm_source=tldrai",
+    "summary": "Open-weight models went from 4% to 70% of tokens. The three US frontier labs kept half of all requests. Coding agents now send most of the tokens. 88% of input tokens are cache reads.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://llmgateway.io/blog/state-of-ai-usage-2026"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Engineering & Research",
+    "title": "Preventing AI misuse: What AI companies can learn from the frontier labs",
+    "url": "https://withpersona.com/events/preventing-ai-misuse?utm_source=tldr&utm_medium=ppc&utm_audience=a&utm_campaign=acq_ds_ai-misuse-tldr-ai",
+    "summary": "OpenAI and Anthropic use strict access controls to prevent AI from falling into the wrong hands. Now bad actors are targeting the rest of the AI ecosystem and your company may be next. Learn how to prevent token farming and account reselling, run trusted access programs, and screen for risk without slowing growth. Register today .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://withpersona.com/events/preventing-ai-misuse"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Engineering & Research",
+    "title": "Ideogram 4.6 Dev",
+    "url": "https://ideogram.ai/models/4.6-dev?utm_source=tldrai",
+    "summary": "Ideogram 4.6 Dev is an open-source precise image editing model. Users just describe the change they want, and the model takes that change and keeps the rest of the image as it was. The weights can be downloaded and run on local hardware. Examples of images edited by the model are available.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ideogram.ai/models/4.6-dev"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Engineering & Research",
+    "title": "recall-eval: Can an Agent's Memory Find the Answer?",
+    "url": "https://huggingface.co/blog/recall-eval?utm_source=tldrai",
+    "summary": "recall-eval is a Hugging Face benchmark that tests whether an agent's memory tool can find answers in real coding-agent sessions. It has 676 questions and ships with a scorer and a baseline memory tool.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://huggingface.co/blog/recall-eval"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Engineering & Research",
+    "title": "MiniMax Code",
+    "url": "https://github.com/MiniMax-AI/minimax-code#technical-report?utm_source=tldrai",
+    "summary": "MiniMax Code (MCODE v0.8.5) offers an open-source coding agent with a terminal interface and local runtime, supporting TypeScript and Python SDKs. It introduces a three-layer efficiency model to optimize token use, attention, and leverage, achieving similar quality to Claude Code with 57% fewer tokens.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/MiniMax-AI/minimax-code"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Miscellaneous",
+    "title": "Scheming Assessments: Apollo's Embedded Evaluations Program",
+    "url": "https://www.apolloresearch.ai/blog/scheming-assessments?utm_source=tldrai",
+    "summary": "Apollo Research introduced a \"Scheming Assessments\" program focused on detecting AI scheming behaviors through training run, evaluation, and oversight assessments. They collaborate with AI developers like OpenAI to stress-test anti-scheming methods and identify threats like reward-seeking and metagaming.",
+    "read_minutes": 25,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://apolloresearch.ai/blog/scheming-assessments"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Miscellaneous",
+    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/?utm_source=tldrai",
+    "summary": "AI advancements partially solved the Yang-Mills Millennium Problem, a key challenge in quantum field theory. Using internal models from OpenAI and Anthropic, researchers established rigorous constructions of the Yang-Mills field, indicating that physicists have conceptualized quantum field theory correctly. Although the full problem remains unsolved, these breakthroughs suggest a complete solution might be possible, with AI models proving essential in handling such complex mathematical problems.",
+    "read_minutes": 22,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Quick Links",
+    "title": "AI agents are holiday shopping. Is your product on their list?",
+    "url": "https://zeroclick.ai/?utm_source=tldr&utm_medium=sponsored&utm_campaign=tldr121026&utm_content=chatgpt-wallet&utm_id=ekucyolk2q&sp=Q0s5Mc03sGKTPwBiUrCDLyqp",
+    "summary": "Hundreds of businesses use ZeroClick to sell to AI agents. Its Agent Storefront lets agents buy from you. $0 to set up, and no subscription fees. Get Started For Free",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://zeroclick.ai/"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Quick Links",
+    "title": "Tinker Serving: Public Beta",
+    "url": "https://thinkingmachines.ai/news/tinker-serving/?utm_source=tldrai",
+    "summary": "Tinker Serving is available for Inkling 2 Small, Inkling 2 Mini, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen4-35B-A3B.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thinkingmachines.ai/news/tinker-serving"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Quick Links",
+    "title": "ChatGPT Dots Get Their Own Email Addresses",
+    "url": "https://x.com/ChatGPT/status/2130424190591533396?utm_source=tldrai",
+    "summary": "Users can email tasks to their dot without connecting their inbox to ChatGPT.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://x.com/ChatGPT/status/2130424190591533396"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Quick Links",
+    "title": "FLUX 3.1 Video",
+    "url": "https://bfl.ai/blog/flux-3-1-video?utm_source=tldrai",
+    "summary": "FLUX 3.1 Video is Black Forest Labs' new model that turns a mix of images, video clips, and audio into a video with sound.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bfl.ai/blog/flux-3-1-video"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Quick Links",
+    "title": "Bringing the Gemini agent to businesses everywhere",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/?utm_source=tldrai",
+    "summary": "Google's Gemini agent for business is expanding worldwide and now works inside Workspace apps like Gmail and Sheets.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-10",
+    "section": "Quick Links",
+    "title": "A report evaluates manipulation risks by AI models",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models?utm_source=tldrai",
+    "summary": "A report titled \"Evaluating AI Models for Harmful Manipulation\" explores 10 scenarios of AI misuse, including risks such as emotional dependency and manipulation of political attitudes.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
+   }
+  ],
   "webdev": [
    {
     "newsletter": "webdev",
@@ -538,18 +756,6 @@
     "newsletter": "infosec",
     "date": "2026-12-10",
     "section": "Launches & Tools",
-    "title": "Performing a Binary Autopsy: Introducing BinTopsy for Streamlined Malware Triage",
-    "url": "https://reversea.me/index.php/performing-a-binary-autopsy-introducing-bintopsy-for-streamlined-malware-triage?utm_source=tldrinfosec",
-    "summary": "BinTopsy is an open-source Python toolkit that streamlines early-stage static malware triage by consolidating 13 utilities. The one-command pipeline generates a self-contained HTML report detailing binary structure, entropy analysis, fuzzy-hash comparisons, and MITRE ATT&CK-aligned behavior summaries. This automation reduces the repetitive, error-prone tool stitching analysts perform during initial investigations.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://reversea.me/index.php/performing-a-binary-autopsy-introducing-bintopsy-for-streamlined-malware-triage"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-10",
-    "section": "Launches & Tools",
     "title": "ida-ttd",
     "url": "https://github.com/HullaBrian/ida-ttd?utm_source=tldrinfosec",
     "summary": "ida-ttd is an IDA Pro plugin that turns a time travel debugging (TTD) recording into an IDA debugger session.",
@@ -557,6 +763,18 @@
     "kind": "github repo",
     "sponsored": false,
     "key": "https://github.com/HullaBrian/ida-ttd"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-10",
+    "section": "Launches & Tools",
+    "title": "Performing a Binary Autopsy: Introducing BinTopsy for Streamlined Malware Triage",
+    "url": "https://reversea.me/index.php/performing-a-binary-autopsy-introducing-bintopsy-for-streamlined-malware-triage?utm_source=tldrinfosec",
+    "summary": "BinTopsy is an open-source Python toolkit that streamlines early-stage static malware triage by consolidating 13 utilities. The one-command pipeline generates a self-contained HTML report detailing binary structure, entropy analysis, fuzzy-hash comparisons, and MITRE ATT&CK-aligned behavior summaries. This automation reduces the repetitive, error-prone tool stitching analysts perform during initial investigations.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://reversea.me/index.php/performing-a-binary-autopsy-introducing-bintopsy-for-streamlined-malware-triage"
    },
    {
     "newsletter": "infosec",
@@ -1084,18 +1302,6 @@
     "newsletter": "marketing",
     "date": "2026-12-10",
     "section": "Strategies & Tactics",
-    "title": "How to Partner with YouTube Creators",
-    "url": "https://www.practicalecommerce.com/how-to-partner-with-youtube-creators?utm_source=tldrmarketing",
-    "summary": "Google Ads lets advertisers find YouTube creators by topic and evaluate potential partners based on subscriber count, engagement, posting activity, and audience demographics. Advertisers can contact creators directly through Google Ads to discuss video requirements, collaboration goals, and fees, which typically start around $1,500 per partnership. These collaborations appear on the creator's channel rather than as Google Ads campaigns. Advertisers can also repurpose partnership videos into 15- and 30-second clips for Performance Max and Demand Gen campaigns.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://practicalecommerce.com/how-to-partner-with-youtube-creators"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-10",
-    "section": "Strategies & Tactics",
     "title": "How KFC hijacked 500,000+ YouTube videos",
     "url": "https://marketingshots.substack.com/p/how-kfc-hijacked-500000-youtube-videos?utm_source=tldrmarketing",
     "summary": "KFC Spain answered copycat recipe videos with a giveaway in 2021 rather than copyright strikes. Anyone who pasted a copycat video's link into its microsite got a code for free chicken strips, but each link worked only once. That rule sent people digging through old, obscure videos and flooding their comment sections with notes about free chicken. The campaign posted a 46% conversion rate against KFC's usual 4% and lifted store visits by 20%.",
@@ -1103,6 +1309,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://marketingshots.substack.com/p/how-kfc-hijacked-500000-youtube-videos"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-10",
+    "section": "Strategies & Tactics",
+    "title": "How to Partner with YouTube Creators",
+    "url": "https://www.practicalecommerce.com/how-to-partner-with-youtube-creators?utm_source=tldrmarketing",
+    "summary": "Google Ads lets advertisers find YouTube creators by topic and evaluate potential partners based on subscriber count, engagement, posting activity, and audience demographics. Advertisers can contact creators directly through Google Ads to discuss video requirements, collaboration goals, and fees, which typically start around $1,500 per partnership. These collaborations appear on the creator's channel rather than as Google Ads campaigns. Advertisers can also repurpose partnership videos into 15- and 30-second clips for Performance Max and Demand Gen campaigns.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://practicalecommerce.com/how-to-partner-with-youtube-creators"
    },
    {
     "newsletter": "marketing",
@@ -1156,18 +1374,6 @@
     "newsletter": "marketing",
     "date": "2026-12-10",
     "section": "Miscellaneous",
-    "title": "What's behind the loyalty program gender gap?",
-    "url": "https://www.customerexperiencedive.com/news/behind-the-loyalty-program-gender-gap/876076/?utm_source=tldrmarketing",
-    "summary": "Women join and use loyalty programs more than men, a gap that mostly reflects how programs are built rather than gender itself. Most programs reward frequent purchases with discounts in grocery, pharmacy, and beauty, where women do more of the shopping, and loyalty teams then put more effort behind the women who respond. Men value premium tiers and recognition over deals, and they more often say a program made them feel emotionally connected to a brand. Women drop out faster when points expire or rewards take too many purchases to earn, and shoppers of either gender skip programs that pay back too little.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://customerexperiencedive.com/news/behind-the-loyalty-program-gender-gap/876076"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-10",
-    "section": "Miscellaneous",
     "title": "Does ChatGPT Ads have a product-market fit problem?",
     "url": "https://www.startupdaily.net/advice/business-strategy/does-chatgpt-ads-have-a-product-market-fit-problem/?utm_source=tldrmarketing",
     "summary": "78% of new ChatGPT Ads advertisers stopped using the platform within 4 months, compared with 33% for Google Ads. Despite most early adopters having experience with Google Ads, businesses running both platforms received 41 Google Ads leads for every ChatGPT Ads lead. Advertisers have limited control over which conversations their ads appear in, and placements below AI responses are easy to overlook. Poor retention raises questions about whether ChatGPT Ads has found product-market fit.",
@@ -1175,6 +1381,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://startupdaily.net/advice/business-strategy/does-chatgpt-ads-have-a-product-market-fit-problem"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-10",
+    "section": "Miscellaneous",
+    "title": "What's behind the loyalty program gender gap?",
+    "url": "https://www.customerexperiencedive.com/news/behind-the-loyalty-program-gender-gap/876076/?utm_source=tldrmarketing",
+    "summary": "Women join and use loyalty programs more than men, a gap that mostly reflects how programs are built rather than gender itself. Most programs reward frequent purchases with discounts in grocery, pharmacy, and beauty, where women do more of the shopping, and loyalty teams then put more effort behind the women who respond. Men value premium tiers and recognition over deals, and they more often say a program made them feel emotionally connected to a brand. Women drop out faster when points expire or rewards take too many purchases to earn, and shoppers of either gender skip programs that pay back too little.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://customerexperiencedive.com/news/behind-the-loyalty-program-gender-gap/876076"
    },
    {
     "newsletter": "marketing",
@@ -1242,18 +1460,6 @@
     "newsletter": "founders",
     "date": "2026-12-10",
     "section": "Headlines & Trends",
-    "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
-    "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026?utm_source=tldrfounders",
-    "summary": "Agents now send 79% of the tokens on OpenRouter, up from 19% in December 2025, and the average agentic request carries 86,200 tokens versus about 3,500 for human-driven keys. The average price per million paid tokens fell 84% to $0.14, mostly because cached input rose from 28% to 85% of paid input tokens and traffic moved to open-weight models, rather than because labs cut list prices. About 60% of organizations run a hub-and-spoke setup, with one daily-driver model and others routed in for specific tasks.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-10",
-    "section": "Headlines & Trends",
     "title": "Addressing myths on business AI spend",
     "url": "https://econlab.substack.com/p/ai-index-dec-2026?utm_source=tldrfounders",
     "summary": "AI spending data reveals OpenAI's decline and Anthropic's rise, with OpenAI spending down 6.2% and Anthropic up 5.5% in November. Spending per employee decreased, likely due to subscription and GPU cloud spend cuts. Common myths debunked include misconceptions about open source model market share and the impact of autonomous AI. Ramp data shows firms are not adopting autonomous agents widely, and open source models serve mainly to cap pricing by incumbents.",
@@ -1261,6 +1467,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://econlab.substack.com/p/ai-index-dec-2026"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-10",
+    "section": "Headlines & Trends",
+    "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+    "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026?utm_source=tldrfounders",
+    "summary": "Agents now send 79% of the tokens on OpenRouter, up from 19% in December 2025, and the average agentic request carries 86,200 tokens versus about 3,500 for human-driven keys. The average price per million paid tokens fell 84% to $0.14, mostly because cached input rose from 28% to 85% of paid input tokens and traffic moved to open-weight models, rather than because labs cut list prices. About 60% of organizations run a hub-and-spoke setup, with one daily-driver model and others routed in for specific tasks.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
    },
    {
     "newsletter": "founders",
@@ -1302,18 +1520,6 @@
     "newsletter": "founders",
     "date": "2026-12-10",
     "section": "Tools & Resources",
-    "title": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
-    "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?utm_source=tldrfounders",
-    "summary": "Google's new Gemini and mini agents move beyond in-app assistance to outcome-driven, cross-app execution and human-AI collaboration inside apps that teams already use every day. Users just give Gemini an objective, and it completes multi-step work across Google Workspace apps. Team minis are dedicated coworker agents that collaborate across teams on standing functions, roles, or projects. Each team mini gets its own verified Workspace account, email, Drive storage, Calendar, and cloud computer, and they always start with zero access to private data.",
-    "read_minutes": 13,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-10",
-    "section": "Tools & Resources",
     "title": "The new Linear",
     "url": "https://linear.app/releases/2026?utm_source=tldrfounders",
     "summary": "Linear started with the mission of bringing better software into the world. That ambition has only grown in the last seven years. The new Linear can decide what's worth building and give work the right context. It allows people and agents to build and review together with a shared understanding of the customer, product, and decisions behind the work.",
@@ -1333,6 +1539,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-10",
+    "section": "Tools & Resources",
+    "title": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+    "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace?utm_source=tldrfounders",
+    "summary": "Google's new Gemini and mini agents move beyond in-app assistance to outcome-driven, cross-app execution and human-AI collaboration inside apps that teams already use every day. Users just give Gemini an objective, and it completes multi-step work across Google Workspace apps. Team minis are dedicated coworker agents that collaborate across teams on standing functions, roles, or projects. Each team mini gets its own verified Workspace account, email, Drive storage, Calendar, and cloud computer, and they always start with zero access to private data.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
    },
    {
     "newsletter": "founders",
@@ -1618,18 +1836,6 @@
     "newsletter": "fintech",
     "date": "2026-12-10",
     "section": "Deep Dives & Reports",
-    "title": "AI makes bank cybersecurity an urgent priority",
-    "url": "https://www.fintechbrainfood.com/p/california-sues-kalshi?utm_source=tldrfintech",
-    "summary": "Simon Taylor examines how AI-driven cryptographic advances are accelerating the migration to post-quantum encryption, with HSBC pausing non-essential technology changes to prioritize cybersecurity. The newsletter also covers Kalshi's regulatory challenges, noting that sports contracts generated 95% of its 2025 revenue, and compares three emerging fintech banks: Column generated $39.3 million in Q3 profit with just 181 employees, Lead Bank earned $12.5 million, and Erebor lost $10.6 million despite rapid deposit growth.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://fintechbrainfood.com/p/california-sues-kalshi"
-   },
-   {
-    "newsletter": "fintech",
-    "date": "2026-12-10",
-    "section": "Deep Dives & Reports",
     "title": "Why compliance teams should avoid all-or-nothing AI adoption",
     "url": "https://fintech.global/2026/12/07/the-costly-mistake-of-choosing-all-in-or-no-ai-in-compliance/?utm_source=tldrfintech",
     "summary": "Compliance teams should calibrate AI automation to the risk, complexity, and verifiability of each control rather than pursue full autonomy. AI is particularly effective for communications surveillance, regulatory monitoring, document extraction, and exception triage, while humans retain accountability for material decisions and remediation. Firms should benchmark AI against existing processes, measure false negatives, maintain audit trails, and expand automation only when performance evidence supports greater autonomy.",
@@ -1637,6 +1843,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://fintech.global/2026/12/07/the-costly-mistake-of-choosing-all-in-or-no-ai-in-compliance"
+   },
+   {
+    "newsletter": "fintech",
+    "date": "2026-12-10",
+    "section": "Deep Dives & Reports",
+    "title": "AI makes bank cybersecurity an urgent priority",
+    "url": "https://www.fintechbrainfood.com/p/california-sues-kalshi?utm_source=tldrfintech",
+    "summary": "Simon Taylor examines how AI-driven cryptographic advances are accelerating the migration to post-quantum encryption, with HSBC pausing non-essential technology changes to prioritize cybersecurity. The newsletter also covers Kalshi's regulatory challenges, noting that sports contracts generated 95% of its 2025 revenue, and compares three emerging fintech banks: Column generated $39.3 million in Q3 profit with just 181 employees, Lead Bank earned $12.5 million, and Erebor lost $10.6 million despite rapid deposit growth.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://fintechbrainfood.com/p/california-sues-kalshi"
    },
    {
     "newsletter": "fintech",
@@ -1702,18 +1920,6 @@
     "newsletter": "fintech",
     "date": "2026-12-10",
     "section": "Quick Links",
-    "title": "Walmart sees higher conversion rates from AI shoppers and an opening to gain share",
-    "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/?utm_source=tldrfintech",
-    "summary": "Chief Growth Officer Seth Dallaire told a UBS conference that shoppers arriving through AI agents buy at higher rates than Walmart has historically seen, because they have done their research first.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share"
-   },
-   {
-    "newsletter": "fintech",
-    "date": "2026-12-10",
-    "section": "Quick Links",
     "title": "Vista Equity halves NYC office footprint as AI reduces staffing needs",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/vista-equity-slashes-nyc-office-space-by-half-amid-ai-rollout?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg4MTAxNSwiZXhwIjoxNzk3NDg1ODE1LCJhcnRpY2xlSWQiOiJUUEpCRE1UM0JaTFgwMCIsImJjb25uZWN0SWQiOiI2QjRFOEJDNTlCNEM0MjE1OEEzMzEyN0Y4Njg1Nzk4RCJ9.5npTpom1-OUT5PlTqGflzmBK-3vdf6hovkkGUTtQ5-I?utm_source=tldrfintech",
     "summary": "Vista Equity Partners is reportedly cutting its Manhattan office footprint by more than half as AI reduces the private equity firm's need for junior investment professionals and back-office employees.",
@@ -1721,6 +1927,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://bloomberg.com/news/articles/2026-12-07/vista-equity-slashes-nyc-office-space-by-half-amid-ai-rollout"
+   },
+   {
+    "newsletter": "fintech",
+    "date": "2026-12-10",
+    "section": "Quick Links",
+    "title": "Walmart sees higher conversion rates from AI shoppers and an opening to gain share",
+    "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/?utm_source=tldrfintech",
+    "summary": "Chief Growth Officer Seth Dallaire told a UBS conference that shoppers arriving through AI agents buy at higher rates than Walmart has historically seen, because they have done their research first.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share"
    }
   ],
   "it": [
@@ -1867,224 +2085,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"
-   }
-  ],
-  "ai": [
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "",
-    "title": "Wispr Flow's new speech-to-text model made fewer errors than Google's and OpenAI's. Say your prompts instead of typing them",
-    "url": "https://ref.wisprflow.ai/tldr-dec10-ai-primary-headline?sp=eHtquESR0dzBMyLPqck4EzlO",
-    "summary": "Canto-2 is the new speech-to-text model inside Wispr Flow . On real-world English dictation it made fewer errors than every other model tested, including Google Gemini 3.1 Pro and OpenAI GPT Transcribe. Across 14 languages, it had the lowest average error rate of the leading models tested. Day to day, that means you talk through the goal, the constraints and the file names, and clean, formatted text shows up in Claude, Cursor or ChatGPT, 4x faster than typing. It uses your personal dictionary, so library names and teammates' names come out right. Mac, Windows, iPhone and Android. Try Wispr Flow free | See the Canto-2 results",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://ref.wisprflow.ai/tldr-dec10-ai-primary-headline"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Headlines & Launches",
-    "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
-    "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/?utm_source=tldrai",
-    "summary": "Explore is a new page for finding tools that other people have made with Claude. It can help teams find useful dashboards, calculators, and task trackers instead of building the same thing twice. Companies on Team and Enterprise plans get their own Explore page. Ultra subscribers can secure a username for the Explore feature.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Headlines & Launches",
-    "title": "Midjourney V9 Adds Live Previews and Thinking Mode",
-    "url": "https://x.com/midjourney/status/2130759354194518145?utm_source=tldrai",
-    "summary": "Midjourney's V9 image models preview images as users type and offer a thinking mode for longer, more complex prompts. The release also adds a 4K upscaler, a new image editing model, and improved typography.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://x.com/midjourney/status/2130759354194518145"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Deep Dives & Analysis",
-    "title": "Using Claude to Find a Dwarf Planet Candidate",
-    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data?utm_source=tldrai",
-    "summary": "Claude Fable 5.2 found a bright dwarf planet candidate beyond Neptune in public telescope data in just under five hours. A researcher new to planet hunting had asked it to look for the hypothetical Planet 9.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Deep Dives & Analysis",
-    "title": "Why Is 1M Tokens the New Ceiling?",
-    "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/?utm_source=tldrai",
-    "summary": "The context window has hovered around the 1-million-token ceiling for nearly three years. Bigger context windows allow agents to work longer before they have to sacrifice context. However, larger context windows can result in security issues and task drift. The three fundamental problems with going much past a million tokens are memory, compute, and quality.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Deep Dives & Analysis",
-    "title": "The State of AI Usage in 2026",
-    "url": "https://llmgateway.io/blog/state-of-ai-usage-2026?utm_source=tldrai",
-    "summary": "Open-weight models went from 4% to 70% of tokens. The three US frontier labs kept half of all requests. Coding agents now send most of the tokens. 88% of input tokens are cache reads.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://llmgateway.io/blog/state-of-ai-usage-2026"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Engineering & Research",
-    "title": "Preventing AI misuse: What AI companies can learn from the frontier labs",
-    "url": "https://withpersona.com/events/preventing-ai-misuse?utm_source=tldr&utm_medium=ppc&utm_audience=a&utm_campaign=acq_ds_ai-misuse-tldr-ai",
-    "summary": "OpenAI and Anthropic use strict access controls to prevent AI from falling into the wrong hands. Now bad actors are targeting the rest of the AI ecosystem and your company may be next. Learn how to prevent token farming and account reselling, run trusted access programs, and screen for risk without slowing growth. Register today .",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://withpersona.com/events/preventing-ai-misuse"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Engineering & Research",
-    "title": "Ideogram 4.6 Dev",
-    "url": "https://ideogram.ai/models/4.6-dev?utm_source=tldrai",
-    "summary": "Ideogram 4.6 Dev is an open-source precise image editing model. Users just describe the change they want, and the model takes that change and keeps the rest of the image as it was. The weights can be downloaded and run on local hardware. Examples of images edited by the model are available.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://ideogram.ai/models/4.6-dev"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Engineering & Research",
-    "title": "recall-eval: Can an Agent's Memory Find the Answer?",
-    "url": "https://huggingface.co/blog/recall-eval?utm_source=tldrai",
-    "summary": "recall-eval is a Hugging Face benchmark that tests whether an agent's memory tool can find answers in real coding-agent sessions. It has 676 questions and ships with a scorer and a baseline memory tool.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://huggingface.co/blog/recall-eval"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Engineering & Research",
-    "title": "MiniMax Code",
-    "url": "https://github.com/MiniMax-AI/minimax-code#technical-report?utm_source=tldrai",
-    "summary": "MiniMax Code (MCODE v0.8.5) offers an open-source coding agent with a terminal interface and local runtime, supporting TypeScript and Python SDKs. It introduces a three-layer efficiency model to optimize token use, attention, and leverage, achieving similar quality to Claude Code with 57% fewer tokens.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/MiniMax-AI/minimax-code"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Miscellaneous",
-    "title": "Scheming Assessments: Apollo's Embedded Evaluations Program",
-    "url": "https://www.apolloresearch.ai/blog/scheming-assessments?utm_source=tldrai",
-    "summary": "Apollo Research introduced a \"Scheming Assessments\" program focused on detecting AI scheming behaviors through training run, evaluation, and oversight assessments. They collaborate with AI developers like OpenAI to stress-test anti-scheming methods and identify threats like reward-seeking and metagaming.",
-    "read_minutes": 25,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://apolloresearch.ai/blog/scheming-assessments"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Miscellaneous",
-    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/?utm_source=tldrai",
-    "summary": "AI advancements partially solved the Yang-Mills Millennium Problem, a key challenge in quantum field theory. Using internal models from OpenAI and Anthropic, researchers established rigorous constructions of the Yang-Mills field, indicating that physicists have conceptualized quantum field theory correctly. Although the full problem remains unsolved, these breakthroughs suggest a complete solution might be possible, with AI models proving essential in handling such complex mathematical problems.",
-    "read_minutes": 22,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Quick Links",
-    "title": "AI agents are holiday shopping. Is your product on their list?",
-    "url": "https://zeroclick.ai/?utm_source=tldr&utm_medium=sponsored&utm_campaign=tldr121026&utm_content=chatgpt-wallet&utm_id=ekucyolk2q&sp=Q0s5Mc03sGKTPwBiUrCDLyqp",
-    "summary": "Hundreds of businesses use ZeroClick to sell to AI agents. Its Agent Storefront lets agents buy from you. $0 to set up, and no subscription fees. Get Started For Free",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://zeroclick.ai/"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Quick Links",
-    "title": "Tinker Serving: Public Beta",
-    "url": "https://thinkingmachines.ai/news/tinker-serving/?utm_source=tldrai",
-    "summary": "Tinker Serving is available for Inkling 2 Small, Inkling 2 Mini, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen4-35B-A3B.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thinkingmachines.ai/news/tinker-serving"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Quick Links",
-    "title": "ChatGPT Dots Get Their Own Email Addresses",
-    "url": "https://x.com/ChatGPT/status/2130424190591533396?utm_source=tldrai",
-    "summary": "Users can email tasks to their dot without connecting their inbox to ChatGPT.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://x.com/ChatGPT/status/2130424190591533396"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Quick Links",
-    "title": "FLUX 3.1 Video",
-    "url": "https://bfl.ai/blog/flux-3-1-video?utm_source=tldrai",
-    "summary": "FLUX 3.1 Video is Black Forest Labs' new model that turns a mix of images, video clips, and audio into a video with sound.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://bfl.ai/blog/flux-3-1-video"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Quick Links",
-    "title": "Bringing the Gemini agent to businesses everywhere",
-    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/?utm_source=tldrai",
-    "summary": "Google's Gemini agent for business is expanding worldwide and now works inside Workspace apps like Gmail and Sheets.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-10",
-    "section": "Quick Links",
-    "title": "A report evaluates manipulation risks by AI models",
-    "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models?utm_source=tldrai",
-    "summary": "A report titled \"Evaluating AI Models for Harmful Manipulation\" explores 10 scenarios of AI misuse, including risks such as emotional dependency and manipulation of political attitudes.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
    }
   ]
  }
