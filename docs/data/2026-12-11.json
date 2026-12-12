@@ -1496,18 +1496,6 @@
     "newsletter": "marketing",
     "date": "2026-12-11",
     "section": "Miscellaneous",
-    "title": "How to build a brand when your product is “invisible”",
-    "url": "https://newsletter.mkt1.co/p/invisible-products-part-1?utm_source=tldrmarketing",
-    "summary": "Agents are making products invisible, but marketing the invisible isn't new. When people don't see or think about a product, the brand is what matters. To make it known and preferred, get end users to care what's inside. Add hidden products on display, teach the problem first, and turn partners into an advantage. This piece shows how brands like Intel and EpiPen overcame invisibility.",
-    "read_minutes": 20,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://newsletter.mkt1.co/p/invisible-products-part-1"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-11",
-    "section": "Miscellaneous",
     "title": "Are trend forecasts making brands less distinctive?",
     "url": "https://www.designweek.co.uk/are-trend-forecasts-making-brands-less-distinctive/?utm_source=tldrmarketing",
     "summary": "Chasing seasonal design trends can make brands harder to distinguish. As companies turn to the same trend reports and AI tools for creative inspiration, they risk adopting similar visual styles that confuse consumers. Instead of redesigning a brand's identity around every new trend, focus on staying culturally relevant. Use trends selectively based on how well they fit the brand's existing story, rather than adopting them simply because they're popular.",
@@ -1515,6 +1503,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://designweek.co.uk/are-trend-forecasts-making-brands-less-distinctive"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-11",
+    "section": "Miscellaneous",
+    "title": "How to build a brand when your product is “invisible”",
+    "url": "https://newsletter.mkt1.co/p/invisible-products-part-1?utm_source=tldrmarketing",
+    "summary": "Agents are making products invisible, but marketing the invisible isn't new. When people don't see or think about a product, the brand is what matters. To make it known and preferred, get end users to care what's inside. Add hidden products on display, teach the problem first, and turn partners into an advantage. This piece shows how brands like Intel and EpiPen overcame invisibility.",
+    "read_minutes": 20,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://newsletter.mkt1.co/p/invisible-products-part-1"
    },
    {
     "newsletter": "marketing",
