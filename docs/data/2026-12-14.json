@@ -1860,18 +1860,6 @@
     "newsletter": "crypto",
     "date": "2026-12-14",
     "section": "Innovation & Launches",
-    "title": "Bitcoin's Quantum-Resistant Upgrade Could Take All of 2027 or Longer",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114?utm_source=tldrcrypto",
-    "summary": "Bitcoin developers target January 2027 for finalized quantum-resistant signature proposals, but CryptoQuant and Mizuho expect full migration across exchanges, wallets, and hardware providers to extend to mid-2027 or later. The 6.86 million BTC (34.1% of circulating supply) in addresses with exposed public keys sets the maximum vulnerability window, and Mizuho flagged that exchanges may stop accepting coins from unmigrated addresses, creating forced-migration pressure on dormant holdings. Eighty-three firms including Aave Labs, Coinbase, Ripple, and PayPal signed a Blockchain Association letter committing to NIST post-quantum cryptography standards and development of migration roadmaps. Stanford professor and Babylon co-founder David Tse separately proposed Praxis, a witness encryption scheme that would let Bitcoin enforce complex conditions without protocol rule changes, with direct applications for bridges and covenants.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-14",
-    "section": "Innovation & Launches",
     "title": "Introducing Proto: The Next Frontier of Markets",
     "url": "https://threadreaderapp.com/thread/2130397459742683158.html?utm_source=tldrcrypto",
     "summary": "Proto is building scalar prediction markets on Solana where traders go long or short real-world metrics with up to 10x leverage. The first category is corporate KPI markets such as NVIDIA Data Center revenue, Anthropic revenue, and SpaceX Starlink revenue, each trading in one pooled market modeled on dated and perpetual futures, with liquidations against maintenance margin and no funding rate. Market makers fill RFQ orders at firm prices to manage jump risk and adverse selection. In its alpha phase, Proto's $104.45B estimate for NVIDIA's Q3 Data Center revenue came closer to the reported $107.61B than the $101.87B Wall Street consensus.",
@@ -1879,6 +1867,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2130397459742683158.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-14",
+    "section": "Innovation & Launches",
+    "title": "Bitcoin's Quantum-Resistant Upgrade Could Take All of 2027 or Longer",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114?utm_source=tldrcrypto",
+    "summary": "Bitcoin developers target January 2027 for finalized quantum-resistant signature proposals, but CryptoQuant and Mizuho expect full migration across exchanges, wallets, and hardware providers to extend to mid-2027 or later. The 6.86 million BTC (34.1% of circulating supply) in addresses with exposed public keys sets the maximum vulnerability window, and Mizuho flagged that exchanges may stop accepting coins from unmigrated addresses, creating forced-migration pressure on dormant holdings. Eighty-three firms including Aave Labs, Coinbase, Ripple, and PayPal signed a Blockchain Association letter committing to NIST post-quantum cryptography standards and development of migration roadmaps. Stanford professor and Babylon co-founder David Tse separately proposed Praxis, a witness encryption scheme that would let Bitcoin enforce complex conditions without protocol rule changes, with direct applications for bridges and covenants.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114"
    },
    {
     "newsletter": "crypto",
