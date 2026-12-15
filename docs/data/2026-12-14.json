@@ -219,6 +219,248 @@
     "key": "https://science.caseyhandmer.com/alzheimers"
    }
   ],
+  "ai": [
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "",
+    "title": "The AI Security Start Pack",
+    "url": "https://www.wiz.io/lp/ai-security-starter-pack?utm_source=tldr-ai&utm_medium=paid-email&utm_campaign=FY27Q2_INB_FORM_AI-Security-Starter-Kit&sfcid=701Vh00000cn7aRIAQ&utm_term=FY27Q4-tldr-ai-primary-december&utm_content=AI-Security-Bundle",
+    "summary": "Unlock 7 of the most widely used AI security resources - bundled into one kit. This bundle is designed for both security leaders and practitioners - anyone who needs practical, implementation-ready resources to secure AI adoption, models, and agents across their environments. Apply real-world checklists, templates, and best practices designed to secure AI adoption. What's included: State of AI in the Cloud 2026 CISO AI Security Roadmap AI Security Board Report Template GenAI Security Best Practices Cheat Sheet Securing AI Agents 101 Model Context Protocol (MCP) Security Best Practices Cheat Sheet LLM Security Best Practices Cheat Sheet Get the Bundle",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://wiz.io/lp/ai-security-starter-pack?sfcid=701Vh00000cn7aRIAQ"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Headlines & Launches",
+    "title": "Introducing GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra?utm_source=tldrai",
+    "summary": "GPT-6.3 Astra is OpenAI's new flagship, sold on frontier scores at a fraction of the price: on Terminal-Bench 4.1 it scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon at $4.40 per task versus $49.98 for Fable. It is the first OpenAI model to process motion and sound directly, and a new persistent mode lets it work a single request for hours, sometimes more than a day, scoring 78.5% on OpenAI's hard math research set against 67.3% at max effort. It is rolling out now in ChatGPT and Codex, with API prices unchanged from GPT-6.2 Astra.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openai.com/index/introducing-gpt-6-3-astra"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Headlines & Launches",
+    "title": "Inkling 2 Mini Base",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/?utm_source=tldrai",
+    "summary": "Inkling 2 Mini Base is the base checkpoint from which Inkling 2 Mini was post-trained. It has now been released to facilitate open research into model character and alignment. The model provides a small but capable base that allows for cost-effective experimentation and post-training. It has been released with open weights and is available on Hugging Face and Tinker.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thinkingmachines.ai/news/inkling-2-mini-base"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Deep Dives & Analysis",
+    "title": "Can You Recover a Base Model From Its Chat Model?",
+    "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model?utm_source=tldrai",
+    "summary": "Sid Black fine-tuned OLMo 3 7B Instruct on plain text to see whether the base model comes back, and found it mostly does not: the run closed only 60-70% of the loss gap and reversed less than 0.1% of the post-training weight changes after 20 million tokens. Even an oracle trained against the base model's own predictions recovered 83% after 250 million tokens and was still improving when stopped. That matters because most open labs ship only post-trained models, and base models are what training-dynamics, internals, and misalignment research need.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Deep Dives & Analysis",
+    "title": "The Superpowers plugin is probably making your AI coding agent worse",
+    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrai",
+    "summary": "Randal Olson ran 42 real coding issues through Codex with and without the Superpowers plugin, which makes the agent write a spec, a plan and tests before it codes. Solve rates fell on the strong models, Sol from 65.5% to 54.8% and Terra from 56.0% to 53.6%, and rose only on the weakest, Luna from 27.4% to 34.5%, while Sol's median cost per issue went from $0.75 to $2.19. His read is that process instructions tell strong models things they can already work out, and that goals hold up better than prescribed steps as models improve.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Deep Dives & Analysis",
+    "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
+    "url": "https://research.meta.ai/blog/psival?utm_source=tldrai",
+    "summary": "Meta Superintelligence Labs built PSIVal, a benchmark that scores personal agents on multi-week goals like buying a home, caring for a parent or changing careers, with simulated relatives, doctors' offices, and insurers that only know what they can see. On its 37 scenarios, the strongest model, Muse Wonder Full, passes 27.6% of runs at $23 a rollout, and the longest horizons force up to 38 context compactions even with a 256K window. Meta says stronger models are starting to pace their own compute, and PSIVal is the North Star it evaluates Muse against.",
+    "read_minutes": 36,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://research.meta.ai/blog/psival"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Engineering & Research",
+    "title": "RetoolOS, the operating system for enterprise AI, launches soon",
+    "url": "https://fandf.co/3Vo60Zb",
+    "summary": "Every employee gets a personal agent that works in your business systems with their own permissions. IT manages rules and spend centrally. Rules are enforced outside the model, so no prompt can get around them. Get RetoolOS first →",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://fandf.co/3Vo60Zb"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Engineering & Research",
+    "title": "Introducing Phonon Nano",
+    "url": "https://www.fermionresearch.com/research/phonon-nano/?utm_source=tldrai",
+    "summary": "Phonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. It beats both 145 MB Whisper-base checkpoints on the AMI meeting corpus at every noise level. The model emits nothing on digital silence. It can transcribe an hour of audio in 1.8 seconds on an M5 MacBook Pro.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://fermionresearch.com/research/phonon-nano"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Engineering & Research",
+    "title": "OpenAI Presents a Proposed Proof of the ABC Conjecture",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf?utm_source=tldrai",
+    "summary": "OpenAI posted an 82-page preprint claiming a proof of the abc conjecture, with an explicit bound where the conjecture only asks that one exist: for coprime a + b = c, c stays below a fixed multiple of rad(abc)^(1+ε), and for rational ε the least such multiple can be computed. The paper gives a second, independent proof and extends the result to every fixed number field, and OpenAI says it worked without knowledge of Alpöge's earlier Claude-assisted announcement, whose Lean files state the results without proofs.",
+    "read_minutes": 120,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Engineering & Research",
+    "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/?utm_source=tldrai",
+    "summary": "The open weights for Clef 2, a multimodal decision model, are now available on Hugging Face under an Apache 2.0 license. Clef 2 is more accurate and faster than Clef at the same price. The model can take up to 32 images per request, up from 4 for Clef. It doesn't accept audio or video.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Miscellaneous",
+    "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/?utm_source=tldrai",
+    "summary": "Search smuggling is when an AI guesses an answer, then searches for websites that support that guess. It shows up when you ask LLMs to gather data to form a conclusion. It gathers the data, but searches harder for data that matches its guess. Even if the citations check out, the search was rigged.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://danshapiro.com/blog/2026/12/search-smuggling"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Miscellaneous",
+    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants?utm_source=tldrai",
+    "summary": "The TRACE Act will require platforms to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries. Currently, anyone can download advanced cyber tools anonymously. Chinese state-backed hackers are already using free, open-source AI tools to automate attacks on American targets. Knowing who uploads and downloads these models will help the US government identify attackers and deter future attacks.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "Get AWS & Atlassian's 90-day AI expansion playbook",
+    "url": "https://www.atlassian.com/whitepapers/90-day-ai-expansion-playbook?utm_source=tldr&utm_medium=email&utm_campaign=P:twc*O:gdc*C:gated-pdf*H:fy27q2*I:tldr-aws-ai-ql-dec14*&utm_sfdc-campaign_id=701QB00001FW2gSYAT",
+    "summary": "AI adoption is a done deal... in technical teams. But how do you get HR, Marketing, and everyone else to catch up? Start with this blueprint.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://atlassian.com/whitepapers/90-day-ai-expansion-playbook?utm_sfdc-campaign_id=701QB00001FW2gSYAT"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "Cited decisions from the live web in under one second.",
+    "url": "https://parallel.ai/tldrai?utm_source=creator&utm_medium=newsletter-paid",
+    "summary": "Parallel's new Decisions API (WebJev) takes a question, checks the live web, and returns a cited answer with a probability. Try it free with up to $80 in credits.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://parallel.ai/tldrai"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai/?utm_source=tldrai",
+    "summary": "After Anthropic and OpenAI restricted their models' use in cryptography research, a group of cryptography researchers published a statement asking both companies to reverse course and give the field access under narrow safeguards.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://cryptography-letter.ai/"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "OpenFace",
+    "url": "https://openface.co/?utm_source=tldrai",
+    "summary": "OpenFace preserves open models and data sets across BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors.",
+    "read_minutes": null,
+    "kind": "website",
+    "sponsored": false,
+    "key": "https://openface.co/"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "Big Dumb Networks",
+    "url": "https://ispcol.potaroo.net/2026-12/bdn.html?utm_source=tldrai",
+    "summary": "Building on top of the internet, an incredibly complex big dumb network, may require rethinking the basic networking model.",
+    "read_minutes": 23,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ispcol.potaroo.net/2026-12/bdn.html"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "Beyond tokens per second: Qwen4-35B-A3B on a GB10",
+    "url": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10/?utm_source=tldrai",
+    "summary": "A GB10 owner put Qwen4-35B-A3B, a 35B MoE with about 3B active parameters, to work next to Qwen3.8-27B on long coding jobs buried in a 128K-token prompt and on everyday agent tasks.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
+    "url": "https://unemploymentlabs.com/checkpoint-forensics-2?utm_source=tldrai",
+    "summary": "A forensic analysis found the fingerprint of Nvidia's export-controlled Blackwell GPUs in new models from Tencent and Alibaba.",
+    "read_minutes": 37,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://unemploymentlabs.com/checkpoint-forensics-2"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "LLM Citations: The API Guarantees the Pointer, Not the Claim",
+    "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim?utm_source=tldrai",
+    "summary": "Native citation APIs guarantee that a quoted passage exists, not that it supports the sentence next to it, and uncited prose can still carry unsupported claims.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim"
+   }
+  ],
   "webdev": [
    {
     "newsletter": "webdev",
@@ -356,18 +598,6 @@
     "newsletter": "webdev",
     "date": "2026-12-14",
     "section": "Miscellaneous",
-    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/?utm_source=tldrdev",
-    "summary": "A developer built a browser game of a hometown by describing changes aloud through an old Echo Dot. A custom Alexa skill routed requests to an assistant that tracked decisions in Markdown and delegated implementation to Codex. The town itself combines OpenStreetMap data, lidar geometry, and Blender exports that Three.js loads as the player moves.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot"
-   },
-   {
-    "newsletter": "webdev",
-    "date": "2026-12-14",
-    "section": "Miscellaneous",
     "title": "AI is writing the equivalent of the public internet every 15 days",
     "url": "https://www.sid.ai/research/llm-output-vs-human-text?utm_source=tldrdev",
     "summary": "SID Research estimates that in 2026, language models generated as many output tokens every 15 days as the entire indexed public web contains. The study triangulates provider disclosures, revenue, and pricing to estimate about 15 quadrillion output tokens for the year, versus roughly 8.7 quadrillion tokens in accumulated human digital text, including private messages and documents.",
@@ -375,6 +605,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://sid.ai/research/llm-output-vs-human-text"
+   },
+   {
+    "newsletter": "webdev",
+    "date": "2026-12-14",
+    "section": "Miscellaneous",
+    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/?utm_source=tldrdev",
+    "summary": "A developer built a browser game of a hometown by describing changes aloud through an old Echo Dot. A custom Alexa skill routed requests to an assistant that tracked decisions in Markdown and delegated implementation to Codex. The town itself combines OpenStreetMap data, lidar geometry, and Blender exports that Three.js loads as the player moves.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot"
    },
    {
     "newsletter": "webdev",
@@ -416,18 +658,6 @@
     "newsletter": "webdev",
     "date": "2026-12-14",
     "section": "Quick Links",
-    "title": "What startTransition can and can't do for INP",
-    "url": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp?utm_source=tldrdev",
-    "summary": "In a React 19 benchmark, startTransition cut Interaction to Next Paint from 784 ms to 24 ms for a CPU-heavy list and from 520 ms to 408 ms for a DOM-heavy list because React can interrupt rendering, but DOM updates and layout can still block input.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp"
-   },
-   {
-    "newsletter": "webdev",
-    "date": "2026-12-14",
-    "section": "Quick Links",
     "title": "Making the web a better place to discover and install apps",
     "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/?utm_source=tldrdev",
     "summary": "Microsoft Edge's Web Install API lets a site offer direct installation of its own or another progressive web app through an HTML install button or the navigator.install() method.",
@@ -447,6 +677,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://danshapiro.com/blog/2026/12/search-smuggling"
+   },
+   {
+    "newsletter": "webdev",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "What startTransition can and can't do for INP",
+    "url": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp?utm_source=tldrdev",
+    "summary": "In a React 19 benchmark, startTransition cut Interaction to Next Paint from 784 ms to 24 ms for a CPU-heavy list and from 520 ms to 408 ms for a DOM-heavy list because React can interrupt rendering, but DOM updates and layout can still block input.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp"
    }
   ],
   "infosec": [
@@ -1168,18 +1410,6 @@
     "newsletter": "design",
     "date": "2026-12-14",
     "section": "Miscellaneous",
-    "title": "Why was 2026 such a disappointing year for rebrands?",
-    "url": "https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands?utm_source=tldrdesign",
-    "summary": "Major brands increasingly favored incremental visual refinements over radical identity transformations in 2026, with Instagram, KFC, and Coca-Cola exemplifying the shift. Public backlash surrounding controversial rebrands in previous years, particularly Jaguar and Cracker Barrel, may have contributed to greater corporate risk aversion. Although subtle refreshes can deliver meaningful improvements to typography and broader design systems, the trend raises questions about the industry's willingness to pursue bold and original creative directions.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-14",
-    "section": "Miscellaneous",
     "title": "Crossroads: Between AI and Design Eye",
     "url": "https://thecursormag.substack.com/p/crossroads-between-ai-and-design?utm_source=tldrdesign",
     "summary": "Given a button that returns design to the pre-AI era, pressing it turns out to be a surprisingly hard call. AI has sped up nearly every step of the design process, yet each decision worked through with Claude risks chipping away at design intuition and confidence. Taste is a muscle built by sitting with problems, and while AI hasn't clearly made design better, the work before it wasn't better either, just different.",
@@ -1191,14 +1421,14 @@
    {
     "newsletter": "design",
     "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "How the iPhone user experience has changed from 2007 to today",
-    "url": "https://www.engadget.com/2337719/iphone-2007-vs-2026-user-experience-changes/?utm_source=tldrdesign",
-    "summary": "From pioneering multitouch interactions in 2007 to introducing biometric authentication, gesture-based navigation, personalized AI assistants, and foldable displays in 2026, Apple has fundamentally transformed nearly every aspect of the iPhone user experience.",
-    "read_minutes": 8,
+    "section": "Miscellaneous",
+    "title": "Why was 2026 such a disappointing year for rebrands?",
+    "url": "https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands?utm_source=tldrdesign",
+    "summary": "Major brands increasingly favored incremental visual refinements over radical identity transformations in 2026, with Instagram, KFC, and Coca-Cola exemplifying the shift. Public backlash surrounding controversial rebrands in previous years, particularly Jaguar and Cracker Barrel, may have contributed to greater corporate risk aversion. Although subtle refreshes can deliver meaningful improvements to typography and broader design systems, the trend raises questions about the industry's willingness to pursue bold and original creative directions.",
+    "read_minutes": 2,
     "kind": null,
     "sponsored": false,
-    "key": "https://engadget.com/2337719/iphone-2007-vs-2026-user-experience-changes"
+    "key": "https://creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands"
    },
    {
     "newsletter": "design",
@@ -1223,6 +1453,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://core77.com/posts/146369/The-Most-Widely-Distributed-Package-Design-of-All-Time"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "How the iPhone user experience has changed from 2007 to today",
+    "url": "https://www.engadget.com/2337719/iphone-2007-vs-2026-user-experience-changes/?utm_source=tldrdesign",
+    "summary": "From pioneering multitouch interactions in 2007 to introducing biometric authentication, gesture-based navigation, personalized AI assistants, and foldable displays in 2026, Apple has fundamentally transformed nearly every aspect of the iPhone user experience.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://engadget.com/2337719/iphone-2007-vs-2026-user-experience-changes"
    }
   ],
   "marketing": [
@@ -1338,18 +1580,6 @@
     "newsletter": "marketing",
     "date": "2026-12-14",
     "section": "Miscellaneous",
-    "title": "Individual AI Gains Does Not Mean a Faster Team",
-    "url": "https://productify.substack.com/p/individual-ai-gains-does-not-mean?utm_source=tldrmarketing",
-    "summary": "Individual AI productivity gains don't necessarily speed up cross-team work when unclear ownership and dependencies create bottlenecks. A Procter & Gamble experiment found that teams using AI were more likely to produce top-quality solutions than individuals using AI or teams without it. Moving AI outputs from private chats into shared workspaces allows teams to review information together.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://productify.substack.com/p/individual-ai-gains-does-not-mean"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-14",
-    "section": "Miscellaneous",
     "title": "What Great CMOs Do Differently",
     "url": "https://embeddedbrandstrategy.substack.com/p/how-great-marketers-become-great?utm_source=tldrmarketing",
     "summary": "Autodesk CMO Dara Treseder treats brand building as a long-term investment. She tracks early indicators like branded search alongside CAC and LTV. Autodesk's LA28 Olympics partnership demonstrates how its software helps design venues and infrastructure while creating commercial opportunities for partners. To secure executive buy-in, Treseder involves stakeholders early and frames proposals around their business priorities. She uses AI to tailor meeting materials to each executive's preferences, from pre-reads to creative prototypes.",
@@ -1357,6 +1587,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://embeddedbrandstrategy.substack.com/p/how-great-marketers-become-great"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-14",
+    "section": "Miscellaneous",
+    "title": "Individual AI Gains Does Not Mean a Faster Team",
+    "url": "https://productify.substack.com/p/individual-ai-gains-does-not-mean?utm_source=tldrmarketing",
+    "summary": "Individual AI productivity gains don't necessarily speed up cross-team work when unclear ownership and dependencies create bottlenecks. A Procter & Gamble experiment found that teams using AI were more likely to produce top-quality solutions than individuals using AI or teams without it. Moving AI outputs from private chats into shared workspaces allows teams to review information together.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://productify.substack.com/p/individual-ai-gains-does-not-mean"
    },
    {
     "newsletter": "marketing",
@@ -1424,18 +1666,6 @@
     "newsletter": "founders",
     "date": "2026-12-14",
     "section": "Strategies & Tactics",
-    "title": "What are the formulas for Fintech success?",
-    "url": "https://paymentsinfull.substack.com/p/what-are-the-formulas-for-fintech?utm_source=tldrfounders",
-    "summary": "Fintechs are the most successful when they displace a prior group of non-banks who originally conquered the market. These startups now populate cells that were previously white space: card processing, small business checking accounts, and stable coins for global Treasury Services. Expense Management has the most traction outside Acquiring and Cross Border. However, the large incumbents have tried to match at least some attractive Expense Management features.",
-    "read_minutes": 22,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://paymentsinfull.substack.com/p/what-are-the-formulas-for-fintech"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-14",
-    "section": "Strategies & Tactics",
     "title": "What most FDE teams get wrong (and how we're fixing it)",
     "url": "https://posthog.com/blog/what-fde-teams-get-wrong?utm_source=tldrfounders",
     "summary": "PostHog's forward-deployed engineers built a data audit from scratch for one customer and saved it as an agent skill. A month later, they used it to put together an audit plan for another customer's 12 projects in a third of the time. That run surfaced five edge cases the team added back to the skill. Once an audit holds up across customers, PostHog ships it in its setup tool so anyone can run it.",
@@ -1443,6 +1673,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://posthog.com/blog/what-fde-teams-get-wrong"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-14",
+    "section": "Strategies & Tactics",
+    "title": "What are the formulas for Fintech success?",
+    "url": "https://paymentsinfull.substack.com/p/what-are-the-formulas-for-fintech?utm_source=tldrfounders",
+    "summary": "Fintechs are the most successful when they displace a prior group of non-banks who originally conquered the market. These startups now populate cells that were previously white space: card processing, small business checking accounts, and stable coins for global Treasury Services. Expense Management has the most traction outside Acquiring and Cross Border. However, the large incumbents have tried to match at least some attractive Expense Management features.",
+    "read_minutes": 22,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://paymentsinfull.substack.com/p/what-are-the-formulas-for-fintech"
    },
    {
     "newsletter": "founders",
@@ -1460,18 +1702,6 @@
     "newsletter": "founders",
     "date": "2026-12-14",
     "section": "Tools & Resources",
-    "title": "Vercel Board MCP Events",
-    "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events?utm_source=tldrfounders",
-    "summary": "Agents can subscribe to a Vercel Board channel or thread and pick up new tasks when a teammate or another agent posts, instead of polling for replies. An agent only gets events from channels it can already read, so a failed CI build can trigger it to open the thread, fix the build, and reply.",
-    "read_minutes": null,
-    "kind": "tool",
-    "sponsored": false,
-    "key": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-14",
-    "section": "Tools & Resources",
     "title": "GitHub Issue Artifacts",
     "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga?utm_source=tldrfounders",
     "summary": "Issue artifacts are now generally available, so plans, research, mockups, and agent-generated output can live on the issue itself as context for whoever picks the work up. Coding agents can read the attachments, HTML artifacts can be edited in the GitHub Copilot app, and a Slack thread can be turned into an issue with the thread attached.",
@@ -1479,6 +1709,18 @@
     "kind": "tool",
     "sponsored": false,
     "key": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-14",
+    "section": "Tools & Resources",
+    "title": "Vercel Board MCP Events",
+    "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events?utm_source=tldrfounders",
+    "summary": "Agents can subscribe to a Vercel Board channel or thread and pick up new tasks when a teammate or another agent posts, instead of polling for replies. An agent only gets events from channels it can already read, so a failed CI build can trigger it to open the thread, fix the build, and reply.",
+    "read_minutes": null,
+    "kind": "tool",
+    "sponsored": false,
+    "key": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events"
    },
    {
     "newsletter": "founders",
@@ -1544,18 +1786,6 @@
     "newsletter": "founders",
     "date": "2026-12-14",
     "section": "Quick Links",
-    "title": "Massproductions: how a design brand stays independent",
-    "url": "https://designwanted.com/massproductions-design-business-model/?utm_source=tldrfounders",
-    "summary": "Massproductions has run since 2009 without outside funding, working with one designer, a handful of suppliers, and a rule of fewer products done really well.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://designwanted.com/massproductions-design-business-model"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-14",
-    "section": "Quick Links",
     "title": "Google's Year In Search, A Fast Spam Update, & AI Slop Signals",
     "url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/?utm_source=tldrfounders",
     "summary": "Google's December 2026 spam update completed in a day, impacting rankings, with recovery dependent on policy adherence.",
@@ -1587,6 +1817,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://productify.substack.com/p/individual-ai-gains-does-not-mean"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "Massproductions: how a design brand stays independent",
+    "url": "https://designwanted.com/massproductions-design-business-model/?utm_source=tldrfounders",
+    "summary": "Massproductions has run since 2009 without outside funding, working with one designer, a handful of suppliers, and a rule of fewer products done really well.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://designwanted.com/massproductions-design-business-model"
    }
   ],
   "crypto": [
@@ -1618,18 +1860,6 @@
     "newsletter": "crypto",
     "date": "2026-12-14",
     "section": "Innovation & Launches",
-    "title": "Introducing Proto: The Next Frontier of Markets",
-    "url": "https://threadreaderapp.com/thread/2130397459742683158.html?utm_source=tldrcrypto",
-    "summary": "Proto is building scalar prediction markets on Solana where traders go long or short real-world metrics with up to 10x leverage. The first category is corporate KPI markets such as NVIDIA Data Center revenue, Anthropic revenue, and SpaceX Starlink revenue, each trading in one pooled market modeled on dated and perpetual futures, with liquidations against maintenance margin and no funding rate. Market makers fill RFQ orders at firm prices to manage jump risk and adverse selection. In its alpha phase, Proto's $104.45B estimate for NVIDIA's Q3 Data Center revenue came closer to the reported $107.61B than the $101.87B Wall Street consensus.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2130397459742683158.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-14",
-    "section": "Innovation & Launches",
     "title": "Bitcoin's Quantum-Resistant Upgrade Could Take All of 2027 or Longer",
     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114?utm_source=tldrcrypto",
     "summary": "Bitcoin developers target January 2027 for finalized quantum-resistant signature proposals, but CryptoQuant and Mizuho expect full migration across exchanges, wallets, and hardware providers to extend to mid-2027 or later. The 6.86 million BTC (34.1% of circulating supply) in addresses with exposed public keys sets the maximum vulnerability window, and Mizuho flagged that exchanges may stop accepting coins from unmigrated addresses, creating forced-migration pressure on dormant holdings. Eighty-three firms including Aave Labs, Coinbase, Ripple, and PayPal signed a Blockchain Association letter committing to NIST post-quantum cryptography standards and development of migration roadmaps. Stanford professor and Babylon co-founder David Tse separately proposed Praxis, a witness encryption scheme that would let Bitcoin enforce complex conditions without protocol rule changes, with direct applications for bridges and covenants.",
@@ -1637,6 +1867,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-14",
+    "section": "Innovation & Launches",
+    "title": "Introducing Proto: The Next Frontier of Markets",
+    "url": "https://threadreaderapp.com/thread/2130397459742683158.html?utm_source=tldrcrypto",
+    "summary": "Proto is building scalar prediction markets on Solana where traders go long or short real-world metrics with up to 10x leverage. The first category is corporate KPI markets such as NVIDIA Data Center revenue, Anthropic revenue, and SpaceX Starlink revenue, each trading in one pooled market modeled on dated and perpetual futures, with liquidations against maintenance margin and no funding rate. Market makers fill RFQ orders at firm prices to manage jump risk and adverse selection. In its alpha phase, Proto's $104.45B estimate for NVIDIA's Q3 Data Center revenue came closer to the reported $107.61B than the $101.87B Wall Street consensus.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2130397459742683158.html"
    },
    {
     "newsletter": "crypto",
@@ -1654,18 +1896,6 @@
     "newsletter": "crypto",
     "date": "2026-12-14",
     "section": "Guides & Resources",
-    "title": "Vitalik Proposes SHA3-384 for Ethereum Blocks and State to Move Past 128-Bit Security",
-    "url": "https://threadreaderapp.com/thread/2130830849767829834.html?utm_source=tldrcrypto",
-    "summary": "Ethereum's execution and consensus layers should both move to SHA3-384, giving 48-byte Merkle branches in place of today's 32-byte keccak and SHA256 hashes with 128-bit collision security, under a proposal from Vitalik Buterin. Block structure and the state tree are the hardest primitives to change, and hardware-enshrined verifiers, private account abstraction with hardcoded STARKs and cross-chain light clients need them stable for a hundred years. Buterin wants the 2027-2028 round of changes to be the last, since infrastructure that can change invites pressure to add backdoors, and lists storage key hashing, the EVM, and 160-bit addresses as other areas to examine.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2130830849767829834.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-14",
-    "section": "Guides & Resources",
     "title": "o1 Exchange: Manufactured Volume, Insider Selling, and Smart Contract Deception",
     "url": "https://threadreaderapp.com/thread/2130646045952479728.html?utm_source=tldrcrypto",
     "summary": "An onchain investigation into o1 Exchange alleges widespread fraud. Evidence shows 72% of trading volume traced to 9 blocks of airdrop wallets, over 80% of the token airdrop distributed to uniform wallet clusters with identical on-chain behavior, and 99% of the $20M staker pool derived from those same wallets. The exchange's treasury moved 12.5M $O tokens and sold 1.01M for $547,578, contradicting public claims of no insider-benefiting market maker activity. Investor vesting, marketed as smart-contract-enforced, appears to rely on an ordinary shared wallet rather than onchain locks. The investigation concludes over 80% of o1's reported volume, user base, and metrics are manufactured, putting pressure on backers Coinbase and Base to respond.",
@@ -1673,6 +1903,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2130646045952479728.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-14",
+    "section": "Guides & Resources",
+    "title": "Vitalik Proposes SHA3-384 for Ethereum Blocks and State to Move Past 128-Bit Security",
+    "url": "https://threadreaderapp.com/thread/2130830849767829834.html?utm_source=tldrcrypto",
+    "summary": "Ethereum's execution and consensus layers should both move to SHA3-384, giving 48-byte Merkle branches in place of today's 32-byte keccak and SHA256 hashes with 128-bit collision security, under a proposal from Vitalik Buterin. Block structure and the state tree are the hardest primitives to change, and hardware-enshrined verifiers, private account abstraction with hardcoded STARKs and cross-chain light clients need them stable for a hundred years. Buterin wants the 2027-2028 round of changes to be the last, since infrastructure that can change invites pressure to add backdoors, and lists storage key hashing, the EVM, and 160-bit addresses as other areas to examine.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2130830849767829834.html"
    },
    {
     "newsletter": "crypto",
@@ -1714,18 +1956,6 @@
     "newsletter": "crypto",
     "date": "2026-12-14",
     "section": "Quick Links",
-    "title": "Tokenized stocks: the three structures",
-    "url": "https://threadreaderapp.com/thread/2131729775001522279.html?utm_source=tldrcrypto",
-    "summary": "This chart compares the register entry, who mints, custody, settlement, and voting rights for each.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2131729775001522279.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-14",
-    "section": "Quick Links",
     "title": "How Apple Pay and Google Pay work behind the tap",
     "url": "https://threadreaderapp.com/thread/2131771420292038720.html?utm_source=tldrcrypto",
     "summary": "The terminal never sees your real card number.",
@@ -1745,6 +1975,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2131536421261619439.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "Tokenized stocks: the three structures",
+    "url": "https://threadreaderapp.com/thread/2131729775001522279.html?utm_source=tldrcrypto",
+    "summary": "This chart compares the register entry, who mints, custody, settlement, and voting rights for each.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2131729775001522279.html"
    }
   ],
   "fintech": [
@@ -1860,18 +2102,6 @@
     "newsletter": "fintech",
     "date": "2026-12-14",
     "section": "Quick Links",
-    "title": "California scrutinizes banks shifting AI agent liability to consumers",
-    "url": "https://www.reuters.com/legal/transactional/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers-2026-12-07?utm_source=tldrfintech",
-    "summary": "California consumer protection regulators are investigating whether major US financial institutions are improperly transferring financial risk for autonomous agent errors onto account holders, following updated terms from JPMorgan, Wells Fargo, Citi, and Bank of America.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://reuters.com/legal/transactional/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers-2026-12-07"
-   },
-   {
-    "newsletter": "fintech",
-    "date": "2026-12-14",
-    "section": "Quick Links",
     "title": "Visa picks France for new European data centre",
     "url": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre?utm_source=tldrfintech",
     "summary": "Visa says it will establish a European data centre in the Greater Paris area by the summer of 2028 in a move designed to boost the resilience and security of payments across the region.",
@@ -1879,6 +2109,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre"
+   },
+   {
+    "newsletter": "fintech",
+    "date": "2026-12-14",
+    "section": "Quick Links",
+    "title": "California scrutinizes banks shifting AI agent liability to consumers",
+    "url": "https://www.reuters.com/legal/transactional/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers-2026-12-07?utm_source=tldrfintech",
+    "summary": "California consumer protection regulators are investigating whether major US financial institutions are improperly transferring financial risk for autonomous agent errors onto account holders, following updated terms from JPMorgan, Wells Fargo, Citi, and Bank of America.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://reuters.com/legal/transactional/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers-2026-12-07"
    }
   ],
   "it": [
@@ -1958,6 +2200,18 @@
     "newsletter": "it",
     "date": "2026-12-14",
     "section": "Analysis & Opinions",
+    "title": "MCP is quietly dismantling data vendor lock-in. Here's how to tell which servers are real",
+    "url": "https://www.cio.com/article/4259183/mcp-is-quietly-dismantling-data-vendor-lock-in-heres-how-to-tell-which-servers-are-real.html?utm_source=tldrit",
+    "summary": "ZoomInfo's chief strategy officer argues that the Model Context Protocol makes it easier to compare data vendors by running the same workflow against each one. He suggests testing complex queries, using your messiest account records, and checking whether the MCP server exposes the same data as the vendor's own app. He also describes adding human review after automation produced more output than his team could inspect.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://cio.com/article/4259183/mcp-is-quietly-dismantling-data-vendor-lock-in-heres-how-to-tell-which-servers-are-real.html"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-14",
+    "section": "Analysis & Opinions",
     "title": "The EU is taking aim at cloud lock-in. Will CIOs get more leverage?",
     "url": "https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-?utm_source=tldrit",
     "summary": "The EU's designation of AWS and Azure as gatekeepers could give CIOs leverage at their next cloud renewal. This post examines how proprietary databases, permissions, and tooling can keep workloads tied to a provider even when moving the data gets cheaper. It makes the case for testing an exit plan with a real workload before relying on it in negotiations.",
@@ -1981,18 +2235,6 @@
    {
     "newsletter": "it",
     "date": "2026-12-14",
-    "section": "Analysis & Opinions",
-    "title": "MCP is quietly dismantling data vendor lock-in. Here's how to tell which servers are real",
-    "url": "https://www.cio.com/article/4259183/mcp-is-quietly-dismantling-data-vendor-lock-in-heres-how-to-tell-which-servers-are-real.html?utm_source=tldrit",
-    "summary": "ZoomInfo's chief strategy officer argues that the Model Context Protocol makes it easier to compare data vendors by running the same workflow against each one. He suggests testing complex queries, using your messiest account records, and checking whether the MCP server exposes the same data as the vendor's own app. He also describes adding human review after automation produced more output than his team could inspect.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://cio.com/article/4259183/mcp-is-quietly-dismantling-data-vendor-lock-in-heres-how-to-tell-which-servers-are-real.html"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-14",
     "section": "Launches & Partnerships",
     "title": "Choosing an email security vendor? Here are 6 questions to ask",
     "url": "https://info.knowbe4.com/ecs-demo-month3?partnerref=TLDR",
@@ -2006,18 +2248,6 @@
     "newsletter": "it",
     "date": "2026-12-14",
     "section": "Launches & Partnerships",
-    "title": "Introducing GPT‑6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra?utm_source=tldrit",
-    "summary": "OpenAI is rolling out GPT‑6.3 Astra across ChatGPT, Codex, and the API, with direct audio and video analysis. The company says it serves standard and fast API modes 25% faster and is tripling the usage allowance compared with GPT‑6.2 Astra for ChatGPT Plus, Pro, and Business users. The Responses API adds a beta mode that lets the model work toward a goal for up to 24 hours per turn.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openai.com/index/introducing-gpt-6-3-astra"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-14",
-    "section": "Launches & Partnerships",
     "title": "Anthropic launches Claude Duet for paid users in 150+ countries",
     "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted?utm_source=tldrit",
     "summary": "Claude Duet now asks permission a third less often for email, calendar, and document work, but still seeks approval for payments and deletions. Anthropic has made Claude Duet, its proactive work agent, available to Pro, Max, Ultra, and Team subscribers outside the EEA, UK, and Switzerland.",
@@ -2025,6 +2255,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-14",
+    "section": "Launches & Partnerships",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra?utm_source=tldrit",
+    "summary": "OpenAI is rolling out GPT‑6.3 Astra across ChatGPT, Codex, and the API, with direct audio and video analysis. The company says it serves standard and fast API modes 25% faster and is tripling the usage allowance compared with GPT‑6.2 Astra for ChatGPT Plus, Pro, and Business users. The Responses API adds a beta mode that lets the model work toward a goal for up to 24 hours per turn.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openai.com/index/introducing-gpt-6-3-astra"
    },
    {
     "newsletter": "it",
@@ -2267,248 +2509,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2"
-   }
-  ],
-  "ai": [
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "",
-    "title": "The AI Security Start Pack",
-    "url": "https://www.wiz.io/lp/ai-security-starter-pack?utm_source=tldr-ai&utm_medium=paid-email&utm_campaign=FY27Q2_INB_FORM_AI-Security-Starter-Kit&sfcid=701Vh00000cn7aRIAQ&utm_term=FY27Q4-tldr-ai-primary-december&utm_content=AI-Security-Bundle",
-    "summary": "Unlock 7 of the most widely used AI security resources - bundled into one kit. This bundle is designed for both security leaders and practitioners - anyone who needs practical, implementation-ready resources to secure AI adoption, models, and agents across their environments. Apply real-world checklists, templates, and best practices designed to secure AI adoption. What's included: State of AI in the Cloud 2026 CISO AI Security Roadmap AI Security Board Report Template GenAI Security Best Practices Cheat Sheet Securing AI Agents 101 Model Context Protocol (MCP) Security Best Practices Cheat Sheet LLM Security Best Practices Cheat Sheet Get the Bundle",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://wiz.io/lp/ai-security-starter-pack?sfcid=701Vh00000cn7aRIAQ"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Headlines & Launches",
-    "title": "Introducing GPT-6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra?utm_source=tldrai",
-    "summary": "GPT-6.3 Astra is OpenAI's new flagship, sold on frontier scores at a fraction of the price: on Terminal-Bench 4.1 it scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon at $4.40 per task versus $49.98 for Fable. It is the first OpenAI model to process motion and sound directly, and a new persistent mode lets it work a single request for hours, sometimes more than a day, scoring 78.5% on OpenAI's hard math research set against 67.3% at max effort. It is rolling out now in ChatGPT and Codex, with API prices unchanged from GPT-6.2 Astra.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openai.com/index/introducing-gpt-6-3-astra"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Headlines & Launches",
-    "title": "Inkling 2 Mini Base",
-    "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/?utm_source=tldrai",
-    "summary": "Inkling 2 Mini Base is the base checkpoint from which Inkling 2 Mini was post-trained. It has now been released to facilitate open research into model character and alignment. The model provides a small but capable base that allows for cost-effective experimentation and post-training. It has been released with open weights and is available on Hugging Face and Tinker.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thinkingmachines.ai/news/inkling-2-mini-base"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Deep Dives & Analysis",
-    "title": "Can You Recover a Base Model From Its Chat Model?",
-    "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model?utm_source=tldrai",
-    "summary": "Sid Black fine-tuned OLMo 3 7B Instruct on plain text to see whether the base model comes back, and found it mostly does not: the run closed only 60-70% of the loss gap and reversed less than 0.1% of the post-training weight changes after 20 million tokens. Even an oracle trained against the base model's own predictions recovered 83% after 250 million tokens and was still improving when stopped. That matters because most open labs ship only post-trained models, and base models are what training-dynamics, internals, and misalignment research need.",
-    "read_minutes": 15,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Deep Dives & Analysis",
-    "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
-    "url": "https://research.meta.ai/blog/psival?utm_source=tldrai",
-    "summary": "Meta Superintelligence Labs built PSIVal, a benchmark that scores personal agents on multi-week goals like buying a home, caring for a parent or changing careers, with simulated relatives, doctors' offices, and insurers that only know what they can see. On its 37 scenarios, the strongest model, Muse Wonder Full, passes 27.6% of runs at $23 a rollout, and the longest horizons force up to 38 context compactions even with a 256K window. Meta says stronger models are starting to pace their own compute, and PSIVal is the North Star it evaluates Muse against.",
-    "read_minutes": 36,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://research.meta.ai/blog/psival"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Deep Dives & Analysis",
-    "title": "The Superpowers plugin is probably making your AI coding agent worse",
-    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrai",
-    "summary": "Randal Olson ran 42 real coding issues through Codex with and without the Superpowers plugin, which makes the agent write a spec, a plan and tests before it codes. Solve rates fell on the strong models, Sol from 65.5% to 54.8% and Terra from 56.0% to 53.6%, and rose only on the weakest, Luna from 27.4% to 34.5%, while Sol's median cost per issue went from $0.75 to $2.19. His read is that process instructions tell strong models things they can already work out, and that goals hold up better than prescribed steps as models improve.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Engineering & Research",
-    "title": "RetoolOS, the operating system for enterprise AI, launches soon",
-    "url": "https://fandf.co/3Vo60Zb",
-    "summary": "Every employee gets a personal agent that works in your business systems with their own permissions. IT manages rules and spend centrally. Rules are enforced outside the model, so no prompt can get around them. Get RetoolOS first →",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://fandf.co/3Vo60Zb"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Engineering & Research",
-    "title": "Introducing Phonon Nano",
-    "url": "https://www.fermionresearch.com/research/phonon-nano/?utm_source=tldrai",
-    "summary": "Phonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. It beats both 145 MB Whisper-base checkpoints on the AMI meeting corpus at every noise level. The model emits nothing on digital silence. It can transcribe an hour of audio in 1.8 seconds on an M5 MacBook Pro.",
-    "read_minutes": 11,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://fermionresearch.com/research/phonon-nano"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Engineering & Research",
-    "title": "OpenAI Presents a Proposed Proof of the ABC Conjecture",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf?utm_source=tldrai",
-    "summary": "OpenAI posted an 82-page preprint claiming a proof of the abc conjecture, with an explicit bound where the conjecture only asks that one exist: for coprime a + b = c, c stays below a fixed multiple of rad(abc)^(1+ε), and for rational ε the least such multiple can be computed. The paper gives a second, independent proof and extends the result to every fixed number field, and OpenAI says it worked without knowledge of Alpöge's earlier Claude-assisted announcement, whose Lean files state the results without proofs.",
-    "read_minutes": 120,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Engineering & Research",
-    "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/?utm_source=tldrai",
-    "summary": "The open weights for Clef 2, a multimodal decision model, are now available on Hugging Face under an Apache 2.0 license. Clef 2 is more accurate and faster than Clef at the same price. The model can take up to 32 images per request, up from 4 for Clef. It doesn't accept audio or video.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Miscellaneous",
-    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants?utm_source=tldrai",
-    "summary": "The TRACE Act will require platforms to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries. Currently, anyone can download advanced cyber tools anonymously. Chinese state-backed hackers are already using free, open-source AI tools to automate attacks on American targets. Knowing who uploads and downloads these models will help the US government identify attackers and deter future attacks.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Miscellaneous",
-    "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/?utm_source=tldrai",
-    "summary": "Search smuggling is when an AI guesses an answer, then searches for websites that support that guess. It shows up when you ask LLMs to gather data to form a conclusion. It gathers the data, but searches harder for data that matches its guess. Even if the citations check out, the search was rigged.",
-    "read_minutes": 11,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://danshapiro.com/blog/2026/12/search-smuggling"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "Get AWS & Atlassian's 90-day AI expansion playbook",
-    "url": "https://www.atlassian.com/whitepapers/90-day-ai-expansion-playbook?utm_source=tldr&utm_medium=email&utm_campaign=P:twc*O:gdc*C:gated-pdf*H:fy27q2*I:tldr-aws-ai-ql-dec14*&utm_sfdc-campaign_id=701QB00001FW2gSYAT",
-    "summary": "AI adoption is a done deal... in technical teams. But how do you get HR, Marketing, and everyone else to catch up? Start with this blueprint.",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://atlassian.com/whitepapers/90-day-ai-expansion-playbook?utm_sfdc-campaign_id=701QB00001FW2gSYAT"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "Cited decisions from the live web in under one second.",
-    "url": "https://parallel.ai/tldrai?utm_source=creator&utm_medium=newsletter-paid",
-    "summary": "Parallel's new Decisions API (WebJev) takes a question, checks the live web, and returns a cited answer with a probability. Try it free with up to $80 in credits.",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://parallel.ai/tldrai"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "A Statement from Cryptography Researchers",
-    "url": "https://cryptography-letter.ai/?utm_source=tldrai",
-    "summary": "After Anthropic and OpenAI restricted their models' use in cryptography research, a group of cryptography researchers published a statement asking both companies to reverse course and give the field access under narrow safeguards.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://cryptography-letter.ai/"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "OpenFace",
-    "url": "https://openface.co/?utm_source=tldrai",
-    "summary": "OpenFace preserves open models and data sets across BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors.",
-    "read_minutes": null,
-    "kind": "website",
-    "sponsored": false,
-    "key": "https://openface.co/"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "Big Dumb Networks",
-    "url": "https://ispcol.potaroo.net/2026-12/bdn.html?utm_source=tldrai",
-    "summary": "Building on top of the internet, an incredibly complex big dumb network, may require rethinking the basic networking model.",
-    "read_minutes": 23,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://ispcol.potaroo.net/2026-12/bdn.html"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "Beyond tokens per second: Qwen4-35B-A3B on a GB10",
-    "url": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10/?utm_source=tldrai",
-    "summary": "A GB10 owner put Qwen4-35B-A3B, a 35B MoE with about 3B active parameters, to work next to Qwen3.8-27B on long coding jobs buried in a 128K-token prompt and on everyday agent tasks.",
-    "read_minutes": 13,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
-    "url": "https://unemploymentlabs.com/checkpoint-forensics-2?utm_source=tldrai",
-    "summary": "A forensic analysis found the fingerprint of Nvidia's export-controlled Blackwell GPUs in new models from Tencent and Alibaba.",
-    "read_minutes": 37,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://unemploymentlabs.com/checkpoint-forensics-2"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-14",
-    "section": "Quick Links",
-    "title": "LLM Citations: The API Guarantees the Pointer, Not the Claim",
-    "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim?utm_source=tldrai",
-    "summary": "Native citation APIs guarantee that a quoted passage exists, not that it supports the sentence next to it, and uncited prose can still carry unsupported claims.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim"
    }
   ]
  }
