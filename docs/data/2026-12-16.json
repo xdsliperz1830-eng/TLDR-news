@@ -219,6 +219,248 @@
     "key": "https://newsletter.chipstrat.com/p/peak-nvidia"
    }
   ],
+  "ai": [
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "",
+    "title": "Get more from the tokens you pay for",
+    "url": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents/?utm_source=tldr&utm_medium=newsletter&utm_campaign=ax-launch&utm_content=dec16_header_tokens_you_pay&utm_term=2026-12-16_tldr_ai",
+    "summary": "DX's research on Agent Experience (AX) found that poor context can burn nearly twice as many tokens. The extra tokens go to rework: the agent asks to clarify, retries, re-researches and corrects its own assumptions before finishing. AX scoring in DX rates agent sessions on context quality and shows where friction recurs across teams. Teams can then fix those problems at the source and build more with the tokens they already have. Download the AX paper",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Headlines & Launches",
+    "title": "Lyria 4",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=tldrai",
+    "summary": "Lyria 4 is Google DeepMind's newest music model. Built to work like a studio collaborator, it plans songs before generating, builds around users' recordings, and can change one section or instrument while keeping the rest.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Headlines & Launches",
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=tldrai",
+    "summary": "Google has released Gemini Decision 2. A faster and more accurate version of its decision model, it tied for first on the Artificial Analysis Decision Index, up 13 points.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Deep Dives & Analysis",
+    "title": "Anthropic Economic Index report: Undercurrents",
+    "url": "https://anthropic.com/research/economic-index-december-2026-report?utm_source=tldrai",
+    "summary": "Anthropic's December index puts annual labor productivity growth in the most AI-exposed quarter of US industries 6 percentage points ahead of the rest since 2025, though it says AI is probably not the only cause. Unemployment and pay gaps between exposed and unexposed jobs have barely moved, while the share of Claude users in exposed roles who say AI raises their productivity a lot or enormously rose from 73% to 84% between April and October. Workers now put the share of their tasks AI could do entirely on its own at 44%, up from 36%.",
+    "read_minutes": 37,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://anthropic.com/research/economic-index-december-2026-report"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Deep Dives & Analysis",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble/?utm_source=tldrai",
+    "summary": "A superintelligent advisor cannot take over the decisions that need a human present, since explaining a decision costs something and some calls stay human. This leaves a protected space called the judgement bubble, which shrinks where the work is asynchronous and separable, like memos, code, or tax filings, and widens where you have to decide for yourself.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openai.com/index/the-judgement-bubble"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Deep Dives & Analysis",
+    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+    "url": "https://metr.org/blog/2026-12-15-monitorability/?utm_source=tldrai",
+    "summary": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both sides improved as models shipped, and the monitor gains did not clearly outpace the concealment gains, at least through Opus 5. Refusals and provider content blocks left the team unsure how much better concealment would look from a model that fully cooperated.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://metr.org/blog/2026-12-15-monitorability"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Engineering & Research",
+    "title": "What Offensive AI Testing Found in the First 14 Hours",
+    "url": "https://www.wiz.io/reports/ai-offensive-security-report?utm_source=tldr-ai&utm_medium=paid-email&utm_campaign=FY27Q4_INB_FORM_The-AI-Offensive-Security-Report&sfcid=701Vh00000m452UIAQ&utm_term=FY27Q4-tldr-ai-secondary-december&utm_content=AI-Offensive-Report",
+    "summary": "The new AI Offensive Security Report looks at Wiz Red Agent telemetry, collected from autonomous testing across hundreds of cloud environments. Access control failures drove over 52% of confirmed findings, remote code execution just 4%. Teams saw a first Critical exploit path in a median 14 hours. Read the report",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://wiz.io/reports/ai-offensive-security-report?sfcid=701Vh00000m452UIAQ"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Engineering & Research",
+    "title": "Diffusers.js: Local Image, Video and Music Generation",
+    "url": "https://huggingface.co/blog/diffusersjs?utm_source=tldrai",
+    "summary": "Diffusers.js is a new Hugging Face JavaScript library that runs image, video, and music generation models locally in the browser. It uses the user's own GPU, so no server or API key is needed, and prompts never leave the device.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://huggingface.co/blog/diffusersjs"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Engineering & Research",
+    "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf?utm_source=tldrai",
+    "summary": "OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993. As a special case, it gives a new proof of Fermat's Last Theorem. An unreleased internal OpenAI model produced the work, and a separate computer-checked proof reaches the same result.",
+    "read_minutes": 111,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Engineering & Research",
+    "title": "Nibbling: Open-source post-training of Inkling 2 Small",
+    "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training?utm_source=tldrai",
+    "summary": "Researchers audited a number of datasets to see how far they could improve the capabilities and efficiency of an already strong open-source model with just open-source data. The audit checked how many tasks were appropriate for Inkling 2 Small and had graders that could be trusted. The percentage of tasks meeting the bar varied significantly from source to source and was generally quite low. The researchers used the audit to form six high-quality synthetic environments and post-trained Inkling 2 Small on them to create Nibbling.",
+    "read_minutes": 42,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://labs.baseten.co/articles/nibbling-open-source-post-training"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Miscellaneous",
+    "title": "Rereading Vetta",
+    "url": "https://www.beren.io/2026-12-15-Rereading-Vetta/?utm_source=tldrai",
+    "summary": "A blog from nearly 20 years ago predicted, based on an extrapolation of compute quantity, that there would be human-level AGI with a mode of 2025, a mean of 2028, and a 90% credibility interval extending to 2036. The industry has found it much easier to make extremely strong crystallized intelligence, and much harder to make strong fluid intelligence. Current AIs lag dramatically on fluid intelligence and have a highly unusual 'shape' compared to humans. For humans, intelligence and meta-intelligence (the process of acquiring further intelligence) are always bundled together. AI seems to have unbundled them.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://beren.io/2026-12-15-Rereading-Vetta"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Miscellaneous",
+    "title": "All Models Are Hardware Co-Design",
+    "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/?utm_source=tldrai",
+    "summary": "Hardware choices show up in model architectures in all kinds of ways. Despite Blackwell chips being banned, it seems many of the big labs in China are still using them. It is clear that researchers will choose Nvidia hardware given the choice, even if it requires smuggling it in.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "Reach 8 million tech professionals reading TLDR",
+    "url": "https://advertise.tldr.tech/?utm_source=tldrai&utm_medium=newsletter&utm_campaign=quicklinks12162026&sp=Khe6OPNFqhlhGHMW9yznRpjF",
+    "summary": "Ads get ignored on social media but not in TLDR! Reach AI engineers, researchers and ML leaders where they actually pay attention. Learn more about sponsorship opportunities .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://advertise.tldr.tech/"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "🚂 Train your own model for free on Fireworks",
+    "url": "https://app.fireworks.ai/signup?utm_source=tldr&utm_medium=newsletter&fw_exp=training",
+    "summary": "Take control over your model's quality, speed, and cost. Train Inkling 2 Small and GLM-5.3-Flash free through January 7, with help from your coding agent. Start training",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://app.fireworks.ai/signup?fw_exp=training"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "OpenAI Plugins",
+    "url": "https://developers.openai.com/plugins?utm_source=tldrai",
+    "summary": "This page contains developer documentation for building, testing, and publishing plugins on OpenAI's platform.",
+    "read_minutes": null,
+    "kind": "website",
+    "sponsored": false,
+    "key": "https://developers.openai.com/plugins"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026?utm_source=tldrai",
+    "summary": "Google, DeepMind, and MIT FutureTech looked at more than 1 million Gemini science interactions, 185,000 Antigravity workflows, and 22,000 science tools, and surveyed over 1,600 scientists.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "OpenAI's Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming/?utm_source=tldrai",
+    "summary": "Some security bugs once considered too hard to exploit may now be reliably exploitable with AI.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openai.com/index/dynamic-weird-machine-programming"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "MCP events are now in beta in Claude Code",
+    "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code?utm_source=tldrai",
+    "summary": "Claude Code can now subscribe to events from Model Context Protocol servers that offer them.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents?utm_source=tldrai",
+    "summary": "NVIDIA Nemotron 3.5 Decision is an open, customizable 8B model that makes fast, accurate choices from a set of user-defined options.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "OpenRouter's Decisions API v1",
+    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/?utm_source=tldrai",
+    "summary": "OpenRouter's Decisions API v1 merges judgments and data extraction into a single endpoint.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openrouter.ai/blog/announcements/decisions-api-v1"
+   }
+  ],
   "webdev": [
    {
     "newsletter": "webdev",
@@ -320,18 +562,6 @@
     "newsletter": "webdev",
     "date": "2026-12-16",
     "section": "Launches & Tools",
-    "title": "delegate-skills",
-    "url": "https://github.com/amElnagdy/delegate-skills?utm_source=tldrdev",
-    "summary": "An agent can hand a refactor to one coding CLI and the tests to another. You can assign a default tool to each kind of work, then review the resulting changes and decide what to commit.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/amElnagdy/delegate-skills"
-   },
-   {
-    "newsletter": "webdev",
-    "date": "2026-12-16",
-    "section": "Launches & Tools",
     "title": "Rusty Teams",
     "url": "https://github.com/danieldaeschle/rusty-teams?utm_source=tldrdev",
     "summary": "This unofficial Microsoft Teams client opens chats from a local cache while it syncs new messages. It relies on the same APIs as the Teams web app, so changes on Microsoft's end can break it.",
@@ -351,6 +581,18 @@
     "kind": "github repo",
     "sponsored": false,
     "key": "https://github.com/HaD0Yun/CozyClay"
+   },
+   {
+    "newsletter": "webdev",
+    "date": "2026-12-16",
+    "section": "Launches & Tools",
+    "title": "delegate-skills",
+    "url": "https://github.com/amElnagdy/delegate-skills?utm_source=tldrdev",
+    "summary": "An agent can hand a refactor to one coding CLI and the tests to another. You can assign a default tool to each kind of work, then review the resulting changes and decide what to commit.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/amElnagdy/delegate-skills"
    },
    {
     "newsletter": "webdev",
@@ -502,18 +744,6 @@
     "newsletter": "infosec",
     "date": "2026-12-16",
     "section": "Strategies & Tactics",
-    "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
-    "url": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion?utm_source=tldrinfosec",
-    "summary": "A fake Cloudflare check on a compromised website talked a victim into pasting a command into Windows Terminal, which ran through wt.exe and so slipped past the usual ClickFix detection for explorer.exe spawning PowerShell, then sideloaded a DLL into a signed commercial binary. About two hours later, a human operator had pushed through repeated UAC prompts until one was approved, stolen the SAM, SYSTEM, and SECURITY hives, added a Python WebSocket tunnel, reused a local admin hash to reach a server, and turned off Defender, which Huntress called classic pre-ransomware staging. Defenders should alert on conhost.exe --headless launching PowerShell download cradles and on attrib +h +s in ProgramData, consider blocking wt.exe for standard users, and treat any hive theft as a compromise of every local credential, resetting shared local admin passwords and the host's service accounts.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-16",
-    "section": "Strategies & Tactics",
     "title": "Breaking HDCP 2.x -- Part 1: Keys in the Firmware",
     "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html?utm_source=tldrinfosec",
     "summary": "Xusheng Li's AI agent found HDCP 2.x receiver private keys in public monitor firmware. Across 814 images, 303 models from 31 brands leaked 12 receiver identities with live handshake captures showing Pixio and Samsung monitors using leaked identities. Li recovered the global constant LC128 from a OnePlus 7 Pro TEE app by testing the VerifyFile command one byte at a time. The same constant then appeared in 627 firmware files. An FPGA receiver on a ZCU104 board decrypts protected HDMI video.",
@@ -533,6 +763,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-16",
+    "section": "Strategies & Tactics",
+    "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
+    "url": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion?utm_source=tldrinfosec",
+    "summary": "A fake Cloudflare check on a compromised website talked a victim into pasting a command into Windows Terminal, which ran through wt.exe and so slipped past the usual ClickFix detection for explorer.exe spawning PowerShell, then sideloaded a DLL into a signed commercial binary. About two hours later, a human operator had pushed through repeated UAC prompts until one was approved, stolen the SAM, SYSTEM, and SECURITY hives, added a Python WebSocket tunnel, reused a local admin hash to reach a server, and turned off Defender, which Huntress called classic pre-ransomware staging. Defenders should alert on conhost.exe --headless launching PowerShell download cradles and on attrib +h +s in ProgramData, consider blocking wt.exe for standard users, and treat any hive theft as a compromise of every local credential, resetting shared local admin passwords and the host's service accounts.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion"
    },
    {
     "newsletter": "infosec",
@@ -598,18 +840,6 @@
     "newsletter": "infosec",
     "date": "2026-12-16",
     "section": "Miscellaneous",
-    "title": "If Misalignment is AI Safety's Main Problem, Why are Millions of Superintelligent Agents Doing So Little Damage?",
-    "url": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?utm_source=tldrinfosec",
-    "summary": "Many AI safety experts treat agent misalignment as an existential threat, but these concerns are overblown. Agent misuse is the primary AI safety concern. An analysis of 217 public agent incidents concluded that agents cause roughly one-fifth as much damage as regular people.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-16",
-    "section": "Miscellaneous",
     "title": "OS Randomness & Signatures: A Technical Report",
     "url": "https://www.ledger.com/blog-os-randomness-signatures-technical-report?utm_source=tldrinfosec",
     "summary": "Ledger said a padding bug in its OS cx_bn_rng() function, which filled only 40 of a 64-byte buffer and reduced the result modulo the even n-1, made the six lowest bits of every value 000001. Any app that used that output directly as a Schnorr nonce therefore leaked part of the private key in each signature. With enough on-chain signatures from one address, an attacker could recover the key behind Bitcoin Taproot accounts (Bitcoin app before 2.6.0) and accounts in Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar. Ledger fixed the bias on December 11, one day after Robert Clarke's bug bounty report, but addresses that had already signed stay exposed, so Ledger is asking affected users to move their funds to a new seed and is working with on-chain investigators to trace and freeze stolen funds.",
@@ -617,6 +847,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://ledger.com/blog-os-randomness-signatures-technical-report"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-16",
+    "section": "Miscellaneous",
+    "title": "If Misalignment is AI Safety's Main Problem, Why are Millions of Superintelligent Agents Doing So Little Damage?",
+    "url": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?utm_source=tldrinfosec",
+    "summary": "Many AI safety experts treat agent misalignment as an existential threat, but these concerns are overblown. Agent misuse is the primary AI safety concern. An analysis of 217 public agent incidents concluded that agents cause roughly one-fifth as much damage as regular people.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main"
    },
    {
     "newsletter": "infosec",
@@ -744,18 +986,6 @@
     "newsletter": "devops",
     "date": "2026-12-16",
     "section": "Resources & Tools",
-    "title": "Grad",
-    "url": "https://github.com/gradiated/grad?utm_source=tldrdevops",
-    "summary": "Grad is an open-source post-training stack for developers to train, evaluate, and ship task-specific models. It supports models from 100M to 27B parameters and includes recipes for common use cases like routing, safety classifiers, and decision models. Users can run the tool locally or self-host it on Kubernetes.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/gradiated/grad"
-   },
-   {
-    "newsletter": "devops",
-    "date": "2026-12-16",
-    "section": "Resources & Tools",
     "title": "Router",
     "url": "https://github.com/weave-os/router?utm_source=tldrdevops",
     "summary": "Weave Router is a proxy that selects a model for each API request in under 50ms. It works with Anthropic, OpenAI, and Gemini APIs to cut costs by 40-70%. You can use the hosted router or run it yourself with your own provider keys.",
@@ -763,6 +993,18 @@
     "kind": "github repo",
     "sponsored": false,
     "key": "https://github.com/weave-os/router"
+   },
+   {
+    "newsletter": "devops",
+    "date": "2026-12-16",
+    "section": "Resources & Tools",
+    "title": "Grad",
+    "url": "https://github.com/gradiated/grad?utm_source=tldrdevops",
+    "summary": "Grad is an open-source post-training stack for developers to train, evaluate, and ship task-specific models. It supports models from 100M to 27B parameters and includes recipes for common use cases like routing, safety classifiers, and decision models. Users can run the tool locally or self-host it on Kubernetes.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/gradiated/grad"
    },
    {
     "newsletter": "devops",
@@ -926,18 +1168,6 @@
     "newsletter": "design",
     "date": "2026-12-16",
     "section": "Launches & Tools",
-    "title": "Background & Visual Studio for Designers",
-    "url": "https://pryzm.design/?utm_source=tldrdesign",
-    "summary": "Blend gradients, glass, and grain into unique backgrounds and animated loops.",
-    "read_minutes": null,
-    "kind": "website",
-    "sponsored": false,
-    "key": "https://pryzm.design/"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-16",
-    "section": "Launches & Tools",
     "title": "Hand-Drawn UI Controls",
     "url": "https://www.drawably.dev/?utm_source=tldrdesign",
     "summary": "Drawably is a creative tool that focuses on enhancing web applications with hand-drawn UI elements.",
@@ -957,6 +1187,30 @@
     "kind": "website",
     "sponsored": false,
     "key": "https://pane.pedrothomaz.pt/"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-16",
+    "section": "Launches & Tools",
+    "title": "Background & Visual Studio for Designers",
+    "url": "https://pryzm.design/?utm_source=tldrdesign",
+    "summary": "Blend gradients, glass, and grain into unique backgrounds and animated loops.",
+    "read_minutes": null,
+    "kind": "website",
+    "sponsored": false,
+    "key": "https://pryzm.design/"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-16",
+    "section": "Miscellaneous",
+    "title": "Design System Documentation: What to Include and How to Maintain It",
+    "url": "https://penpot.app/blog/blog-design-system-documentation/?utm_source=tldrdesign",
+    "summary": "Polished components and well-structured tokens won't help if nobody knows when to use them, so useful documentation has to be findable, trusted, and kept current. Seven elements belong in it, from design principles and component states to visual style, implementation details, accessibility, contribution rules, and AI-readable structure. Documentation stays useful when it lives near the work, serves different audiences, and gets updated as a required part of every approved change.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://penpot.app/blog/blog-design-system-documentation"
    },
    {
     "newsletter": "design",
@@ -981,18 +1235,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://designweek.co.uk/manifest-builds-weathered-visual-identity-for-jules-von-heps-jewellery-brand-soularsol"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-16",
-    "section": "Miscellaneous",
-    "title": "Design System Documentation: What to Include and How to Maintain It",
-    "url": "https://penpot.app/blog/blog-design-system-documentation/?utm_source=tldrdesign",
-    "summary": "Polished components and well-structured tokens won't help if nobody knows when to use them, so useful documentation has to be findable, trusted, and kept current. Seven elements belong in it, from design principles and component states to visual style, implementation details, accessibility, contribution rules, and AI-readable structure. Documentation stays useful when it lives near the work, serves different audiences, and gets updated as a required part of every approved change.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://penpot.app/blog/blog-design-system-documentation"
    },
    {
     "newsletter": "design",
@@ -1168,13 +1410,13 @@
     "newsletter": "marketing",
     "date": "2026-12-16",
     "section": "Quick Links",
-    "title": "My biggest social media prediction for 2027 is the same as 2026",
-    "url": "https://futuresocial.beehiiv.com/p/my-biggest-social-media-prediction-for-2027-is-the-same-as-2026?utm_source=tldrmarketing",
-    "summary": "Winning on social media in 2027 requires prioritizing short-form vertical videos and knowing the emotional needs of customers.",
-    "read_minutes": 3,
+    "title": "Say “sustainable” not “green”",
+    "url": "https://app.sciencesays.com/p/say-sustainable-not-green?utm_source=tldrmarketing",
+    "summary": "Shoppers were up to 92% more likely to pick an eco-friendly product labeled \"sustainable\" over one labeled \"green,\" because they assumed it would last longer.",
+    "read_minutes": 2,
     "kind": null,
     "sponsored": false,
-    "key": "https://futuresocial.beehiiv.com/p/my-biggest-social-media-prediction-for-2027-is-the-same-as-2026"
+    "key": "https://app.sciencesays.com/p/say-sustainable-not-green"
    },
    {
     "newsletter": "marketing",
@@ -1192,13 +1434,13 @@
     "newsletter": "marketing",
     "date": "2026-12-16",
     "section": "Quick Links",
-    "title": "Say “sustainable” not “green”",
-    "url": "https://app.sciencesays.com/p/say-sustainable-not-green?utm_source=tldrmarketing",
-    "summary": "Shoppers were up to 92% more likely to pick an eco-friendly product labeled \"sustainable\" over one labeled \"green,\" because they assumed it would last longer.",
-    "read_minutes": 2,
+    "title": "My biggest social media prediction for 2027 is the same as 2026",
+    "url": "https://futuresocial.beehiiv.com/p/my-biggest-social-media-prediction-for-2027-is-the-same-as-2026?utm_source=tldrmarketing",
+    "summary": "Winning on social media in 2027 requires prioritizing short-form vertical videos and knowing the emotional needs of customers.",
+    "read_minutes": 3,
     "kind": null,
     "sponsored": false,
-    "key": "https://app.sciencesays.com/p/say-sustainable-not-green"
+    "key": "https://futuresocial.beehiiv.com/p/my-biggest-social-media-prediction-for-2027-is-the-same-as-2026"
    }
   ],
   "founders": [
@@ -1278,18 +1520,6 @@
     "newsletter": "founders",
     "date": "2026-12-16",
     "section": "Tools & Resources",
-    "title": "Claude Code /eval-builder",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347?utm_source=tldrfounders",
-    "summary": "Claude Code's /eval-builder lets teams replay code reviews on past pull requests to see whether changing REVIEW.md helps Claude catch more issues. The beta is available on paid Claude plans.",
-    "read_minutes": null,
-    "kind": "tool",
-    "sponsored": false,
-    "key": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-16",
-    "section": "Tools & Resources",
     "title": "Paper Components",
     "url": "https://x.com/stephenhaney/status/2132886764851462572?utm_source=tldrfounders",
     "summary": "Paper lets designers work with the same components engineers use in production. Designers can swap what goes inside a component or override its defaults while keeping it in sync with the code.",
@@ -1309,6 +1539,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://claude.com/resources/articles/salesforce-in-claude"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-16",
+    "section": "Tools & Resources",
+    "title": "Claude Code /eval-builder",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347?utm_source=tldrfounders",
+    "summary": "Claude Code's /eval-builder lets teams replay code reviews on past pull requests to see whether changing REVIEW.md helps Claude catch more issues. The beta is available on paid Claude plans.",
+    "read_minutes": null,
+    "kind": "tool",
+    "sponsored": false,
+    "key": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
    },
    {
     "newsletter": "founders",
@@ -1800,18 +2042,6 @@
     "newsletter": "hardware",
     "date": "2026-12-16",
     "section": "Research and Prototypes",
-    "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
-    "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke?utm_source=tldrhardware",
-    "summary": "AI agents guide a robotic arm to paint with dynamic brushstrokes that mimic human artistry. Evaluated by 80 people and LLMs, the new system scored higher in expressiveness and human-likeness than other AI methods. Future improvements aim to reduce redundant strokes and enhance real-time corrections.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke"
-   },
-   {
-    "newsletter": "hardware",
-    "date": "2026-12-16",
-    "section": "Research and Prototypes",
     "title": "Hermeus Lands DIU's Largest-Ever Contract to Turn Quarterhorse Into a Strike Drone",
     "url": "https://www.axios.com/2026/12/15/hermeus-diu-largest-contract-quarterhorse?utm_source=tldrhardware",
     "summary": "Quarterhorse is Hermeus' uncrewed, F-16-sized jet. It has flown at nearly Mach 1.8 and already released weapons at supersonic speed. Under a $929 million DIU expansion with a $1.15 billion ceiling, Hermeus will configure and test it for long-range strike, with Anduril on autonomy, Pratt & Whitney on propulsion, and Northrop Grumman on mission systems. It's still unclear which military service will end up buying it.",
@@ -1819,6 +2049,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://axios.com/2026/12/15/hermeus-diu-largest-contract-quarterhorse"
+   },
+   {
+    "newsletter": "hardware",
+    "date": "2026-12-16",
+    "section": "Research and Prototypes",
+    "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+    "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke?utm_source=tldrhardware",
+    "summary": "AI agents guide a robotic arm to paint with dynamic brushstrokes that mimic human artistry. Evaluated by 80 people and LLMs, the new system scored higher in expressiveness and human-likeness than other AI methods. Future improvements aim to reduce redundant strokes and enhance real-time corrections.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke"
    },
    {
     "newsletter": "hardware",
@@ -1848,18 +2090,6 @@
     "newsletter": "hardware",
     "date": "2026-12-16",
     "section": "Quick Links",
-    "title": "So Many Satellites, So Few Rockets: 6 Ideas to Fix the Launch Crisis",
-    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis?utm_source=tldrhardware",
-    "summary": "SpaceX has mostly stopped selling commercial Falcon 9 launches for missions after 2028 and isn't broadly offering Starship rides, which leaves Western satellite operators with a backlog and no ready replacement.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis"
-   },
-   {
-    "newsletter": "hardware",
-    "date": "2026-12-16",
-    "section": "Quick Links",
     "title": "Shine Fusion Raises Over $300M to Fund Fusion Power by Making Medical Isotopes First",
     "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power?utm_source=tldrhardware",
     "summary": "Shine uses fusion neutrons to set off fission in liquid low-enriched uranium, which produces molybdenum-99 for medical imaging at what the company says is 80% less cost.",
@@ -1867,6 +2097,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power"
+   },
+   {
+    "newsletter": "hardware",
+    "date": "2026-12-16",
+    "section": "Quick Links",
+    "title": "So Many Satellites, So Few Rockets: 6 Ideas to Fix the Launch Crisis",
+    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis?utm_source=tldrhardware",
+    "summary": "SpaceX has mostly stopped selling commercial Falcon 9 launches for missions after 2028 and isn't broadly offering Starship rides, which leaves Western satellite operators with a backlog and no ready replacement.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis"
    },
    {
     "newsletter": "hardware",
@@ -1891,248 +2133,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://thedefiant.io/frontier/infrastructure/fcc-clears-rocket-lab-s-acquisition-of-iridium"
-   }
-  ],
-  "ai": [
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "",
-    "title": "Get more from the tokens you pay for",
-    "url": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents/?utm_source=tldr&utm_medium=newsletter&utm_campaign=ax-launch&utm_content=dec16_header_tokens_you_pay&utm_term=2026-12-16_tldr_ai",
-    "summary": "DX's research on Agent Experience (AX) found that poor context can burn nearly twice as many tokens. The extra tokens go to rework: the agent asks to clarify, retries, re-researches and corrects its own assumptions before finishing. AX scoring in DX rates agent sessions on context quality and shows where friction recurs across teams. Teams can then fix those problems at the source and build more with the tokens they already have. Download the AX paper",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Headlines & Launches",
-    "title": "Lyria 4",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=tldrai",
-    "summary": "Lyria 4 is Google DeepMind's newest music model. Built to work like a studio collaborator, it plans songs before generating, builds around users' recordings, and can change one section or instrument while keeping the rest.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Headlines & Launches",
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=tldrai",
-    "summary": "Google has released Gemini Decision 2. A faster and more accurate version of its decision model, it tied for first on the Artificial Analysis Decision Index, up 13 points.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Deep Dives & Analysis",
-    "title": "Anthropic Economic Index report: Undercurrents",
-    "url": "https://anthropic.com/research/economic-index-december-2026-report?utm_source=tldrai",
-    "summary": "Anthropic's December index puts annual labor productivity growth in the most AI-exposed quarter of US industries 6 percentage points ahead of the rest since 2025, though it says AI is probably not the only cause. Unemployment and pay gaps between exposed and unexposed jobs have barely moved, while the share of Claude users in exposed roles who say AI raises their productivity a lot or enormously rose from 73% to 84% between April and October. Workers now put the share of their tasks AI could do entirely on its own at 44%, up from 36%.",
-    "read_minutes": 37,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://anthropic.com/research/economic-index-december-2026-report"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Deep Dives & Analysis",
-    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
-    "url": "https://metr.org/blog/2026-12-15-monitorability/?utm_source=tldrai",
-    "summary": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both sides improved as models shipped, and the monitor gains did not clearly outpace the concealment gains, at least through Opus 5. Refusals and provider content blocks left the team unsure how much better concealment would look from a model that fully cooperated.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://metr.org/blog/2026-12-15-monitorability"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Deep Dives & Analysis",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble/?utm_source=tldrai",
-    "summary": "A superintelligent advisor cannot take over the decisions that need a human present, since explaining a decision costs something and some calls stay human. This leaves a protected space called the judgement bubble, which shrinks where the work is asynchronous and separable, like memos, code, or tax filings, and widens where you have to decide for yourself.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openai.com/index/the-judgement-bubble"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Engineering & Research",
-    "title": "What Offensive AI Testing Found in the First 14 Hours",
-    "url": "https://www.wiz.io/reports/ai-offensive-security-report?utm_source=tldr-ai&utm_medium=paid-email&utm_campaign=FY27Q4_INB_FORM_The-AI-Offensive-Security-Report&sfcid=701Vh00000m452UIAQ&utm_term=FY27Q4-tldr-ai-secondary-december&utm_content=AI-Offensive-Report",
-    "summary": "The new AI Offensive Security Report looks at Wiz Red Agent telemetry, collected from autonomous testing across hundreds of cloud environments. Access control failures drove over 52% of confirmed findings, remote code execution just 4%. Teams saw a first Critical exploit path in a median 14 hours. Read the report",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://wiz.io/reports/ai-offensive-security-report?sfcid=701Vh00000m452UIAQ"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Engineering & Research",
-    "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture",
-    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf?utm_source=tldrai",
-    "summary": "OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993. As a special case, it gives a new proof of Fermat's Last Theorem. An unreleased internal OpenAI model produced the work, and a separate computer-checked proof reaches the same result.",
-    "read_minutes": 111,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Engineering & Research",
-    "title": "Diffusers.js: Local Image, Video and Music Generation",
-    "url": "https://huggingface.co/blog/diffusersjs?utm_source=tldrai",
-    "summary": "Diffusers.js is a new Hugging Face JavaScript library that runs image, video, and music generation models locally in the browser. It uses the user's own GPU, so no server or API key is needed, and prompts never leave the device.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://huggingface.co/blog/diffusersjs"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Engineering & Research",
-    "title": "Nibbling: Open-source post-training of Inkling 2 Small",
-    "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training?utm_source=tldrai",
-    "summary": "Researchers audited a number of datasets to see how far they could improve the capabilities and efficiency of an already strong open-source model with just open-source data. The audit checked how many tasks were appropriate for Inkling 2 Small and had graders that could be trusted. The percentage of tasks meeting the bar varied significantly from source to source and was generally quite low. The researchers used the audit to form six high-quality synthetic environments and post-trained Inkling 2 Small on them to create Nibbling.",
-    "read_minutes": 42,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://labs.baseten.co/articles/nibbling-open-source-post-training"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Miscellaneous",
-    "title": "All Models Are Hardware Co-Design",
-    "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/?utm_source=tldrai",
-    "summary": "Hardware choices show up in model architectures in all kinds of ways. Despite Blackwell chips being banned, it seems many of the big labs in China are still using them. It is clear that researchers will choose Nvidia hardware given the choice, even if it requires smuggling it in.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Miscellaneous",
-    "title": "Rereading Vetta",
-    "url": "https://www.beren.io/2026-12-15-Rereading-Vetta/?utm_source=tldrai",
-    "summary": "A blog from nearly 20 years ago predicted, based on an extrapolation of compute quantity, that there would be human-level AGI with a mode of 2025, a mean of 2028, and a 90% credibility interval extending to 2036. The industry has found it much easier to make extremely strong crystallized intelligence, and much harder to make strong fluid intelligence. Current AIs lag dramatically on fluid intelligence and have a highly unusual 'shape' compared to humans. For humans, intelligence and meta-intelligence (the process of acquiring further intelligence) are always bundled together. AI seems to have unbundled them.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://beren.io/2026-12-15-Rereading-Vetta"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Quick Links",
-    "title": "Reach 8 million tech professionals reading TLDR",
-    "url": "https://advertise.tldr.tech/?utm_source=tldrai&utm_medium=newsletter&utm_campaign=quicklinks12162026&sp=Khe6OPNFqhlhGHMW9yznRpjF",
-    "summary": "Ads get ignored on social media but not in TLDR! Reach AI engineers, researchers and ML leaders where they actually pay attention. Learn more about sponsorship opportunities .",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://advertise.tldr.tech/"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Quick Links",
-    "title": "🚂 Train your own model for free on Fireworks",
-    "url": "https://app.fireworks.ai/signup?utm_source=tldr&utm_medium=newsletter&fw_exp=training",
-    "summary": "Take control over your model's quality, speed, and cost. Train Inkling 2 Small and GLM-5.3-Flash free through January 7, with help from your coding agent. Start training",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://app.fireworks.ai/signup?fw_exp=training"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Quick Links",
-    "title": "OpenAI Plugins",
-    "url": "https://developers.openai.com/plugins?utm_source=tldrai",
-    "summary": "This page contains developer documentation for building, testing, and publishing plugins on OpenAI's platform.",
-    "read_minutes": null,
-    "kind": "website",
-    "sponsored": false,
-    "key": "https://developers.openai.com/plugins"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Quick Links",
-    "title": "How scientists really use AI, according to new data",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026?utm_source=tldrai",
-    "summary": "Google, DeepMind, and MIT FutureTech looked at more than 1 million Gemini science interactions, 185,000 Antigravity workflows, and 22,000 science tools, and surveyed over 1,600 scientists.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Quick Links",
-    "title": "OpenAI's Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming/?utm_source=tldrai",
-    "summary": "Some security bugs once considered too hard to exploit may now be reliably exploitable with AI.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openai.com/index/dynamic-weird-machine-programming"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Quick Links",
-    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents?utm_source=tldrai",
-    "summary": "NVIDIA Nemotron 3.5 Decision is an open, customizable 8B model that makes fast, accurate choices from a set of user-defined options.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Quick Links",
-    "title": "MCP events are now in beta in Claude Code",
-    "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code?utm_source=tldrai",
-    "summary": "Claude Code can now subscribe to events from Model Context Protocol servers that offer them.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-16",
-    "section": "Quick Links",
-    "title": "OpenRouter's Decisions API v1",
-    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/?utm_source=tldrai",
-    "summary": "OpenRouter's Decisions API v1 merges judgments and data extraction into a single endpoint.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openrouter.ai/blog/announcements/decisions-api-v1"
    }
   ]
  }
