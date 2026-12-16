@@ -1532,18 +1532,6 @@
     "newsletter": "founders",
     "date": "2026-12-15",
     "section": "Quick Links",
-    "title": "2027 predictions",
-    "url": "https://www.growth-memo.com/p/2027-predictions?utm_source=tldrfounders",
-    "summary": "Just because AI can do something doesn't mean we want it to, and just because we want it to doesn't mean tech companies will let it.",
-    "read_minutes": 28,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://growth-memo.com/p/2027-predictions"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-15",
-    "section": "Quick Links",
     "title": "What I learnt about startup marketing from three 0 to 1 journeys",
     "url": "https://thecmojournal.substack.com/p/what-i-learnt-about-startup-marketing?utm_source=tldrfounders",
     "summary": "Positioning will make or break you, building a brand early is non-negotiable, bring as much clarity as possible, fix the marketing-sales channel, and invest in every single marketing channel.",
@@ -1551,6 +1539,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://thecmojournal.substack.com/p/what-i-learnt-about-startup-marketing"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-15",
+    "section": "Quick Links",
+    "title": "2027 predictions",
+    "url": "https://www.growth-memo.com/p/2027-predictions?utm_source=tldrfounders",
+    "summary": "Just because AI can do something doesn't mean we want it to, and just because we want it to doesn't mean tech companies will let it.",
+    "read_minutes": 28,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://growth-memo.com/p/2027-predictions"
    }
   ],
   "crypto": [
