@@ -780,18 +780,6 @@
     "newsletter": "infosec",
     "date": "2026-12-17",
     "section": "Launches & Tools",
-    "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
-    "url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak?utm_source=tldrinfosec",
-    "summary": "Rapid7 introduced a Metasploit plugin that connects msfconsole to NVIDIA garak, letting testers run more than 190 probes against AI endpoints and save results alongside other Metasploit findings. The initial integration was built and tested against Langflow. Rapid7 cautions that a successful result on one attempt does not establish how often an attack works or prove that a flow is unsafe overall.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-17",
-    "section": "Launches & Tools",
     "title": "Loophalt",
     "url": "https://github.com/loophalt/loophalt?utm_source=tldrinfosec",
     "summary": "Loophalt is a zero-dependency static security scanner that finds the holes in your code — hardcoded secrets, SQL injection, XSS, command injection, weak crypto, and more — across JavaScript/TypeScript, Python, Go, PHP, Ruby, Rust, C#, and Dockerfiles, plus Terraform and Kubernetes manifests. 149 rules, taint tracking, and SARIF output — one Python file, no dependencies, and no network calls.",
@@ -811,6 +799,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-17",
+    "section": "Launches & Tools",
+    "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+    "url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak?utm_source=tldrinfosec",
+    "summary": "Rapid7 introduced a Metasploit plugin that connects msfconsole to NVIDIA garak, letting testers run more than 190 probes against AI endpoints and save results alongside other Metasploit findings. The initial integration was built and tested against Langflow. Rapid7 cautions that a successful result on one attempt does not establish how often an attack works or prove that a flow is unsafe overall.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak"
    },
    {
     "newsletter": "infosec",
@@ -876,18 +876,6 @@
     "newsletter": "infosec",
     "date": "2026-12-17",
     "section": "Quick Links",
-    "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-    "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723?utm_source=tldrinfosec",
-    "summary": "Sainsbury's warned customers that intruders may have accessed its Christmas Food to Order website.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-17",
-    "section": "Quick Links",
     "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
     "url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel?utm_source=tldrinfosec",
     "summary": "Vercel moved custom-domain TLS certificates from RSA-2048 to ECDSA P-384 by default on December 4.",
@@ -895,6 +883,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-17",
+    "section": "Quick Links",
+    "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+    "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723?utm_source=tldrinfosec",
+    "summary": "Sainsbury's warned customers that intruders may have accessed its Christmas Food to Order website.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723"
    }
   ],
   "data": [
@@ -1120,18 +1120,6 @@
     "newsletter": "design",
     "date": "2026-12-17",
     "section": "News & Trends",
-    "title": "Adobe gives creative pros an ‘off switch' for generative AI",
-    "url": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/?utm_source=tldrdesign",
-    "summary": "Adobe has added a preference to disable generative AI features in Photoshop and Lightroom while retaining non-generative tools such as subject selection and masking. Disabled features are grayed out or hidden, helping professionals avoid accidental use when editorial policies or personal preferences prohibit generated content. Similar controls are planned for other Creative Cloud apps, although disabling the features does not remove existing AI metadata or affect third-party plugins.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-17",
-    "section": "News & Trends",
     "title": "The new euro banknote designs are more clever than you might think",
     "url": "https://www.creativebloq.com/news/the-new-euro-banknote-designs-are-more-clever-than-you-might-think?utm_source=tldrdesign",
     "summary": "Atelier Goppel-Toperngpong's new euro banknote designs combine European birds and waterways with institutional buildings, using watercolor sketches assembled into layered digital collages. The imagery avoids privileging national figures or landmarks while tracing water's journey from mountains to the ocean as denominations increase. Connections between each note's front and back use water as a metaphor for the functions of EU institutions and the strength of collective action.",
@@ -1139,6 +1127,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://creativebloq.com/news/the-new-euro-banknote-designs-are-more-clever-than-you-might-think"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-17",
+    "section": "News & Trends",
+    "title": "Adobe gives creative pros an ‘off switch' for generative AI",
+    "url": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/?utm_source=tldrdesign",
+    "summary": "Adobe has added a preference to disable generative AI features in Photoshop and Lightroom while retaining non-generative tools such as subject selection and masking. Disabled features are grayed out or hidden, helping professionals avoid accidental use when editorial policies or personal preferences prohibit generated content. Similar controls are planned for other Creative Cloud apps, although disabling the features does not remove existing AI metadata or affect third-party plugins.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai"
    },
    {
     "newsletter": "design",
@@ -1374,18 +1374,6 @@
     "newsletter": "marketing",
     "date": "2026-12-17",
     "section": "Miscellaneous",
-    "title": "How Often Should Brands Post on Social Media, 2027 Report",
-    "url": "https://vistasocial.com/research/how-often-to-post?utm_source=tldrmarketing",
-    "summary": "Brands can increase social media reach by posting more often, since additional posts add impressions without significantly reducing performance per post. An analysis of 12.1 million posts found that publishing 1.25 to 2 times a brand's usual weekly volume generated 44% to 49% more total impressions across seven platforms, while impressions per post declined by no more than 4%. The returns are smaller for brands that already publish 14 or more times a week, where doubling or tripling output can reduce impressions per post by 7% to 16%. Posting less also hurts reach, reducing total weekly impressions by 35% to 43% even as impressions per post increase by just 1% to 5%.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://vistasocial.com/research/how-often-to-post"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-17",
-    "section": "Miscellaneous",
     "title": "What changed in email subject lines in 2026",
     "url": "https://emaillove.com/what-changed-in-email-subject-lines-in-2026?utm_source=tldrmarketing",
     "summary": "A YoY comparison of holiday email subject lines found that brands are toning down their messaging without cutting back on offers. Exclamation point usage declined across all 12 industries studied, and subject lines got slightly shorter. Decorative emojis like sparkles and fire lost popularity, while those signaling deadlines held steady. Use industry-specific benchmarks when testing subject lines, as the findings reflect sending trends rather than open rate performance.",
@@ -1393,6 +1381,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://emaillove.com/what-changed-in-email-subject-lines-in-2026"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-17",
+    "section": "Miscellaneous",
+    "title": "How Often Should Brands Post on Social Media, 2027 Report",
+    "url": "https://vistasocial.com/research/how-often-to-post?utm_source=tldrmarketing",
+    "summary": "Brands can increase social media reach by posting more often, since additional posts add impressions without significantly reducing performance per post. An analysis of 12.1 million posts found that publishing 1.25 to 2 times a brand's usual weekly volume generated 44% to 49% more total impressions across seven platforms, while impressions per post declined by no more than 4%. The returns are smaller for brands that already publish 14 or more times a week, where doubling or tripling output can reduce impressions per post by 7% to 16%. Posting less also hurts reach, reducing total weekly impressions by 35% to 43% even as impressions per post increase by just 1% to 5%.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://vistasocial.com/research/how-often-to-post"
    },
    {
     "newsletter": "marketing",
@@ -1448,18 +1448,6 @@
     "newsletter": "founders",
     "date": "2026-12-17",
     "section": "Headlines & Trends",
-    "title": "Nothing in B2B Is Inevitable Anymore",
-    "url": "https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore?utm_source=tldrfounders",
-    "summary": "SaaStr will not renew at least three of the 21 outside agents it pays for, even though none of those vendors did anything wrong, and its own agent turned off Zapier. CIOs still sign $500K contracts but only for one year, and ICONIQ data shows AI-native sales teams are about 30% leaner with OTEs about 30% higher. Coding startups are reaching $20M to $30M in revenue and shutting down.",
-    "read_minutes": 15,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-17",
-    "section": "Headlines & Trends",
     "title": "Self-Driving GTM: The 2026 AI for GTM Report",
     "url": "https://www.growthunhinged.com/p/self-driving-gtm?utm_source=tldrfounders",
     "summary": "AI for GTM has evolved from playful experimentation to essential workflow integration, with 70% seeing significant impact. Teams are shifting budgets heavily into AI, affecting marketing headcount and vendor spend. The transition towards AI-native, self-driving workflows is underway, but most teams still retrofit AI onto existing processes.",
@@ -1467,6 +1455,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://growthunhinged.com/p/self-driving-gtm"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-17",
+    "section": "Headlines & Trends",
+    "title": "Nothing in B2B Is Inevitable Anymore",
+    "url": "https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore?utm_source=tldrfounders",
+    "summary": "SaaStr will not renew at least three of the 21 outside agents it pays for, even though none of those vendors did anything wrong, and its own agent turned off Zapier. CIOs still sign $500K contracts but only for one year, and ICONIQ data shows AI-native sales teams are about 30% leaner with OTEs about 30% higher. Coding startups are reaching $20M to $30M in revenue and shutting down.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore"
    },
    {
     "newsletter": "founders",
@@ -1508,18 +1508,6 @@
     "newsletter": "founders",
     "date": "2026-12-17",
     "section": "Tools & Resources",
-    "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
-    "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html?utm_source=tldrfounders",
-    "summary": "Gemini for business is now included in eligible Google Workspace Business plans. The agent can turn Gmail threads and Drive files into reports, run Deep Research, and build reusable skills. The feature will be rolled out in phases throughout the next few weeks.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-17",
-    "section": "Tools & Resources",
     "title": "Advancing Claude for Microsoft 365",
     "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise?utm_source=tldrfounders",
     "summary": "Claude for Outlook is now generally available on all paid plans. The plugin enables Claude to help users catch up on unread emails and draft replies. It can match users' writing styles and has support for recurring meetings. Anthropic has also redesigned redlining in Claude for Word and improved how Claude builds decks in Claude for PowerPoint.",
@@ -1527,6 +1515,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-17",
+    "section": "Tools & Resources",
+    "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
+    "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html?utm_source=tldrfounders",
+    "summary": "Gemini for business is now included in eligible Google Workspace Business plans. The agent can turn Gmail threads and Drive files into reports, run Deep Research, and build reusable skills. The feature will be rolled out in phases throughout the next few weeks.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
    },
    {
     "newsletter": "founders",
@@ -1544,18 +1544,6 @@
     "newsletter": "founders",
     "date": "2026-12-17",
     "section": "Miscellaneous",
-    "title": "It's Time for the Annual Contract to Die. It's the Age of Agents",
-    "url": "https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/?utm_source=tldrfounders",
-    "summary": "Every B2B vendor should make monthly pricing the default in 2027. Monthly pricing ends renewal drama, keeps you earning the account every month, and makes buying 100x easier when the buyer is an agent. SaaStr runs on 3 humans and 20+ agents, and those agents drove nearly every vendor decision it made in 2026.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-17",
-    "section": "Miscellaneous",
     "title": "What winning App of the Year actually did for Tiimo's growth",
     "url": "https://www.revenuecat.com/blog/growth/tiimo-app-of-the-year?utm_source=tldrfounders",
     "summary": "Winning iPhone App of the Year 2025 lifted Tiimo's downloads to about 68x baseline, and ARR grew 66% in two months for the 11-person team. Award traffic converted worse and refunded more. Even so, realized LTV per paying customer was only 10 to 15% lower, partly because the free trial comes only with the annual plan.",
@@ -1563,6 +1551,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://revenuecat.com/blog/growth/tiimo-app-of-the-year"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-17",
+    "section": "Miscellaneous",
+    "title": "It's Time for the Annual Contract to Die. It's the Age of Agents",
+    "url": "https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/?utm_source=tldrfounders",
+    "summary": "Every B2B vendor should make monthly pricing the default in 2027. Monthly pricing ends renewal drama, keeps you earning the account every month, and makes buying 100x easier when the buyer is an agent. SaaStr runs on 3 humans and 20+ agents, and those agents drove nearly every vendor decision it made in 2026.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents"
    },
    {
     "newsletter": "founders",
@@ -1575,18 +1575,6 @@
     "kind": "sponsor",
     "sponsored": true,
     "key": "https://sent.dm/"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-17",
-    "section": "Quick Links",
-    "title": "Growth is changing. Here are the levers your competitors can't copy",
-    "url": "https://media.deliveringvalue.co/p/growth-is-changing-here-are-the-levers-for-2027?utm_source=tldrfounders",
-    "summary": "Paid ads are easily copied, placing them in the D-tier for defensibility.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://media.deliveringvalue.co/p/growth-is-changing-here-are-the-levers-for-2027"
    },
    {
     "newsletter": "founders",
@@ -1647,6 +1635,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-17",
+    "section": "Quick Links",
+    "title": "Growth is changing. Here are the levers your competitors can't copy",
+    "url": "https://media.deliveringvalue.co/p/growth-is-changing-here-are-the-levers-for-2027?utm_source=tldrfounders",
+    "summary": "Paid ads are easily copied, placing them in the D-tier for defensibility.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://media.deliveringvalue.co/p/growth-is-changing-here-are-the-levers-for-2027"
    }
   ],
   "crypto": [
@@ -1702,18 +1702,6 @@
     "newsletter": "crypto",
     "date": "2026-12-17",
     "section": "Guides & Resources",
-    "title": "When Do Stablecoins Drive Ecosystem Growth?",
-    "url": "https://threadreaderapp.com/thread/2132786862909481329.html?utm_source=tldrcrypto",
-    "summary": "Stablecoin payments reached $482 billion in the first nine months of 2026, up 45%, while total supply grew 0.4%, so growth in supply and growth in activity can call for different investments. Each market sorts into a monetary constraint, where the stablecoin, its access, or its redemption is missing; a capability constraint, where borrowers, distribution, or risk management are missing; or a reinforcing market. Plasma's stablecoin supply peaked at $6.35 billion in October 2025 and fell to $1.95 billion by November 23 as launch rewards were cut, and Arbitrum's first DRIP season spent about 14.6 million ARB yet left two of six protocols above their borrowing baseline 180 days later.",
-    "read_minutes": 12,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2132786862909481329.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-17",
-    "section": "Guides & Resources",
     "title": "2026 Unwrapped: Digital Assets Went Mainstream in the Back Office",
     "url": "https://threadreaderapp.com/thread/2132762193166754015.html?utm_source=tldrcrypto",
     "summary": "Bitcoin fell 44.6% and stablecoin supply fell 6.6% in 2026, while stablecoin payments grew 45% to $482 billion from January to September per Allium and tokenized assets drew $17.4 billion of net inflows per rwa.xyz. Onchain repo averaged about $360 billion a day according to AFME, and DTCC's tokenization service, the Eurosystem's Pontes link, and the UAE's first digital sovereign bonds all went live in the second half of the year. Tokenized Treasury funds average about $171,000 per holder against about $680 for tokenized stocks, which account for 85% of all holders. MPM Labs, a DIFC-licensed tokenization firm, finds that the milestones pushed into 2027 slipped on law and distribution, as banks moved to own the cash leg through products such as JPMorgan's JPMD deposit token and Lloyds' tokenized deposits.",
@@ -1721,6 +1709,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2132762193166754015.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-17",
+    "section": "Guides & Resources",
+    "title": "When Do Stablecoins Drive Ecosystem Growth?",
+    "url": "https://threadreaderapp.com/thread/2132786862909481329.html?utm_source=tldrcrypto",
+    "summary": "Stablecoin payments reached $482 billion in the first nine months of 2026, up 45%, while total supply grew 0.4%, so growth in supply and growth in activity can call for different investments. Each market sorts into a monetary constraint, where the stablecoin, its access, or its redemption is missing; a capability constraint, where borrowers, distribution, or risk management are missing; or a reinforcing market. Plasma's stablecoin supply peaked at $6.35 billion in October 2025 and fell to $1.95 billion by November 23 as launch rewards were cut, and Arbitrum's first DRIP season spent about 14.6 million ARB yet left two of six protocols above their borrowing baseline 180 days later.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2132786862909481329.html"
    },
    {
     "newsletter": "crypto",
@@ -1896,18 +1896,6 @@
     "newsletter": "fintech",
     "date": "2026-12-17",
     "section": "Launches & Products",
-    "title": "Nubank launches Nubank for AI to connect accounts with AI agents",
-    "url": "https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents?utm_source=tldrfintech",
-    "summary": "Nubank now lets customers in Brazil connect outside assistants such as ChatGPT to their accounts, granting access to balances, transactions, and card limits, permission to prepare Pix payments at participating merchants, or both. Every payment still requires approval in the Nubank app, and customers can set limits, track agent activity, and revoke access.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents"
-   },
-   {
-    "newsletter": "fintech",
-    "date": "2026-12-17",
-    "section": "Launches & Products",
     "title": "SEC staff clears a path for WisdomTree's tokenized ETFs",
     "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526?utm_source=tldrfintech",
     "summary": "SEC staff issued a no-action letter allowing WisdomTree to pursue an ETF structure where traditional and blockchain-based shares belong to the same share class with equal economic rights. Tokenized shares could trade on eligible digital securities platforms without being listed on a national securities exchange. The decision could accelerate ETF tokenization across asset managers, although the guidance is nonbinding and specific to the proposed structure.",
@@ -1915,6 +1903,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526"
+   },
+   {
+    "newsletter": "fintech",
+    "date": "2026-12-17",
+    "section": "Launches & Products",
+    "title": "Nubank launches Nubank for AI to connect accounts with AI agents",
+    "url": "https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents?utm_source=tldrfintech",
+    "summary": "Nubank now lets customers in Brazil connect outside assistants such as ChatGPT to their accounts, granting access to balances, transactions, and card limits, permission to prepare Pix payments at participating merchants, or both. Every payment still requires approval in the Nubank app, and customers can set limits, track agent activity, and revoke access.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents"
    },
    {
     "newsletter": "fintech",
@@ -2102,18 +2102,6 @@
     "newsletter": "it",
     "date": "2026-12-17",
     "section": "Miscellaneous",
-    "title": "Boston-based Towardex takes internet connectivity to the streets",
-    "url": "https://www.networkworld.com/article/4250997/boston-based-towardex-takes-internet-connectivity-to-the-streets.html?utm_source=tldrit",
-    "summary": "Towardex is letting network operators connect their fiber lines in utility vaults beneath Boston's streets. Crews splice the fiber directly, so the vaults don't need routers or other powered equipment. A partnership with DE-CIX will link the system directly to its New York internet exchange. Towardex estimates that eliminating colocation and cross-connect fees could cut the monthly cost of two 100 Gbps links from $6,250 to $4,000.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://networkworld.com/article/4250997/boston-based-towardex-takes-internet-connectivity-to-the-streets.html"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-17",
-    "section": "Miscellaneous",
     "title": "How The AA turned a license request into a faster, more connected IT operating model",
     "url": "https://www.atlassian.com/blog/ai-at-work/the-aa-transformed-it-operations-with-atlassian?utm_source=tldrit",
     "summary": "The AA worked with Atlassian solutions partner Valiantys to build a connected IT operating model rather than simply add Jira licenses, linking demand intake, portfolio decisions, and delivery work. The AA reports that AI-assisted intake cut the time to route requests from 4–6 weeks to 4–6 days, with people validating agent recommendations.",
@@ -2121,6 +2109,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://atlassian.com/blog/ai-at-work/the-aa-transformed-it-operations-with-atlassian"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-17",
+    "section": "Miscellaneous",
+    "title": "Boston-based Towardex takes internet connectivity to the streets",
+    "url": "https://www.networkworld.com/article/4250997/boston-based-towardex-takes-internet-connectivity-to-the-streets.html?utm_source=tldrit",
+    "summary": "Towardex is letting network operators connect their fiber lines in utility vaults beneath Boston's streets. Crews splice the fiber directly, so the vaults don't need routers or other powered equipment. A partnership with DE-CIX will link the system directly to its New York internet exchange. Towardex estimates that eliminating colocation and cross-connect fees could cut the monthly cost of two 100 Gbps links from $6,250 to $4,000.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://networkworld.com/article/4250997/boston-based-towardex-takes-internet-connectivity-to-the-streets.html"
    },
    {
     "newsletter": "it",
