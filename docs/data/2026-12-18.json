@@ -207,6 +207,236 @@
     "key": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce"
    }
   ],
+  "ai": [
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "",
+    "title": "Wispr Flow is now on Linux. Say your prompts and they land in your terminal",
+    "url": "https://ref.wisprflow.ai/tldr-dec18-ai-primary-headline?sp=n1gfaRXomPz8PhZZ9ftEZ-KI",
+    "summary": "If you live in a terminal, the prompt is the slow part. You know what the agent needs: which files, what broke, what not to touch. Typing it all out takes longer than the fix, so most of it gets cut. Wispr Flow is now on Linux. Hold a key, talk, and clean, formatted text lands wherever your cursor is: terminal, editor, browser or Slack. File paths and library names come out right. Ubuntu, Fedora, Debian, Linux Mint and Arch, on GNOME, KDE Plasma, Cinnamon or Hyprland. Also on Mac, Windows, iPhone and Android. Try Wispr Flow on Linux free | Read the launch post",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://ref.wisprflow.ai/tldr-dec18-ai-primary-headline"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Headlines & Launches",
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/?utm_source=tldrai",
+    "summary": "Mistral has released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models developed with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index and costs $0.21 per million input tokens and $0.60 per million output tokens.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://mistral.ai/news/mistral-5"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Headlines & Launches",
+    "title": "Inkling Interaction",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/?utm_source=tldrai",
+    "summary": "Thinking Machines' Inkling Interaction is a real-time model that follows what a user is seeing, saying, and doing. It can interject or stay quiet, and it runs background tasks while it keeps listening and speaking.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thinkingmachines.ai/news/inkling-interaction"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Deep Dives & Analysis",
+    "title": "Neon vs Opus: we measured what benchmarks can't tell you",
+    "url": "https://devin.ai/blog/neon-vs-opus?utm_source=tldrai",
+    "summary": "Devin integrated Google's Gemini 4 Neon into its harness, showing better user experience compared to Opus 5.5 despite similar coding benchmark scores. Neon sessions showed improved task completion, reduced user frustration, and fewer scope overreach complaints by emphasizing staying in scope and working through blockers. Though Opus excels in verification and UI work, Neon's communication and progress tracking make it a better fit for asynchronous workflows, pointing to future multi-model architectures prioritizing UX.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://devin.ai/blog/neon-vs-opus"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Deep Dives & Analysis",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem?utm_source=tldrai",
+    "summary": "An interactive Rolodex lists 72 organizations involved in AI evaluation, detailing their expertise, evaluation history, and access to models. Embedded access remains concentrated among developers like Anthropic and OpenAI, primarily benefiting firms in the US and UK. Open-weight models and public benchmarks facilitate broader third-party assessments, enhancing scrutiny and safety evaluations across various risks and contexts.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Deep Dives & Analysis",
+    "title": "What happens after an agent pull request merges",
+    "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges?utm_source=tldrai",
+    "summary": "Agent pull requests were fixed more frequently than human ones, with 13.7% of agent pull requests being bad merges versus 7% for human pull requests. This disparity is largely due to size, as 29% of agent pull requests involved over 500 lines compared to 15% for humans. Despite only a third of agent pull requests undergoing human review, it had no significant impact on reducing defects, but passing CI checks did slightly reduce the frequency of fixing changes.",
+    "read_minutes": 22,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Engineering & Research",
+    "title": "The speech-to-text model that made fewer errors than Google's and OpenAI's",
+    "url": "https://ref.wisprflow.ai/tldr-dec18-ai-secondary-headline?sp=izRARDmbDGwNVvQVbUIEW0vw",
+    "summary": "Canto-2 runs inside Wispr Flow . On real-world English dictation it made fewer errors than every other model tested, including Google Gemini 3.1 Pro and OpenAI GPT Transcribe. Say your prompt and clean, formatted text lands in Cursor, Claude or ChatGPT, with your library names spelled right. See the Canto-2 results",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://ref.wisprflow.ai/tldr-dec18-ai-secondary-headline"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Engineering & Research",
+    "title": "Perplexity for Engineering",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering?utm_source=tldrai",
+    "summary": "Perplexity launched Perplexity for Engineering, a coding agent that works across local machines, remote servers, and the cloud.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Engineering & Research",
+    "title": "Meta's Muse Realtime Voice",
+    "url": "https://research.meta.ai/blog/muse-realtime-voice?utm_source=tldrai",
+    "summary": "Meta released Muse Realtime Voice, a speech-to-speech model for building voice agents. It keeps the conversation going while a Muse text model or the developer's own agent handles work in the background.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://research.meta.ai/blog/muse-realtime-voice"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Engineering & Research",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm?utm_source=tldrai",
+    "summary": "SmolSwarm is an open recipe from Hugging Face for training AI agents to collaborate through a shared message board. It fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://huggingface.co/blog/smolswarm"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Miscellaneous",
+    "title": "Grok 1.7T is in RL",
+    "url": "https://x.com/elonmusk/status/2133743338071212488?utm_source=tldrai",
+    "summary": "Grok 4.8 will be released next week with major improvements over Grok 4.7. Grok 4.9 will be released in three or four weeks, and all signs suggest it will be strong. The next model will start training on Christmas Eve. It will be trained from the beginning with double the context length of Grok 4.9.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://x.com/elonmusk/status/2133743338071212488"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Miscellaneous",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures?utm_source=tldrai",
+    "summary": "Anthropic published Claude Conjectures, an open catalog of several hundred biology ideas that teams of Claude agents found in public genomics data. Each idea has strong supporting evidence and still awaits confirmation by experiment.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://anthropic.com/conjectures"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "AI agents are doing the holiday shopping. Can they buy from you?",
+    "url": "https://zeroclick.ai/?utm_source=tldr&utm_medium=sponsored&utm_campaign=tldr121826&utm_content=holiday&utm_id=2blx6du2f4&sp=e9BnveIy_mWANypqmWOlamhB",
+    "summary": "Black Friday week saw AI agent checkout traffic rise 517%. ZeroClick's Agent Storefront lets them buy from you. $0 to set up, and no subscription fees. Get Started For Free",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://zeroclick.ai/"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Stop typing prompts. Say them instead",
+    "url": "https://ref.wisprflow.ai/tldr-dec18-ai-quicklinks2-headline?sp=XNakvivRwTAgzC0nDHbIY61Y",
+    "summary": "Wispr Flow turns what you say into clean, formatted text in Cursor, Claude Code or any app, 4x faster than typing. Mac, Windows, Linux, iPhone and Android. Try Wispr Flow free",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://ref.wisprflow.ai/tldr-dec18-ai-quicklinks2-headline"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Make an audio model yours: Introducing Signature Models",
+    "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models?utm_source=tldrai",
+    "summary": "Signature models can be trained on distinct styles using music clips or sound effects as reference.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Google prepares Gemini Helium and Antigravity Agents menu",
+    "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/?utm_source=tldrai",
+    "summary": "Google's Antigravity build reveals a new Helium model with a \"Medium\" reasoning effort, but its release remains uncertain.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Salesforce has debuted at #1 on the Artificial Analysis Decision Index v2.1, with Koa Decisions (Preview) scoring 81",
+    "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview?utm_source=tldrai",
+    "summary": "Koa Decisions is a proprietary decision model accessible through Salesforce's Agentforce Labs API on a preview basis.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Claude Brings Voice to More Apps and Languages",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type?utm_source=tldrai",
+    "summary": "Claude's desktop app now has quick write, a beta feature for dictating into almost any app or website.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://claude.com/resources/articles/talk-instead-of-type"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Hermes Mobile lets you control your Hermes agent from your phone, whether it runs on your PC, laptop, or in Hermes Cloud",
+    "url": "https://hermesagent.com/mobile?utm_source=tldrai",
+    "summary": "Hermes Mobile lets users chat with their open-source Hermes agent from a phone to research, write, code, and automate.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://hermesagent.com/mobile"
+   }
+  ],
   "webdev": [
    {
     "newsletter": "webdev",
@@ -442,18 +672,6 @@
     "newsletter": "infosec",
     "date": "2026-12-18",
     "section": "Attacks & Vulnerabilities",
-    "title": "Redis reports security breach involving GitHub repositories and backup data",
-    "url": "https://www.scworld.com/brief/redis-reports-security-breach-involving-github-repositories-and-backup-data?utm_source=tldrinfosec",
-    "summary": "On December 13, an attacker accessed Redis's test-results service. By December 14, stolen access keys and GitHub tokens enabled them to push malicious workflows into nine repositories, designed to leak credentials via job logs. They also exfiltrated 8.4 MB of backups from 26 entry-level databases. Redis revoked tokens, rotated signing keys, and found no package tampering.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://scworld.com/brief/redis-reports-security-breach-involving-github-repositories-and-backup-data"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-18",
-    "section": "Attacks & Vulnerabilities",
     "title": "Hackers Breach US Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html?utm_source=tldrinfosec",
     "summary": "Attackers copied files from a Justice Department emergency alert system on December 10, believed to include employee phone numbers and texts. Gambit Security found the logs on a server running ARTEX, an AI attack tool. The wave exploits NemesIIS, CVE-2026-142748, an unauthenticated IIS and ASP.NET code execution flaw patched on December 8. Microsoft recommends patching, rebooting, and replacing stolen machine keys.",
@@ -473,6 +691,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-18",
+    "section": "Attacks & Vulnerabilities",
+    "title": "Redis reports security breach involving GitHub repositories and backup data",
+    "url": "https://www.scworld.com/brief/redis-reports-security-breach-involving-github-repositories-and-backup-data?utm_source=tldrinfosec",
+    "summary": "On December 13, an attacker accessed Redis's test-results service. By December 14, stolen access keys and GitHub tokens enabled them to push malicious workflows into nine repositories, designed to leak credentials via job logs. They also exfiltrated 8.4 MB of backups from 26 entry-level databases. Redis revoked tokens, rotated signing keys, and found no package tampering.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://scworld.com/brief/redis-reports-security-breach-involving-github-repositories-and-backup-data"
    },
    {
     "newsletter": "infosec",
@@ -732,18 +962,6 @@
     "newsletter": "devops",
     "date": "2026-12-18",
     "section": "Resources & Tools",
-    "title": "GitHub Copilot Brings Personal Dotfiles to Cloud Sessions",
-    "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/?utm_source=tldrdevops",
-    "summary": "GitHub Copilot can now load personal skills, custom agents, and instructions from a dotfiles repository when it starts a cloud session. The same setup follows developers across projects and works for sessions started on GitHub.com or GitHub Mobile.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles"
-   },
-   {
-    "newsletter": "devops",
-    "date": "2026-12-18",
-    "section": "Resources & Tools",
     "title": "Cilium 1.20.6 (GitHub Release)",
     "url": "https://github.com/cilium/cilium/releases/tag/v1.20.6?utm_source=tldrdevops",
     "summary": "Cilium 1.20.6 fixes DNS policy stalls when many hostnames resolve to a small number of IPs and a startup issue that could briefly disrupt service traffic. It also fixes stale fields in Hubble flow logs and improves BGP advertisements on hosts with multiple interfaces.",
@@ -755,14 +973,14 @@
    {
     "newsletter": "devops",
     "date": "2026-12-18",
-    "section": "Miscellaneous",
-    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/?utm_source=tldrdevops",
-    "summary": "Redis confirmed that an attacker used compromised GitHub tokens to run malicious workflows and retrieve 8.4 MB of backup data from 26 entry-level customer databases. It revoked the tokens, disabled GitHub Actions in affected repositories, and replaced its Open Source package signing key. Redis has found no confirmed tampering with packages or container images in the logs reviewed so far.",
-    "read_minutes": 10,
+    "section": "Resources & Tools",
+    "title": "GitHub Copilot Brings Personal Dotfiles to Cloud Sessions",
+    "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/?utm_source=tldrdevops",
+    "summary": "GitHub Copilot can now load personal skills, custom agents, and instructions from a dotfiles repository when it starts a cloud session. The same setup follows developers across projects and works for sessions started on GitHub.com or GitHub Mobile.",
+    "read_minutes": 1,
     "kind": null,
     "sponsored": false,
-    "key": "https://redis.io/blog/security-incident-redis-development-systems-122026"
+    "key": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles"
    },
    {
     "newsletter": "devops",
@@ -787,6 +1005,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://newrelic.com/blog/news/federated-logs-data-residency"
+   },
+   {
+    "newsletter": "devops",
+    "date": "2026-12-18",
+    "section": "Miscellaneous",
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/?utm_source=tldrdevops",
+    "summary": "Redis confirmed that an attacker used compromised GitHub tokens to run malicious workflows and retrieve 8.4 MB of backup data from 26 entry-level customer databases. It revoked the tokens, disabled GitHub Actions in affected repositories, and replaced its Open Source package signing key. Redis has found no confirmed tampering with packages or container images in the logs reviewed so far.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://redis.io/blog/security-incident-redis-development-systems-122026"
    },
    {
     "newsletter": "devops",
@@ -1108,18 +1338,6 @@
     "newsletter": "design",
     "date": "2026-12-18",
     "section": "Miscellaneous",
-    "title": "Salesforce Director of Product Design Says AI is Making Product Roles Less Rigid and Prototypes More Central",
-    "url": "https://cpoclub.com/product-design/shir-zalzberg/?utm_source=tldrdesign",
-    "summary": "Salesforce's design teams now rarely start with a traditional PRD, exploring ideas instead through code-based prototypes that product, design, and engineering refine together. Enterprise users want transparent recommendations and control, so prioritization, tradeoffs, and judgment stay human. AI generates faster than it maintains quality at scale, and the transition has not yet made teams universally faster.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://cpoclub.com/product-design/shir-zalzberg"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-18",
-    "section": "Miscellaneous",
     "title": "Designers make surprisingly good consultants",
     "url": "https://www.fastcompany.com/91645842/designers-make-surprisingly-good-consultants-designers-consultants?utm_source=tldrdesign",
     "summary": "Designers bring strategic value through subtraction, customer empathy, and prototypes that make abstract business ideas tangible. These skills help leaders simplify organizations, articulate what customers actually value, and test proposals before committing resources. Involving designers while commercial questions remain open lets their judgment complement management consultants' analysis.",
@@ -1139,6 +1357,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://designwanted.com/what-can-design-lab-make-possible-d-mix"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-18",
+    "section": "Miscellaneous",
+    "title": "Salesforce Director of Product Design Says AI is Making Product Roles Less Rigid and Prototypes More Central",
+    "url": "https://cpoclub.com/product-design/shir-zalzberg/?utm_source=tldrdesign",
+    "summary": "Salesforce's design teams now rarely start with a traditional PRD, exploring ideas instead through code-based prototypes that product, design, and engineering refine together. Enterprise users want transparent recommendations and control, so prioritization, tradeoffs, and judgment stay human. AI generates faster than it maintains quality at scale, and the transition has not yet made teams universally faster.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://cpoclub.com/product-design/shir-zalzberg"
    },
    {
     "newsletter": "design",
@@ -1496,18 +1726,6 @@
     "newsletter": "founders",
     "date": "2026-12-18",
     "section": "Quick Links",
-    "title": "Product after the app",
-    "url": "https://x.com/livjenkss/status/2133279832221839817?utm_source=tldrfounders",
-    "summary": "A product team deciding which screens to keep should start by asking what customers enjoy choosing and what they want one last look at before the agent commits.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://x.com/livjenkss/status/2133279832221839817"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-18",
-    "section": "Quick Links",
     "title": "41% of Name-Brand Seed Rounds Over $1M Are Now $10M+",
     "url": "https://jamesin.substack.com/p/the-10m-seed-round?utm_source=tldrfounders",
     "summary": "Brand-backed seed rounds are getting bigger, but seed investing still involves a ton of risk.",
@@ -1520,18 +1738,6 @@
     "newsletter": "founders",
     "date": "2026-12-18",
     "section": "Quick Links",
-    "title": "Price Is Rarely Why AI Customers Leave",
-    "url": "https://readonpaper.substack.com/p/price-is-rarely-why-ai-customers?utm_source=tldrfounders",
-    "summary": "A Fortune 100 pilot stalled for six months because every new stakeholder had a different idea of what it was supposed to prove.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://readonpaper.substack.com/p/price-is-rarely-why-ai-customers"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-18",
-    "section": "Quick Links",
     "title": "Don't decide, even when they ask you to",
     "url": "https://jennywanger.com/articles/dont-decide-even-when-they-ask-you-to?utm_source=tldrfounders",
     "summary": "An employee asking you to make a decision may just need information only you have - share it and let them choose.",
@@ -1539,6 +1745,30 @@
     "kind": null,
     "sponsored": false,
     "key": "https://jennywanger.com/articles/dont-decide-even-when-they-ask-you-to"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Product after the app",
+    "url": "https://x.com/livjenkss/status/2133279832221839817?utm_source=tldrfounders",
+    "summary": "A product team deciding which screens to keep should start by asking what customers enjoy choosing and what they want one last look at before the agent commits.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://x.com/livjenkss/status/2133279832221839817"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Price Is Rarely Why AI Customers Leave",
+    "url": "https://readonpaper.substack.com/p/price-is-rarely-why-ai-customers?utm_source=tldrfounders",
+    "summary": "A Fortune 100 pilot stalled for six months because every new stakeholder had a different idea of what it was supposed to prove.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://readonpaper.substack.com/p/price-is-rarely-why-ai-customers"
    }
   ],
   "crypto": [
@@ -1666,18 +1896,6 @@
     "newsletter": "crypto",
     "date": "2026-12-18",
     "section": "Quick Links",
-    "title": "Ink Foundation previews INK token for Q1 2027 launch",
-    "url": "https://threadreaderapp.com/thread/2133294131749507454.html?utm_source=tldrcrypto",
-    "summary": "Kraken parent Payward will be the network's first ecosystem partner.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2133294131749507454.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-18",
-    "section": "Quick Links",
     "title": "Institutions Can Now Trade and Settle Tokenized Litecoin on Canton",
     "url": "https://threadreaderapp.com/thread/2133034630928572430.html?utm_source=tldrcrypto",
     "summary": "Greywick launched cLTC on Canton with issuance on Cantor8's registry.",
@@ -1685,6 +1903,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2133034630928572430.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Ink Foundation previews INK token for Q1 2027 launch",
+    "url": "https://threadreaderapp.com/thread/2133294131749507454.html?utm_source=tldrcrypto",
+    "summary": "Kraken parent Payward will be the network's first ecosystem partner.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2133294131749507454.html"
    }
   ],
   "it": [
@@ -1958,18 +2188,6 @@
     "newsletter": "hardware",
     "date": "2026-12-18",
     "section": "Miscellaneous",
-    "title": "Foxconn Fires Workers for Stealing Hundreds of Nvidia B200 GPUs",
-    "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china?utm_source=tldrhardware",
-    "summary": "Over several months, production-line workers at Ingrasys, the Foxconn subsidiary that builds AI servers, allegedly took hundreds of Nvidia B200s, which are believed to have been smuggled into China. Ingrasys caught it through mismatched shipment data and suspicious employee behavior, then fired those involved and called police. Taiwanese investigators haven't decided on prosecutions. Foxconn says it's tightening internal security, as the US and Taiwan step up enforcement against AI chip diversion.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china"
-   },
-   {
-    "newsletter": "hardware",
-    "date": "2026-12-18",
-    "section": "Miscellaneous",
     "title": "The best of times, the worst of times: robotics investing in 2026",
     "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/?utm_source=tldrhardware",
     "summary": "Robotics investment is surging in 2026, with expected venture funding across the Americas, Europe, and Israel to exceed $60B, driven by megarounds. Key sectors like defense and manufacturing are leading, with companies like Anduril and Waymo securing major investments. However, challenges remain as M&A activity is limited, public markets aren't rewarding robotics, and early-stage funding stagnates.",
@@ -1977,6 +2195,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026"
+   },
+   {
+    "newsletter": "hardware",
+    "date": "2026-12-18",
+    "section": "Miscellaneous",
+    "title": "Foxconn Fires Workers for Stealing Hundreds of Nvidia B200 GPUs",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china?utm_source=tldrhardware",
+    "summary": "Over several months, production-line workers at Ingrasys, the Foxconn subsidiary that builds AI servers, allegedly took hundreds of Nvidia B200s, which are believed to have been smuggled into China. Ingrasys caught it through mismatched shipment data and suspicious employee behavior, then fired those involved and called police. Taiwanese investigators haven't decided on prosecutions. Foxconn says it's tightening internal security, as the US and Taiwan step up enforcement against AI chip diversion.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china"
    },
    {
     "newsletter": "hardware",
@@ -2025,236 +2255,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission"
-   }
-  ],
-  "ai": [
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "",
-    "title": "Wispr Flow is now on Linux. Say your prompts and they land in your terminal",
-    "url": "https://ref.wisprflow.ai/tldr-dec18-ai-primary-headline?sp=n1gfaRXomPz8PhZZ9ftEZ-KI",
-    "summary": "If you live in a terminal, the prompt is the slow part. You know what the agent needs: which files, what broke, what not to touch. Typing it all out takes longer than the fix, so most of it gets cut. Wispr Flow is now on Linux. Hold a key, talk, and clean, formatted text lands wherever your cursor is: terminal, editor, browser or Slack. File paths and library names come out right. Ubuntu, Fedora, Debian, Linux Mint and Arch, on GNOME, KDE Plasma, Cinnamon or Hyprland. Also on Mac, Windows, iPhone and Android. Try Wispr Flow on Linux free | Read the launch post",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://ref.wisprflow.ai/tldr-dec18-ai-primary-headline"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Headlines & Launches",
-    "title": "Mistral 5. Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/?utm_source=tldrai",
-    "summary": "Mistral has released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models developed with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index and costs $0.21 per million input tokens and $0.60 per million output tokens.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://mistral.ai/news/mistral-5"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Headlines & Launches",
-    "title": "Inkling Interaction",
-    "url": "https://thinkingmachines.ai/news/inkling-interaction/?utm_source=tldrai",
-    "summary": "Thinking Machines' Inkling Interaction is a real-time model that follows what a user is seeing, saying, and doing. It can interject or stay quiet, and it runs background tasks while it keeps listening and speaking.",
-    "read_minutes": 12,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thinkingmachines.ai/news/inkling-interaction"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Deep Dives & Analysis",
-    "title": "What happens after an agent pull request merges",
-    "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges?utm_source=tldrai",
-    "summary": "Agent pull requests were fixed more frequently than human ones, with 13.7% of agent pull requests being bad merges versus 7% for human pull requests. This disparity is largely due to size, as 29% of agent pull requests involved over 500 lines compared to 15% for humans. Despite only a third of agent pull requests undergoing human review, it had no significant impact on reducing defects, but passing CI checks did slightly reduce the frequency of fixing changes.",
-    "read_minutes": 22,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Deep Dives & Analysis",
-    "title": "Neon vs Opus: we measured what benchmarks can't tell you",
-    "url": "https://devin.ai/blog/neon-vs-opus?utm_source=tldrai",
-    "summary": "Devin integrated Google's Gemini 4 Neon into its harness, showing better user experience compared to Opus 5.5 despite similar coding benchmark scores. Neon sessions showed improved task completion, reduced user frustration, and fewer scope overreach complaints by emphasizing staying in scope and working through blockers. Though Opus excels in verification and UI work, Neon's communication and progress tracking make it a better fit for asynchronous workflows, pointing to future multi-model architectures prioritizing UX.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://devin.ai/blog/neon-vs-opus"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Deep Dives & Analysis",
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem?utm_source=tldrai",
-    "summary": "An interactive Rolodex lists 72 organizations involved in AI evaluation, detailing their expertise, evaluation history, and access to models. Embedded access remains concentrated among developers like Anthropic and OpenAI, primarily benefiting firms in the US and UK. Open-weight models and public benchmarks facilitate broader third-party assessments, enhancing scrutiny and safety evaluations across various risks and contexts.",
-    "read_minutes": 15,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Engineering & Research",
-    "title": "The speech-to-text model that made fewer errors than Google's and OpenAI's",
-    "url": "https://ref.wisprflow.ai/tldr-dec18-ai-secondary-headline?sp=izRARDmbDGwNVvQVbUIEW0vw",
-    "summary": "Canto-2 runs inside Wispr Flow . On real-world English dictation it made fewer errors than every other model tested, including Google Gemini 3.1 Pro and OpenAI GPT Transcribe. Say your prompt and clean, formatted text lands in Cursor, Claude or ChatGPT, with your library names spelled right. See the Canto-2 results",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://ref.wisprflow.ai/tldr-dec18-ai-secondary-headline"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Engineering & Research",
-    "title": "Perplexity for Engineering",
-    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering?utm_source=tldrai",
-    "summary": "Perplexity launched Perplexity for Engineering, a coding agent that works across local machines, remote servers, and the cloud.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Engineering & Research",
-    "title": "Meta's Muse Realtime Voice",
-    "url": "https://research.meta.ai/blog/muse-realtime-voice?utm_source=tldrai",
-    "summary": "Meta released Muse Realtime Voice, a speech-to-speech model for building voice agents. It keeps the conversation going while a Muse text model or the developer's own agent handles work in the background.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://research.meta.ai/blog/muse-realtime-voice"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Engineering & Research",
-    "title": "SmolSwarm: learning to collaborate through self-distillation",
-    "url": "https://huggingface.co/blog/smolswarm?utm_source=tldrai",
-    "summary": "SmolSwarm is an open recipe from Hugging Face for training AI agents to collaborate through a shared message board. It fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork.",
-    "read_minutes": 12,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://huggingface.co/blog/smolswarm"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Miscellaneous",
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures?utm_source=tldrai",
-    "summary": "Anthropic published Claude Conjectures, an open catalog of several hundred biology ideas that teams of Claude agents found in public genomics data. Each idea has strong supporting evidence and still awaits confirmation by experiment.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://anthropic.com/conjectures"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Miscellaneous",
-    "title": "Grok 1.7T is in RL",
-    "url": "https://x.com/elonmusk/status/2133743338071212488?utm_source=tldrai",
-    "summary": "Grok 4.8 will be released next week with major improvements over Grok 4.7. Grok 4.9 will be released in three or four weeks, and all signs suggest it will be strong. The next model will start training on Christmas Eve. It will be trained from the beginning with double the context length of Grok 4.9.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://x.com/elonmusk/status/2133743338071212488"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "AI agents are doing the holiday shopping. Can they buy from you?",
-    "url": "https://zeroclick.ai/?utm_source=tldr&utm_medium=sponsored&utm_campaign=tldr121826&utm_content=holiday&utm_id=2blx6du2f4&sp=e9BnveIy_mWANypqmWOlamhB",
-    "summary": "Black Friday week saw AI agent checkout traffic rise 517%. ZeroClick's Agent Storefront lets them buy from you. $0 to set up, and no subscription fees. Get Started For Free",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://zeroclick.ai/"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "Stop typing prompts. Say them instead",
-    "url": "https://ref.wisprflow.ai/tldr-dec18-ai-quicklinks2-headline?sp=XNakvivRwTAgzC0nDHbIY61Y",
-    "summary": "Wispr Flow turns what you say into clean, formatted text in Cursor, Claude Code or any app, 4x faster than typing. Mac, Windows, Linux, iPhone and Android. Try Wispr Flow free",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://ref.wisprflow.ai/tldr-dec18-ai-quicklinks2-headline"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "Make an audio model yours: Introducing Signature Models",
-    "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models?utm_source=tldrai",
-    "summary": "Signature models can be trained on distinct styles using music clips or sound effects as reference.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "Google prepares Gemini Helium and Antigravity Agents menu",
-    "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/?utm_source=tldrai",
-    "summary": "Google's Antigravity build reveals a new Helium model with a \"Medium\" reasoning effort, but its release remains uncertain.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "Salesforce has debuted at #1 on the Artificial Analysis Decision Index v2.1, with Koa Decisions (Preview) scoring 81",
-    "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview?utm_source=tldrai",
-    "summary": "Koa Decisions is a proprietary decision model accessible through Salesforce's Agentforce Labs API on a preview basis.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "Claude Brings Voice to More Apps and Languages",
-    "url": "https://claude.com/resources/articles/talk-instead-of-type?utm_source=tldrai",
-    "summary": "Claude's desktop app now has quick write, a beta feature for dictating into almost any app or website.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://claude.com/resources/articles/talk-instead-of-type"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "Hermes Mobile lets you control your Hermes agent from your phone, whether it runs on your PC, laptop, or in Hermes Cloud",
-    "url": "https://hermesagent.com/mobile?utm_source=tldrai",
-    "summary": "Hermes Mobile lets users chat with their open-source Hermes agent from a phone to research, write, code, and automate.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://hermesagent.com/mobile"
    }
   ]
  }
