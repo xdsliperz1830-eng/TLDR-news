@@ -207,164 +207,6 @@
     "key": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce"
    }
   ],
-  "product": [
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "",
-    "title": "Your 2027 plan is a lot of writing. Say it 4x faster with Wispr Flow",
-    "url": "https://ref.wisprflow.ai/tldr-dec18-product-primary-headline?sp=HA1h7_sr2QBFo9BfsThiQWd9",
-    "summary": "Planning season means strategy docs, roadmap narratives, year-end reviews and the Slack threads that follow. You know what you want to say. Typing it is the slow part. With Wispr Flow , you talk it through and clean, formatted text lands in Notion, Google Docs, Slack or any other app. Filler words come out, and if you change your mind mid-sentence it keeps the version you meant. It runs on Canto-2, the speech-to-text model that made fewer errors than Google's and OpenAI's on real-world English dictation. Try Wispr Flow free | See the Canto-2 results",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://ref.wisprflow.ai/tldr-dec18-product-primary-headline"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "News & Trends",
-    "title": "The Missing Work Between Product Strategy and Execution",
-    "url": "https://amycmitchell.substack.com/p/product-strategy-to-execution-product-management?utm_source=tldrproduct",
-    "summary": "Product managers can bridge strategy and execution by mapping customer journeys, defining capabilities, and drafting provisional requirements. These shared artifacts align functional teams and help present clear trade-offs and decisions to leadership.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://amycmitchell.substack.com/p/product-strategy-to-execution-product-management"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "News & Trends",
-    "title": "What your first AI product should include",
-    "url": "https://8thlight.com/insights/first-ai-product?utm_source=tldrproduct",
-    "summary": "A first AI product should measure performance, keep data current, investigate answers, test changes, escalate to humans, and fit existing user workflows, rather than merely delivering a convincing demo.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://8thlight.com/insights/first-ai-product"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Opinions & Tutorials",
-    "title": "Don't decide, even when they ask you to",
-    "url": "https://jennywanger.com/articles/dont-decide-even-when-they-ask-you-to/?utm_source=tldrproduct",
-    "summary": "Managers should coach team members through decisions rather than making choices for them. Exploring their reasoning uncovers missing context, corrects faulty assumptions, and leads to better questions while allowing managers to share high-level insights.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://jennywanger.com/articles/dont-decide-even-when-they-ask-you-to"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Opinions & Tutorials",
-    "title": "We've Always Done It This Way, but What If We Thought From First Principles?",
-    "url": "https://medium.productcoalition.com/weve-always-done-it-this-way-why-software-teams-need-to-think-from-first-principles-3452c449a55f?utm_source=tldrproduct",
-    "summary": "Software teams should use first-principles thinking to verify whether requested features solve actual problems. Teams should validate assumptions and compare alternatives while preserving essential constraints like security and updating decisions as evidence evolves.",
-    "read_minutes": 12,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://medium.productcoalition.com/weve-always-done-it-this-way-why-software-teams-need-to-think-from-first-principles-3452c449a55f"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Resources & Tools",
-    "title": "Stay in the customer call. Wispr Flow Notetaker writes the notes",
-    "url": "https://ref.wisprflow.ai/tldr-dec18-product-secondary-headline?sp=bbZCQMHz-NrZkselVboWHBWY",
-    "summary": "Wispr Flow Notetaker records your calls on Zoom, Google Meet and Microsoft Teams, then gives you a transcript, a summary organized by topic, and next steps. On iPhone, it does the same for in-person conversations. Try Wispr Flow Notetaker",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://ref.wisprflow.ai/tldr-dec18-product-secondary-headline"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Resources & Tools",
-    "title": "The Product Manager's guide to token-aware product design",
-    "url": "https://www.mindtheproduct.com/the-product-managers-guide-to-token-aware-product-design/?utm_source=tldrproduct",
-    "summary": "Validation tests, task-specific context, prompt caching, and model routing can reduce estimated inference costs with minimal impact on accuracy.",
-    "read_minutes": 19,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://mindtheproduct.com/the-product-managers-guide-to-token-aware-product-design"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Resources & Tools",
-    "title": "The PM Holiday checklist for AI 2027",
-    "url": "https://blog.calibrelabs.ai/p/the-pm-holiday-checklist-for-ai-2027?utm_source=tldrproduct",
-    "summary": "Calibre Labs provides a five-part holiday checklist for product managers to build experience with AI agents. The authors emphasize that shared context and systems, rather than isolated personal tools, are key to spreading AI productivity gains across teams.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.calibrelabs.ai/p/the-pm-holiday-checklist-for-ai-2027"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Miscellaneous",
-    "title": "The Evidence Factory",
-    "url": "https://mikefisher.substack.com/p/the-evidence-factory?utm_source=tldrproduct",
-    "summary": "Product teams risk creating an \"evidence factory\" when research relies solely on existing customers and successful experiments. To ensure genuine learning, teams should track excluded groups, recruit non-customers and churned users, record all experiment outcomes, and evaluate decisions upfront.",
-    "read_minutes": 10,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://mikefisher.substack.com/p/the-evidence-factory"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Miscellaneous",
-    "title": "Hard-Won Lessons from Leading a Team Building 0-to-1 Products",
-    "url": "https://softwareleads.substack.com/p/hard-won-lessons-from-leading-a-team?utm_source=tldrproduct",
-    "summary": "Building new 0-to-1 products requires a different approach than optimizing established features. To succeed, secure executive sponsorship, reward key learnings alongside business impact, and cheaply validate core assumptions before committing to major builds.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://softwareleads.substack.com/p/hard-won-lessons-from-leading-a-team"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "Wispr Flow is now on Linux",
-    "url": "https://ref.wisprflow.ai/tldr-dec18-product-quicklinks-headline?sp=t10k3BzAtTGjfJjo1DxHzACw",
-    "summary": "Share this with the engineers on your team. Hold a key, talk, and clean text lands in the terminal, editor or Slack. Ubuntu, Fedora, Debian, Linux Mint and Arch. Try Wispr Flow free",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://ref.wisprflow.ai/tldr-dec18-product-quicklinks-headline"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "Taste, Positioning and Your Point of View",
-    "url": "https://aprildunford.substack.com/p/taste-postioning-and-your-point-of?utm_source=tldrproduct",
-    "summary": "As AI accelerates idea generation and execution, professional taste becomes critical.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://aprildunford.substack.com/p/taste-postioning-and-your-point-of"
-   },
-   {
-    "newsletter": "product",
-    "date": "2026-12-18",
-    "section": "Quick Links",
-    "title": "I Left a Great Job for Full Trust. It Taught Me What a Product Really Is",
-    "url": "https://leadershiplighthouse.substack.com/p/i-left-a-great-job-for-full-trust?utm_source=tldrproduct",
-    "summary": "A product encompasses the entire customer experience, not just the software a team ships.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://leadershiplighthouse.substack.com/p/i-left-a-great-job-for-full-trust"
-   }
-  ],
   "webdev": [
    {
     "newsletter": "webdev",
@@ -765,6 +607,164 @@
     "key": "https://kubernetes.io/blog/2026/12/15/sorona-statement"
    }
   ],
+  "product": [
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "",
+    "title": "Your 2027 plan is a lot of writing. Say it 4x faster with Wispr Flow",
+    "url": "https://ref.wisprflow.ai/tldr-dec18-product-primary-headline?sp=HA1h7_sr2QBFo9BfsThiQWd9",
+    "summary": "Planning season means strategy docs, roadmap narratives, year-end reviews and the Slack threads that follow. You know what you want to say. Typing it is the slow part. With Wispr Flow , you talk it through and clean, formatted text lands in Notion, Google Docs, Slack or any other app. Filler words come out, and if you change your mind mid-sentence it keeps the version you meant. It runs on Canto-2, the speech-to-text model that made fewer errors than Google's and OpenAI's on real-world English dictation. Try Wispr Flow free | See the Canto-2 results",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://ref.wisprflow.ai/tldr-dec18-product-primary-headline"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "News & Trends",
+    "title": "The Missing Work Between Product Strategy and Execution",
+    "url": "https://amycmitchell.substack.com/p/product-strategy-to-execution-product-management?utm_source=tldrproduct",
+    "summary": "Product managers can bridge strategy and execution by mapping customer journeys, defining capabilities, and drafting provisional requirements. These shared artifacts align functional teams and help present clear trade-offs and decisions to leadership.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://amycmitchell.substack.com/p/product-strategy-to-execution-product-management"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "News & Trends",
+    "title": "What your first AI product should include",
+    "url": "https://8thlight.com/insights/first-ai-product?utm_source=tldrproduct",
+    "summary": "A first AI product should measure performance, keep data current, investigate answers, test changes, escalate to humans, and fit existing user workflows, rather than merely delivering a convincing demo.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://8thlight.com/insights/first-ai-product"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Opinions & Tutorials",
+    "title": "Don't decide, even when they ask you to",
+    "url": "https://jennywanger.com/articles/dont-decide-even-when-they-ask-you-to/?utm_source=tldrproduct",
+    "summary": "Managers should coach team members through decisions rather than making choices for them. Exploring their reasoning uncovers missing context, corrects faulty assumptions, and leads to better questions while allowing managers to share high-level insights.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://jennywanger.com/articles/dont-decide-even-when-they-ask-you-to"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Opinions & Tutorials",
+    "title": "We've Always Done It This Way, but What If We Thought From First Principles?",
+    "url": "https://medium.productcoalition.com/weve-always-done-it-this-way-why-software-teams-need-to-think-from-first-principles-3452c449a55f?utm_source=tldrproduct",
+    "summary": "Software teams should use first-principles thinking to verify whether requested features solve actual problems. Teams should validate assumptions and compare alternatives while preserving essential constraints like security and updating decisions as evidence evolves.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://medium.productcoalition.com/weve-always-done-it-this-way-why-software-teams-need-to-think-from-first-principles-3452c449a55f"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Resources & Tools",
+    "title": "Stay in the customer call. Wispr Flow Notetaker writes the notes",
+    "url": "https://ref.wisprflow.ai/tldr-dec18-product-secondary-headline?sp=bbZCQMHz-NrZkselVboWHBWY",
+    "summary": "Wispr Flow Notetaker records your calls on Zoom, Google Meet and Microsoft Teams, then gives you a transcript, a summary organized by topic, and next steps. On iPhone, it does the same for in-person conversations. Try Wispr Flow Notetaker",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://ref.wisprflow.ai/tldr-dec18-product-secondary-headline"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Resources & Tools",
+    "title": "The Product Manager's guide to token-aware product design",
+    "url": "https://www.mindtheproduct.com/the-product-managers-guide-to-token-aware-product-design/?utm_source=tldrproduct",
+    "summary": "Validation tests, task-specific context, prompt caching, and model routing can reduce estimated inference costs with minimal impact on accuracy.",
+    "read_minutes": 19,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://mindtheproduct.com/the-product-managers-guide-to-token-aware-product-design"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Resources & Tools",
+    "title": "The PM Holiday checklist for AI 2027",
+    "url": "https://blog.calibrelabs.ai/p/the-pm-holiday-checklist-for-ai-2027?utm_source=tldrproduct",
+    "summary": "Calibre Labs provides a five-part holiday checklist for product managers to build experience with AI agents. The authors emphasize that shared context and systems, rather than isolated personal tools, are key to spreading AI productivity gains across teams.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.calibrelabs.ai/p/the-pm-holiday-checklist-for-ai-2027"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Miscellaneous",
+    "title": "The Evidence Factory",
+    "url": "https://mikefisher.substack.com/p/the-evidence-factory?utm_source=tldrproduct",
+    "summary": "Product teams risk creating an \"evidence factory\" when research relies solely on existing customers and successful experiments. To ensure genuine learning, teams should track excluded groups, recruit non-customers and churned users, record all experiment outcomes, and evaluate decisions upfront.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://mikefisher.substack.com/p/the-evidence-factory"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Miscellaneous",
+    "title": "Hard-Won Lessons from Leading a Team Building 0-to-1 Products",
+    "url": "https://softwareleads.substack.com/p/hard-won-lessons-from-leading-a-team?utm_source=tldrproduct",
+    "summary": "Building new 0-to-1 products requires a different approach than optimizing established features. To succeed, secure executive sponsorship, reward key learnings alongside business impact, and cheaply validate core assumptions before committing to major builds.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://softwareleads.substack.com/p/hard-won-lessons-from-leading-a-team"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Wispr Flow is now on Linux",
+    "url": "https://ref.wisprflow.ai/tldr-dec18-product-quicklinks-headline?sp=t10k3BzAtTGjfJjo1DxHzACw",
+    "summary": "Share this with the engineers on your team. Hold a key, talk, and clean text lands in the terminal, editor or Slack. Ubuntu, Fedora, Debian, Linux Mint and Arch. Try Wispr Flow free",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://ref.wisprflow.ai/tldr-dec18-product-quicklinks-headline"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "Taste, Positioning and Your Point of View",
+    "url": "https://aprildunford.substack.com/p/taste-postioning-and-your-point-of?utm_source=tldrproduct",
+    "summary": "As AI accelerates idea generation and execution, professional taste becomes critical.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://aprildunford.substack.com/p/taste-postioning-and-your-point-of"
+   },
+   {
+    "newsletter": "product",
+    "date": "2026-12-18",
+    "section": "Quick Links",
+    "title": "I Left a Great Job for Full Trust. It Taught Me What a Product Really Is",
+    "url": "https://leadershiplighthouse.substack.com/p/i-left-a-great-job-for-full-trust?utm_source=tldrproduct",
+    "summary": "A product encompasses the entire customer experience, not just the software a team ships.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://leadershiplighthouse.substack.com/p/i-left-a-great-job-for-full-trust"
+   }
+  ],
   "marketing": [
    {
     "newsletter": "marketing",
@@ -854,18 +854,6 @@
     "newsletter": "marketing",
     "date": "2026-12-18",
     "section": "Resources & Tools",
-    "title": "Does Guessing Journalist Email Addresses Work?",
-    "url": "https://www.buzzstream.com/blog/guessing-journalist-emails/?utm_source=tldrmarketing",
-    "summary": "Guessing journalist email addresses is unreliable, with 45.5% of guessed work addresses coming back wrong. A major problem is that 37% of staff journalists use a different domain than their outlet's website, often because of parent companies, and guessing the parent company's domain is only correct 8% of the time. Even when you identify the right domain, the most common email format matches only 80% of staff because newsrooms often use multiple patterns or add numbers to addresses. The study recommends checking outlet ownership and verifying email patterns before pitching, though a media database remains the most reliable way to find accurate journalist contacts.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://buzzstream.com/blog/guessing-journalist-emails"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-18",
-    "section": "Resources & Tools",
     "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
     "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy?utm_source=tldrmarketing",
     "summary": "OpenAI's GPT-6.3 Astra is raising privacy concerns over its ability to infer sensitive information from video footage. Early experiments suggest the model can identify obscured phone passcodes and reconstruct shredded documents from photographs. In a blind lip-reading test, Astra achieved just 8.2% word accuracy on its own but reached 71.7% with specialized external tools. OpenAI's safety evaluations also found that Astra performed worse than Advanced Voice Mode in complying with personal data safety policies.",
@@ -877,14 +865,14 @@
    {
     "newsletter": "marketing",
     "date": "2026-12-18",
-    "section": "Miscellaneous",
-    "title": "1 in 5 layoffs now blamed on AI. Here's what they're hiding.",
-    "url": "https://almund6ef.substack.com/p/1-in-5-layoffs-now-blamed-on-ai-heres?utm_source=tldrmarketing",
-    "summary": "Fewer US workers are being laid off than a year ago, but a growing share of those who are get told AI is the reason. Employers named AI in about 21% of announced cuts this year, up from 5% in 2025, and consumer goods makers and insurers now blame it for cuts alongside tech companies. The bigger effect shows up in hiring, as companies are not filling junior roles nor replacing laid-off staff.",
-    "read_minutes": 13,
+    "section": "Resources & Tools",
+    "title": "Does Guessing Journalist Email Addresses Work?",
+    "url": "https://www.buzzstream.com/blog/guessing-journalist-emails/?utm_source=tldrmarketing",
+    "summary": "Guessing journalist email addresses is unreliable, with 45.5% of guessed work addresses coming back wrong. A major problem is that 37% of staff journalists use a different domain than their outlet's website, often because of parent companies, and guessing the parent company's domain is only correct 8% of the time. Even when you identify the right domain, the most common email format matches only 80% of staff because newsrooms often use multiple patterns or add numbers to addresses. The study recommends checking outlet ownership and verifying email patterns before pitching, though a media database remains the most reliable way to find accurate journalist contacts.",
+    "read_minutes": 5,
     "kind": null,
     "sponsored": false,
-    "key": "https://almund6ef.substack.com/p/1-in-5-layoffs-now-blamed-on-ai-heres"
+    "key": "https://buzzstream.com/blog/guessing-journalist-emails"
    },
    {
     "newsletter": "marketing",
@@ -897,6 +885,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://becauseofmarketing.substack.com/p/how-urban-outfitters-is-making-christmas"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-18",
+    "section": "Miscellaneous",
+    "title": "1 in 5 layoffs now blamed on AI. Here's what they're hiding.",
+    "url": "https://almund6ef.substack.com/p/1-in-5-layoffs-now-blamed-on-ai-heres?utm_source=tldrmarketing",
+    "summary": "Fewer US workers are being laid off than a year ago, but a growing share of those who are get told AI is the reason. Employers named AI in about 21% of announced cuts this year, up from 5% in 2025, and consumer goods makers and insurers now blame it for cuts alongside tech companies. The bigger effect shows up in hiring, as companies are not filling junior roles nor replacing laid-off staff.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://almund6ef.substack.com/p/1-in-5-layoffs-now-blamed-on-ai-heres"
    },
    {
     "newsletter": "marketing",
