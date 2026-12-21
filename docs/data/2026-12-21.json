@@ -42,18 +42,6 @@
     "newsletter": "tech",
     "date": "2026-12-21",
     "section": "Science & Futuristic Technology",
-    "title": "Amazon's Robot Built For Household Chores Is Clumsy But Charming",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI2MywiZXhwIjoxNzk4NDI0MDYzLCJhcnRpY2xlSWQiOiJUUThWTDlUM0JaTTMwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.H5b2ud277_j3oEBACZTR3mh1nmjVjbGn-6hhQvZfBzU&utm_source=tldrnewsletter",
-    "summary": "Amazon's Sprout robot shows the promise of personal robotics and the technology challenges that stand in the way of widespread adoption. Designed to put customers at ease, the three-and-a-half-foot-tall robot has a soft body and friendly voice. It currently uses integrated grippers that still rely on the help of a nearby teleoperator. Weighing about 50 pounds, Sprout currently sells for $50,000, but Amazon is aiming to bring the price down before making it available to consumers.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-21",
-    "section": "Science & Futuristic Technology",
     "title": "The asymmetry of fire and new physics of cyber",
     "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/?utm_source=tldrnewsletter",
     "summary": "AI models are finding vulnerabilities everywhere. Things are getting broken faster than they can be fixed. Businesses have less time to push critical patches because attackers are exploiting vulnerabilities faster in the wild. Each advance in offensive AI capability brings more attacks, faster. Those who provide the infrastructure on which these models run have a responsibility to work to detect and disrupt attacks originating from that infrastructure.",
@@ -61,6 +49,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://snscratchpad.com/posts/the-asymmetry-of-fire"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-21",
+    "section": "Science & Futuristic Technology",
+    "title": "Amazon's Robot Built For Household Chores Is Clumsy But Charming",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI2MywiZXhwIjoxNzk4NDI0MDYzLCJhcnRpY2xlSWQiOiJUUThWTDlUM0JaTTMwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.H5b2ud277_j3oEBACZTR3mh1nmjVjbGn-6hhQvZfBzU&utm_source=tldrnewsletter",
+    "summary": "Amazon's Sprout robot shows the promise of personal robotics and the technology challenges that stand in the way of widespread adoption. Designed to put customers at ease, the three-and-a-half-foot-tall robot has a soft body and friendly voice. It currently uses integrated grippers that still rely on the help of a nearby teleoperator. Weighing about 50 pounds, Sprout currently sells for $50,000, but Amazon is aiming to bring the price down before making it available to consumers.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming"
    },
    {
     "newsletter": "tech",
@@ -813,164 +813,6 @@
     "key": "https://stormatics.tech/blogs/postgresql-pid-1-container-signals-part-2"
    }
   ],
-  "marketing": [
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "News & Trends",
-    "title": "Where are the holiday mall shoppers?",
-    "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/?utm_source=tldrmarketing",
-    "summary": "Mall traffic fell 2.5% YoY in November after rising 3.5% in October. Black Friday discounts temporarily boosted visits, but many retailers had already experienced slowing foot traffic before November. Department store visits declined more than 5%, while specialty retailers saw declines of nearly 11%. Athletic retailers were hit particularly hard, with Under Armour traffic falling more than 20%. One fewer Saturday contributed to the slowdown, but underlying shopping demand remained subdued.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://retaildive.com/news/where-are-the-holiday-mall-shoppers/886284"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "News & Trends",
-    "title": "Analog newsletters are booming",
-    "url": "https://www.fastcompany.com/91660050/analog-newsletters-are-booming?utm_source=tldrmarketing",
-    "summary": "Print newsletter subscriptions are on the rise as consumers seek human-made content away from screens. Snail Mail Finds lists 189 mail clubs across 19 countries, with more than 40% launching this year. Creators are mailing illustrated stories, artwork, and craft kits, offering subscribers the novelty of receiving physical mail. The format gives creators an alternative way to engage audiences as social media engagement declines. Brands like Hinge have also experimented with printed publications.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://fastcompany.com/91660050/analog-newsletters-are-booming"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Strategies & Tactics",
-    "title": "2027 Content Planning Tips",
-    "url": "https://www.linkedin.com/posts/leedensmer_cmos-i-know-youre-planning-content-for-share-7540415637727244288-6xCJ/?utm_source=tldrmarketing",
-    "summary": "Republish blogs and newsletters on LinkedIn and use Claude Projects to repurpose long-form content. Train internal teams and executives to expand organic reach. Instead of scaling generic AI content, focus on fewer topics, personas, and channels while investing in original research and expert input. Ungate guides and webinar replays, reserving gates for assets that signal buying intent. Use customer conversations to inform blog content for SEO and AEO, and publish substantive corporate LinkedIn posts at least twice weekly.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://linkedin.com/posts/leedensmer_cmos-i-know-youre-planning-content-for-share-7540415637727244288-6xCJ"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Strategies & Tactics",
-    "title": "AEO Tip: Use \"semantic HTML\"",
-    "url": "https://www.linkedin.com/posts/chris-long-marketing_aeo-tip-google-recommends-using-semantic-share-7539669665740902400-w4jU/?utm_source=tldrmarketing",
-    "summary": "Google recommends using semantic HTML to make websites more accessible to AI agents and improve their ability to complete tasks. Elements like header, main, section, button, and h1 provide clearer signals than generic div and span tags. Google also warns against “ghost elements” that obscure interactive content, such as newsletter sign-up forms, cookie banners, and intrusive ads, which can prevent agents from accessing the content they need.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://linkedin.com/posts/chris-long-marketing_aeo-tip-google-recommends-using-semantic-share-7539669665740902400-w4jU"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Resources & Tools",
-    "title": "7 major changes that will shape SEO in 2027",
-    "url": "https://www.wordstream.com/blog/2026-google-search-changes?utm_source=tldr_marketing&utm_medium=newsletter",
-    "summary": "AI-powered answers, new Search Console reports, and multiple algorithm updates changed how businesses get found on Google in 2026. WordStream breaks down seven of the biggest changes , what they mean for the organic opportunity, and how to prepare your SEO strategy for 2027. Read the full breakdown >>",
-    "read_minutes": null,
-    "kind": "sponsor",
-    "sponsored": true,
-    "key": "https://wordstream.com/blog/2026-google-search-changes"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Resources & Tools",
-    "title": "Meta's AI ambitions circle back to advertising",
-    "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy?utm_source=tldrmarketing",
-    "summary": "Meta's new optional Interests feature will use conversations with its Muse AI agent to personalize ads on Facebook and Instagram, starting no earlier than March 31. Users can review and edit shared information, but disabling the feature may not prevent Meta from using insights from previous conversations.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Resources & Tools",
-    "title": "Turn One Idea Into Ten Videos With AI (Webinar)",
-    "url": "https://maven.com/p/3b1744/turn-one-idea-into-ten-videos-with-ai?utm_source=tldrmarketing",
-    "summary": "Anton Voroniuk, CEO of SkillsBooster Academy, will show how to turn one idea into a full set of short videos with AI. He'll work on attendees' hooks and scripts live. The free webinar will take place on January 5 at 9 AM PT.",
-    "read_minutes": null,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://maven.com/p/3b1744/turn-one-idea-into-ten-videos-with-ai"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Resources & Tools",
-    "title": "OpenAI launches ChatGPT for Marketing",
-    "url": "https://openai.com/index/market-beyond-your-means/?utm_source=tldrmarketing",
-    "summary": "OpenAI has launched ChatGPT for Marketing, a new plugin that connects ChatGPT to existing marketing tools and company resources to support the full campaign process. It uses brand guidelines and past campaigns to help teams create ads, produce content, and analyze performance. The plugin integrates with platforms like Slack, Ahrefs, Canva, Adobe, and HubSpot.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://openai.com/index/market-beyond-your-means"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Miscellaneous",
-    "title": "My predictions for B2B in 2027",
-    "url": "https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027?utm_source=tldrmarketing",
-    "summary": "Implementation services could become a major revenue source for AI companies as enterprises struggle with adoption. Agent usage could rise while human engagement declines, challenging retention metrics and seat-based pricing. AI companies will face pressure to subsidize adoption while proving profitability. More businesses will build their own models to differentiate as traditional software categories blur. Managing agents and making constant decisions could lead to burnout, while meetings may become more valued for human interaction.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://elenaverna.com/p/my-predictions-for-b2b-in-2027"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Miscellaneous",
-    "title": "The Real AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
-    "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b?st=gumqbs&utm_source=tldrmarketing",
-    "summary": "AI is reducing job opportunities as companies leave vacant roles unfilled and expect existing employees to take on more work. Two-thirds of 58 businesses interviewed by Anthropic reported reducing hiring, while just two reported AI directly replacing full-time roles. ServiceNow estimates it would've hired 9.5K additional employees this year without AI. Entry-level employment fell by 159K jobs in the 2.5 years following ChatGPT's launch, primarily in industries highly exposed to AI.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://wsj.com/tech/ai/ai-job-market-3f8b974b?st=gumqbs"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Quick Links",
-    "title": "Why 2026 was the year of the handmade ad",
-    "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad?utm_source=tldrmarketing",
-    "summary": "Stop-motion and claymation gained popularity in response to AI-generated content.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Quick Links",
-    "title": "The 60 best brand marketing campaigns of 2026",
-    "url": "https://www.famouscampaigns.com/2026/12/the-60-best-brand-campaigns-of-2026/?utm_source=tldrmarketing",
-    "summary": "Year-end campaign picks from KitKat, Heinz, and The Ordinary.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://famouscampaigns.com/2026/12/the-60-best-brand-campaigns-of-2026"
-   },
-   {
-    "newsletter": "marketing",
-    "date": "2026-12-21",
-    "section": "Quick Links",
-    "title": "Cards Against Humanity Just Refunded Customers Their Tariff Money",
-    "url": "https://www.inc.com/michael-tasner/cards-against-humanity-tariff-refund-guerrilla-marketing/91457812?utm_source=tldrmarketing",
-    "summary": "Cards Against Humanity turned customer tariff refunds into earned media and goodwill.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://inc.com/michael-tasner/cards-against-humanity-tariff-refund-guerrilla-marketing/91457812"
-   }
-  ],
   "design": [
    {
     "newsletter": "design",
@@ -1139,6 +981,164 @@
     "kind": null,
     "sponsored": false,
     "key": "https://creativebloq.com/news/the-dune-logo-evolved-from-design-disaster-to-genius"
+   }
+  ],
+  "marketing": [
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "News & Trends",
+    "title": "Analog newsletters are booming",
+    "url": "https://www.fastcompany.com/91660050/analog-newsletters-are-booming?utm_source=tldrmarketing",
+    "summary": "Print newsletter subscriptions are on the rise as consumers seek human-made content away from screens. Snail Mail Finds lists 189 mail clubs across 19 countries, with more than 40% launching this year. Creators are mailing illustrated stories, artwork, and craft kits, offering subscribers the novelty of receiving physical mail. The format gives creators an alternative way to engage audiences as social media engagement declines. Brands like Hinge have also experimented with printed publications.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://fastcompany.com/91660050/analog-newsletters-are-booming"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "News & Trends",
+    "title": "Where are the holiday mall shoppers?",
+    "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/?utm_source=tldrmarketing",
+    "summary": "Mall traffic fell 2.5% YoY in November after rising 3.5% in October. Black Friday discounts temporarily boosted visits, but many retailers had already experienced slowing foot traffic before November. Department store visits declined more than 5%, while specialty retailers saw declines of nearly 11%. Athletic retailers were hit particularly hard, with Under Armour traffic falling more than 20%. One fewer Saturday contributed to the slowdown, but underlying shopping demand remained subdued.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://retaildive.com/news/where-are-the-holiday-mall-shoppers/886284"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Strategies & Tactics",
+    "title": "2027 Content Planning Tips",
+    "url": "https://www.linkedin.com/posts/leedensmer_cmos-i-know-youre-planning-content-for-share-7540415637727244288-6xCJ/?utm_source=tldrmarketing",
+    "summary": "Republish blogs and newsletters on LinkedIn and use Claude Projects to repurpose long-form content. Train internal teams and executives to expand organic reach. Instead of scaling generic AI content, focus on fewer topics, personas, and channels while investing in original research and expert input. Ungate guides and webinar replays, reserving gates for assets that signal buying intent. Use customer conversations to inform blog content for SEO and AEO, and publish substantive corporate LinkedIn posts at least twice weekly.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://linkedin.com/posts/leedensmer_cmos-i-know-youre-planning-content-for-share-7540415637727244288-6xCJ"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Strategies & Tactics",
+    "title": "AEO Tip: Use \"semantic HTML\"",
+    "url": "https://www.linkedin.com/posts/chris-long-marketing_aeo-tip-google-recommends-using-semantic-share-7539669665740902400-w4jU/?utm_source=tldrmarketing",
+    "summary": "Google recommends using semantic HTML to make websites more accessible to AI agents and improve their ability to complete tasks. Elements like header, main, section, button, and h1 provide clearer signals than generic div and span tags. Google also warns against “ghost elements” that obscure interactive content, such as newsletter sign-up forms, cookie banners, and intrusive ads, which can prevent agents from accessing the content they need.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://linkedin.com/posts/chris-long-marketing_aeo-tip-google-recommends-using-semantic-share-7539669665740902400-w4jU"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Resources & Tools",
+    "title": "7 major changes that will shape SEO in 2027",
+    "url": "https://www.wordstream.com/blog/2026-google-search-changes?utm_source=tldr_marketing&utm_medium=newsletter",
+    "summary": "AI-powered answers, new Search Console reports, and multiple algorithm updates changed how businesses get found on Google in 2026. WordStream breaks down seven of the biggest changes , what they mean for the organic opportunity, and how to prepare your SEO strategy for 2027. Read the full breakdown >>",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://wordstream.com/blog/2026-google-search-changes"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Resources & Tools",
+    "title": "Meta's AI ambitions circle back to advertising",
+    "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy?utm_source=tldrmarketing",
+    "summary": "Meta's new optional Interests feature will use conversations with its Muse AI agent to personalize ads on Facebook and Instagram, starting no earlier than March 31. Users can review and edit shared information, but disabling the feature may not prevent Meta from using insights from previous conversations.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Resources & Tools",
+    "title": "Turn One Idea Into Ten Videos With AI (Webinar)",
+    "url": "https://maven.com/p/3b1744/turn-one-idea-into-ten-videos-with-ai?utm_source=tldrmarketing",
+    "summary": "Anton Voroniuk, CEO of SkillsBooster Academy, will show how to turn one idea into a full set of short videos with AI. He'll work on attendees' hooks and scripts live. The free webinar will take place on January 5 at 9 AM PT.",
+    "read_minutes": null,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://maven.com/p/3b1744/turn-one-idea-into-ten-videos-with-ai"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Resources & Tools",
+    "title": "OpenAI launches ChatGPT for Marketing",
+    "url": "https://openai.com/index/market-beyond-your-means/?utm_source=tldrmarketing",
+    "summary": "OpenAI has launched ChatGPT for Marketing, a new plugin that connects ChatGPT to existing marketing tools and company resources to support the full campaign process. It uses brand guidelines and past campaigns to help teams create ads, produce content, and analyze performance. The plugin integrates with platforms like Slack, Ahrefs, Canva, Adobe, and HubSpot.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://openai.com/index/market-beyond-your-means"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Miscellaneous",
+    "title": "My predictions for B2B in 2027",
+    "url": "https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027?utm_source=tldrmarketing",
+    "summary": "Implementation services could become a major revenue source for AI companies as enterprises struggle with adoption. Agent usage could rise while human engagement declines, challenging retention metrics and seat-based pricing. AI companies will face pressure to subsidize adoption while proving profitability. More businesses will build their own models to differentiate as traditional software categories blur. Managing agents and making constant decisions could lead to burnout, while meetings may become more valued for human interaction.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://elenaverna.com/p/my-predictions-for-b2b-in-2027"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Miscellaneous",
+    "title": "The Real AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+    "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b?st=gumqbs&utm_source=tldrmarketing",
+    "summary": "AI is reducing job opportunities as companies leave vacant roles unfilled and expect existing employees to take on more work. Two-thirds of 58 businesses interviewed by Anthropic reported reducing hiring, while just two reported AI directly replacing full-time roles. ServiceNow estimates it would've hired 9.5K additional employees this year without AI. Entry-level employment fell by 159K jobs in the 2.5 years following ChatGPT's launch, primarily in industries highly exposed to AI.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsj.com/tech/ai/ai-job-market-3f8b974b?st=gumqbs"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Quick Links",
+    "title": "Why 2026 was the year of the handmade ad",
+    "url": "https://www.marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad?utm_source=tldrmarketing",
+    "summary": "Stop-motion and claymation gained popularity in response to AI-generated content.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://marketingbrew.com/stories/why-2026-was-the-year-of-the-handmade-ad"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Quick Links",
+    "title": "The 60 best brand marketing campaigns of 2026",
+    "url": "https://www.famouscampaigns.com/2026/12/the-60-best-brand-campaigns-of-2026/?utm_source=tldrmarketing",
+    "summary": "Year-end campaign picks from KitKat, Heinz, and The Ordinary.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://famouscampaigns.com/2026/12/the-60-best-brand-campaigns-of-2026"
+   },
+   {
+    "newsletter": "marketing",
+    "date": "2026-12-21",
+    "section": "Quick Links",
+    "title": "Cards Against Humanity Just Refunded Customers Their Tariff Money",
+    "url": "https://www.inc.com/michael-tasner/cards-against-humanity-tariff-refund-guerrilla-marketing/91457812?utm_source=tldrmarketing",
+    "summary": "Cards Against Humanity turned customer tariff refunds into earned media and goodwill.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://inc.com/michael-tasner/cards-against-humanity-tariff-refund-guerrilla-marketing/91457812"
    }
   ],
   "founders": [
@@ -1376,18 +1376,6 @@
     "newsletter": "crypto",
     "date": "2026-12-21",
     "section": "Innovation & Launches",
-    "title": "How SP1 Is Dealing with the Cryptocalypse",
-    "url": "https://threadreaderapp.com/thread/2133998954236776812.html?utm_source=tldrcrypto",
-    "summary": "Recent cryptanalytic disclosures from US AI labs, an NSA push toward post-quantum standards, and an Ethereum Foundation warning that BN254 should be treated as insecure have forced zero-knowledge teams to rethink elliptic-curve assumptions. Proof systems face forgery rather than decryption, since breaking discrete logs lets attackers recover setup trapdoors and forge Groth16 or PLONK proofs over BN254. Succinct Labs will shift SP1's final proof wrap from BN254 to BLS12-381, move its memory argument to a larger curve before adopting a hash-based replacement, and transition from Poseidon2 to SHA-256, Keccak, and BLAKE3 in 2027. Its Flock SNARK cut proving overhead for standard hashes from 250x to under 100x native execution, supporting Ethereum's push toward 160-bit security.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2133998954236776812.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-21",
-    "section": "Innovation & Launches",
     "title": "Canton Network activates post-quantum signatures",
     "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221?utm_source=tldrcrypto",
     "summary": "Canton enabled ML-DSA-65 signatures on mainnet Saturday, after super validators voted 13-0. Users must move assets to a compatible wallet, because existing wallets cannot switch keys until Q1 2027. Support for ML-DSA-87, SLH-DSA, and post-quantum encryption of private data is due in the first half of 2027, with the full set live by July. The foundation sped up its schedule December 8, six days after the NSA's guidance. Bittensor moved its validators to post-quantum signatures Friday and also left wallet migration to holders. Canton Coin was up about 2.3% on the day.",
@@ -1395,6 +1383,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-21",
+    "section": "Innovation & Launches",
+    "title": "How SP1 Is Dealing with the Cryptocalypse",
+    "url": "https://threadreaderapp.com/thread/2133998954236776812.html?utm_source=tldrcrypto",
+    "summary": "Recent cryptanalytic disclosures from US AI labs, an NSA push toward post-quantum standards, and an Ethereum Foundation warning that BN254 should be treated as insecure have forced zero-knowledge teams to rethink elliptic-curve assumptions. Proof systems face forgery rather than decryption, since breaking discrete logs lets attackers recover setup trapdoors and forge Groth16 or PLONK proofs over BN254. Succinct Labs will shift SP1's final proof wrap from BN254 to BLS12-381, move its memory argument to a larger curve before adopting a hash-based replacement, and transition from Poseidon2 to SHA-256, Keccak, and BLAKE3 in 2027. Its Flock SNARK cut proving overhead for standard hashes from 250x to under 100x native execution, supporting Ethereum's push toward 160-bit security.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2133998954236776812.html"
    },
    {
     "newsletter": "crypto",
@@ -1484,18 +1484,6 @@
     "newsletter": "crypto",
     "date": "2026-12-21",
     "section": "Quick Links",
-    "title": "EtherFi Cash daily card spend doubles to $5M+ in six months",
-    "url": "https://threadreaderapp.com/thread/2134270498502807972.html?utm_source=tldrcrypto",
-    "summary": "Daily card spend on EtherFi Cash rose from about $2.5M to over $5M over the past six months, so more people than before use crypto neobanks for payments.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2134270498502807972.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-21",
-    "section": "Quick Links",
     "title": "Initia L1 Halts After $3.5M MoveVM Exploit",
     "url": "https://threadreaderapp.com/thread/2133209890445463918.html?utm_source=tldrcrypto",
     "summary": "An attacker exploited a MoveVM bug that allowed impersonation of any onchain address and stole about 3.5 million USDC by posing as the governance address to lift outbound rate limits.",
@@ -1503,6 +1491,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2133209890445463918.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-21",
+    "section": "Quick Links",
+    "title": "EtherFi Cash daily card spend doubles to $5M+ in six months",
+    "url": "https://threadreaderapp.com/thread/2134270498502807972.html?utm_source=tldrcrypto",
+    "summary": "Daily card spend on EtherFi Cash rose from about $2.5M to over $5M over the past six months, so more people than before use crypto neobanks for payments.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2134270498502807972.html"
    }
   ],
   "it": [
