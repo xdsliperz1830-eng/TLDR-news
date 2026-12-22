@@ -272,18 +272,6 @@
     "newsletter": "ai",
     "date": "2026-12-21",
     "section": "Deep Dives & Analysis",
-    "title": "The bitter lesson is still upon us",
-    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/?utm_source=tldrai",
-    "summary": "The shelf life of current engineering efforts is very short, and the bitter lesson keeps cutting it shorter. Generality pays off because nobody knows where the technology is heading. Investing heavily in specialized systems at the frontier is close to pointless. Stabilization only shows after it has happened, and there are no signs that the technology has stabilized yet.",
-    "read_minutes": 42,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://plicara.ai/essays/bitter-lesson-still-upon-us"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-21",
-    "section": "Deep Dives & Analysis",
     "title": "How OpenAI built streamed Intelligent UI inside ChatGPT",
     "url": "https://openai.com/index/how-we-built-intelligent-ui/?utm_source=tldrai",
     "summary": "OpenAI built Intelligent UI so ChatGPT can answer with an interface designed for that answer, after Markdown proved limited to text and inline HTML proved too slow to generate and awkward inside mobile apps. The model composes each interface from low-level components in JSX, with interactivity through JavaScript, and a new server-side compiler, client runtime, and platform-native renderers turn it into an answer that streams as it is written.",
@@ -291,6 +279,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://openai.com/index/how-we-built-intelligent-ui"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-21",
+    "section": "Deep Dives & Analysis",
+    "title": "The bitter lesson is still upon us",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/?utm_source=tldrai",
+    "summary": "The shelf life of current engineering efforts is very short, and the bitter lesson keeps cutting it shorter. Generality pays off because nobody knows where the technology is heading. Investing heavily in specialized systems at the frontier is close to pointless. Stabilization only shows after it has happened, and there are no signs that the technology has stabilized yet.",
+    "read_minutes": 42,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://plicara.ai/essays/bitter-lesson-still-upon-us"
    },
    {
     "newsletter": "ai",
@@ -303,18 +303,6 @@
     "kind": "sponsor",
     "sponsored": true,
     "key": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent?e=48754805"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-21",
-    "section": "Engineering & Research",
-    "title": "Mistral 5 Architecture Notes",
-    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html?utm_source=tldrai",
-    "summary": "Mistral has released two models in its new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B). The two architectures are similar to Nemotron 3.5 Super VL, but with a few interesting tweaks, which makes sense as Mistral and Nvidia's Nemotron team pretrained the models together. This post explores the model architectures and tests their performance.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
    },
    {
     "newsletter": "ai",
@@ -339,6 +327,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://thinkingmachines.ai/news/tinkerbench"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-21",
+    "section": "Engineering & Research",
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html?utm_source=tldrai",
+    "summary": "Mistral has released two models in its new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B). The two architectures are similar to Nemotron 3.5 Super VL, but with a few interesting tweaks, which makes sense as Mistral and Nvidia's Nemotron team pretrained the models together. This post explores the model architectures and tests their performance.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
    },
    {
     "newsletter": "ai",
@@ -864,18 +864,6 @@
     "newsletter": "infosec",
     "date": "2026-12-21",
     "section": "Quick Links",
-    "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-    "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969?utm_source=tldrinfosec",
-    "summary": "CDS Superstores, which runs The Range, Homebase, and Wilko, has disclosed a cyberattack.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-21",
-    "section": "Quick Links",
     "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
     "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html?utm_source=tldrinfosec",
     "summary": "LiteLLM maintainers disclosed five advisories.",
@@ -895,6 +883,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://it4sec.substack.com/p/how-to-detect-usb-sniffers-and-hardware"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-21",
+    "section": "Quick Links",
+    "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+    "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969?utm_source=tldrinfosec",
+    "summary": "CDS Superstores, which runs The Range, Homebase, and Wilko, has disclosed a cyberattack.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"
    }
   ],
   "devops": [
@@ -1714,18 +1714,6 @@
     "newsletter": "founders",
     "date": "2026-12-21",
     "section": "Miscellaneous",
-    "title": "What do you believe that no one else believes?",
-    "url": "https://blog.joinodin.com/p/what-do-you-believe-that-no-one-else?utm_source=tldrfounders",
-    "summary": "AI is now being used by venture capital firms for decision-making because it is faster and more thorough than anything that came before it. However, AI is trained on the past, and the startups that reshape industries rarely resemble the past. Large language models are consensus machines - firms running pitches through models are basically taking fees for outsourcing their judgment to a dysfunctional committee. It is a practice that borrows growth and prosperity from the future of tech for accelerated markups and management fees today.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.joinodin.com/p/what-do-you-believe-that-no-one-else"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-21",
-    "section": "Miscellaneous",
     "title": "Compensation and Agency in the Age of AI",
     "url": "https://blog.colinbreck.com/compensation-and-agency-in-the-age-of-ai/?utm_source=tldrfounders",
     "summary": "Compensation is determined by the supply and demand for labour in a competitive market. Many of the changes that AI is making to compensation are related to agency. Agency gives people purpose by taking action toward meaningful goals. Many large organizations have adopted AI as a technology but have yet to adapt their social and communication structures, leaving many employees behind. Small organizations can leverage AI to do the work of many people, but large organizations don't have the same agency.",
@@ -1733,6 +1721,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.colinbreck.com/compensation-and-agency-in-the-age-of-ai"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-21",
+    "section": "Miscellaneous",
+    "title": "What do you believe that no one else believes?",
+    "url": "https://blog.joinodin.com/p/what-do-you-believe-that-no-one-else?utm_source=tldrfounders",
+    "summary": "AI is now being used by venture capital firms for decision-making because it is faster and more thorough than anything that came before it. However, AI is trained on the past, and the startups that reshape industries rarely resemble the past. Large language models are consensus machines - firms running pitches through models are basically taking fees for outsourcing their judgment to a dysfunctional committee. It is a practice that borrows growth and prosperity from the future of tech for accelerated markups and management fees today.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.joinodin.com/p/what-do-you-believe-that-no-one-else"
    },
    {
     "newsletter": "founders",
