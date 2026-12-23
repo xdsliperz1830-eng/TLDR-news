@@ -1436,18 +1436,6 @@
     "newsletter": "it",
     "date": "2026-12-23",
     "section": "Miscellaneous",
-    "title": "AI Agents Don't Clock Out: Rethinking Credentials for Every Action",
-    "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action?utm_source=tldrit",
-    "summary": "Cisco is developing agent gateway capabilities within Cisco Secure Access to replace reusable credentials with action-level authorization. The gateway inspects MCP and LLM traffic, evaluates individual tool calls against security policies, and injects credentials only after approval, reducing credential exposure and misuse.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-23",
-    "section": "Miscellaneous",
     "title": "Financial services workers struggle to keep up with AI skills demands",
     "url": "https://www.itpro.com/business/careers-training/financial-services-workers-are-nervously-looking-over-their-shoulder-as-ai-skills-pressure-mounts?utm_source=tldrit",
     "summary": "Imperial College London research found that 34% of financial services workers are struggling to keep pace with changing skills requirements. Another 32% reported difficulty adapting their workflows to accommodate AI.",
@@ -1455,6 +1443,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://itpro.com/business/careers-training/financial-services-workers-are-nervously-looking-over-their-shoulder-as-ai-skills-pressure-mounts"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-23",
+    "section": "Miscellaneous",
+    "title": "AI Agents Don't Clock Out: Rethinking Credentials for Every Action",
+    "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action?utm_source=tldrit",
+    "summary": "Cisco is developing agent gateway capabilities within Cisco Secure Access to replace reusable credentials with action-level authorization. The gateway inspects MCP and LLM traffic, evaluates individual tool calls against security policies, and injects credentials only after approval, reducing credential exposure and misuse.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action"
    },
    {
     "newsletter": "it",
