@@ -308,18 +308,6 @@
     "newsletter": "ai",
     "date": "2026-12-23",
     "section": "Engineering & Research",
-    "title": "OSS Scanner: early results and updates",
-    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026?utm_source=tldrai",
-    "summary": "Anthropic's free, opt-in OSS Scanner has enrolled 594 open-source projects since October, and maintainers have patched 21,337 issues it reported. Anthropic says models have improved at writing patches worth merging, not only at finding bugs, and points to Claude Mythos Preview as evidence that models can now chain vulnerabilities together. It ties the results to its Cyber Verification Program and to the patch rates it is tracking.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://anthropic.com/research/oss-scanner-dec-2026"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-23",
-    "section": "Engineering & Research",
     "title": "How we got Gemini back to the frontier",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/?utm_source=tldrai",
     "summary": "Google has been shipping new models at a fast clip since October. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit all-time highs. This post features an interview with Melvin Johnson, the VP leading Gemini post-training at Google DeepMind, where he discusses how his team builds reliable, safe agents, tests with 100,000 Google engineers, and uses daily feedback to stay at the frontier.",
@@ -327,6 +315,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-23",
+    "section": "Engineering & Research",
+    "title": "OSS Scanner: early results and updates",
+    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026?utm_source=tldrai",
+    "summary": "Anthropic's free, opt-in OSS Scanner has enrolled 594 open-source projects since October, and maintainers have patched 21,337 issues it reported. Anthropic says models have improved at writing patches worth merging, not only at finding bugs, and points to Claude Mythos Preview as evidence that models can now chain vulnerabilities together. It ties the results to its Cyber Verification Program and to the patch rates it is tracking.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://anthropic.com/research/oss-scanner-dec-2026"
    },
    {
     "newsletter": "ai",
@@ -550,18 +550,6 @@
     "newsletter": "webdev",
     "date": "2026-12-23",
     "section": "Launches & Tools",
-    "title": "Aurora Silicon",
-    "url": "https://aurorasilicon.org/?utm_source=tldrdev",
-    "summary": "Aurora Silicon released its beta, bringing open-source Linux support to Apple Silicon Macs from M1 through M6 and the A18 Pro MacBook Neo. The installer supports Omarchy alongside Fedora, Arch Linux ARM, Debian, NixOS, and Ubuntu with working display, GPU, Vulkan 1.4, Touch ID, audio, camera, and Wi-Fi. The project is also developing native Windows drivers for Apple Silicon.",
-    "read_minutes": null,
-    "kind": "website",
-    "sponsored": false,
-    "key": "https://aurorasilicon.org/"
-   },
-   {
-    "newsletter": "webdev",
-    "date": "2026-12-23",
-    "section": "Launches & Tools",
     "title": "Introducing @platformatic/fast-s3",
     "url": "https://blog.platformatic.dev/platformatic-fast-s3-nodejs-client?utm_source=tldrdev",
     "summary": "Platformatic released @platformatic/fast-s3, an undici-based S3 client for Node.js 22.19+ supporting all 115 operations from @aws-sdk/client-s3 with matching parameters and results. For small objects, it runs 6 to 8 times faster than the official AWS SDK and uses 5 to 8 times less CPU. At 1,000 requests per second, client CPU drops from 13% of a core to under 2.5%.",
@@ -573,14 +561,26 @@
    {
     "newsletter": "webdev",
     "date": "2026-12-23",
+    "section": "Launches & Tools",
+    "title": "Aurora Silicon",
+    "url": "https://aurorasilicon.org/?utm_source=tldrdev",
+    "summary": "Aurora Silicon released its beta, bringing open-source Linux support to Apple Silicon Macs from M1 through M6 and the A18 Pro MacBook Neo. The installer supports Omarchy alongside Fedora, Arch Linux ARM, Debian, NixOS, and Ubuntu with working display, GPU, Vulkan 1.4, Touch ID, audio, camera, and Wi-Fi. The project is also developing native Windows drivers for Apple Silicon.",
+    "read_minutes": null,
+    "kind": "website",
+    "sponsored": false,
+    "key": "https://aurorasilicon.org/"
+   },
+   {
+    "newsletter": "webdev",
+    "date": "2026-12-23",
     "section": "Miscellaneous",
-    "title": "Victory! New York Governor Vetoes Threat to the Open Web",
-    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web?utm_source=tldrdev",
-    "summary": "New York Governor Kathy Hochul vetoed the Stealth Crawler Protection Act, which would have barred automated tools from gathering public web data without disclosing operator identity and purpose. EFF and 17 civil rights groups warned the bill swept far beyond AI scraping. Allowing publishers to block anonymous crawlers would have chilled independent journalism, security research, and lawful public-interest archiving.",
-    "read_minutes": 3,
+    "title": "How we got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/?utm_source=tldrdev",
+    "summary": "Google DeepMind VP Melvin Johnson explains how the team rebuilt Gemini's coding data, post-training recipe, and evals after agentic coding gaps. More than 100,000 Google engineers now run agent-first workflows feeding daily blind-test failures into training tasks. Compared to Gemini Carbon, Gemini Neon cut under-service by 43% and overreach by 13%, while Gemini Helium uses over 40% fewer output tokens.",
+    "read_minutes": 5,
     "kind": null,
     "sponsored": false,
-    "key": "https://eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+    "key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
    },
    {
     "newsletter": "webdev",
@@ -598,13 +598,13 @@
     "newsletter": "webdev",
     "date": "2026-12-23",
     "section": "Miscellaneous",
-    "title": "How we got Gemini back to the frontier",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/?utm_source=tldrdev",
-    "summary": "Google DeepMind VP Melvin Johnson explains how the team rebuilt Gemini's coding data, post-training recipe, and evals after agentic coding gaps. More than 100,000 Google engineers now run agent-first workflows feeding daily blind-test failures into training tasks. Compared to Gemini Carbon, Gemini Neon cut under-service by 43% and overreach by 13%, while Gemini Helium uses over 40% fewer output tokens.",
-    "read_minutes": 5,
+    "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web?utm_source=tldrdev",
+    "summary": "New York Governor Kathy Hochul vetoed the Stealth Crawler Protection Act, which would have barred automated tools from gathering public web data without disclosing operator identity and purpose. EFF and 17 civil rights groups warned the bill swept far beyond AI scraping. Allowing publishers to block anonymous crawlers would have chilled independent journalism, security research, and lawful public-interest archiving.",
+    "read_minutes": 3,
     "kind": null,
     "sponsored": false,
-    "key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+    "key": "https://eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
    },
    {
     "newsletter": "webdev",
@@ -696,18 +696,6 @@
     "newsletter": "infosec",
     "date": "2026-12-23",
     "section": "Attacks & Vulnerabilities",
-    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html?utm_source=tldrinfosec",
-    "summary": "Click, formerly ClickDimensions, has taken its platform offline. Huntress saw customer application secrets abused in 18 Microsoft 365 or Google Workspace tenants. Attackers used the secrets to get tokens for Dataverse, Azure Resource Manager, and Microsoft Graph. In one tenant, they added six secrets across three apps. Customers should remove the Entra ID client secret, review app sign-in activity, and check owner MFA.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-23",
-    "section": "Attacks & Vulnerabilities",
     "title": "Apple Patches MobileBackup Zero-Day Flaw Exploited In Attacks",
     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/?utm_source=tldrinfosec",
     "summary": "Apple released security updates to fix a high-severity SQL injection vulnerability discovered by researchers from OpenAI and The Citizen Lab. The vulnerability in Apple's MobileBack system framework for creating, managing, and restoring system backups can be exploited by attackers to read and modify application data, bypass protection mechanisms, escalate privileges, and execute system commands. Apple warned that attackers are exploiting this vulnerability in an “extremely sophisticated attack.”",
@@ -715,6 +703,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-23",
+    "section": "Attacks & Vulnerabilities",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html?utm_source=tldrinfosec",
+    "summary": "Click, formerly ClickDimensions, has taken its platform offline. Huntress saw customer application secrets abused in 18 Microsoft 365 or Google Workspace tenants. Attackers used the secrets to get tokens for Dataverse, Azure Resource Manager, and Microsoft Graph. In one tenant, they added six secrets across three apps. Customers should remove the Entra ID client secret, review app sign-in activity, and check owner MFA.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
    },
    {
     "newsletter": "infosec",
@@ -756,18 +756,6 @@
     "newsletter": "infosec",
     "date": "2026-12-23",
     "section": "Launches & Tools",
-    "title": "Percival: Free Security Scanner for Vibe-Coded and AI-Built Apps",
-    "url": "https://percivalhq.dev?utm_source=tldrinfosec",
-    "summary": "Percival is a free, local security scanner that tests a private copy of an AI-built app for vulnerabilities. It can retest after a coding agent applies fixes. Scans don't need an account or API key, do not upload code, and use only GET, HEAD, and OPTIONS requests. Its makers recommend scanning against a local or staging database rather than production.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://percivalhq.dev/"
-   },
-   {
-    "newsletter": "infosec",
-    "date": "2026-12-23",
-    "section": "Launches & Tools",
     "title": "GPT-6.2 Cyber Is Really Good at Make-Me-Root Exploit Chains",
     "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047?utm_source=tldrinfosec",
     "summary": "OpenAI released GPT-6.2 Cyber to select Daybreak Red customers. It chained six vulnerabilities across kernel and userspace in an unnamed vendor's appliance firmware with the chain giving a remote attacker root without credentials. It reached code execution in Chrome's renderer in 82.7 percent of ExploitBench Plus cases while Gemini Titanium managed 63.5 percent.",
@@ -787,6 +775,18 @@
     "kind": "github repo",
     "sponsored": false,
     "key": "https://github.com/skyhook-io/redact"
+   },
+   {
+    "newsletter": "infosec",
+    "date": "2026-12-23",
+    "section": "Launches & Tools",
+    "title": "Percival: Free Security Scanner for Vibe-Coded and AI-Built Apps",
+    "url": "https://percivalhq.dev?utm_source=tldrinfosec",
+    "summary": "Percival is a free, local security scanner that tests a private copy of an AI-built app for vulnerabilities. It can retest after a coding agent applies fixes. Scans don't need an account or API key, do not upload code, and use only GET, HEAD, and OPTIONS requests. Its makers recommend scanning against a local or staging database rather than production.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://percivalhq.dev/"
    },
    {
     "newsletter": "infosec",
@@ -1192,18 +1192,6 @@
     "newsletter": "design",
     "date": "2026-12-23",
     "section": "Quick Links",
-    "title": "Terminal Design Solutions: Design Used for Exclusion",
-    "url": "https://designwanted.com/terminal-design-solutions-hostile-architecture/?utm_source=tldrdesign",
-    "summary": "Terminal Design Solutions presents brightly colored aluminum street furniture whose discomfort is intentional, with benches designed to discourage sitting.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://designwanted.com/terminal-design-solutions-hostile-architecture"
-   },
-   {
-    "newsletter": "design",
-    "date": "2026-12-23",
-    "section": "Quick Links",
     "title": "Visualizing Code Helps a Lot",
     "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot?utm_source=tldrdesign",
     "summary": "Atlas, a Claude plugin, replaces exhausting LLM text dumps with a map of a codebase's containers and the relationships between them.",
@@ -1211,6 +1199,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+   },
+   {
+    "newsletter": "design",
+    "date": "2026-12-23",
+    "section": "Quick Links",
+    "title": "Terminal Design Solutions: Design Used for Exclusion",
+    "url": "https://designwanted.com/terminal-design-solutions-hostile-architecture/?utm_source=tldrdesign",
+    "summary": "Terminal Design Solutions presents brightly colored aluminum street furniture whose discomfort is intentional, with benches designed to discourage sitting.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://designwanted.com/terminal-design-solutions-hostile-architecture"
    }
   ],
   "marketing": [
@@ -1388,18 +1388,6 @@
     "newsletter": "founders",
     "date": "2026-12-23",
     "section": "Headlines & Trends",
-    "title": "What did the agents actually ship?",
-    "url": "https://buildingandexploring.substack.com/p/what-did-the-agents-actually-ship?utm_source=tldrfounders",
-    "summary": "Michael Spragg reviews a year of agentic coding write-ups and starts with a meetup where fewer than 10% of the room had given an agent access to anything that mattered. The three late-2026 accounts he lands on are the evidence: Stripe's Minions went from about 1,300 merged pull requests a week in February to roughly 9,000 by November, close to 20% of all pull requests, and Slack's internal agent Speck merged over 5,000 in the first week of December, more than half the total. He also tracks which tools the stories named, with Claude Code in 8 of 2025's 21 accounts against Cursor's 6.",
-    "read_minutes": 12,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://buildingandexploring.substack.com/p/what-did-the-agents-actually-ship"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-23",
-    "section": "Headlines & Trends",
     "title": "AI psychosis: how do you build for ten years when AI eats your work in six-month steps?",
     "url": "https://amongstfamilies.substack.com/p/ai-psychosis-how-do-you-build-for?utm_source=tldrfounders",
     "summary": "What does it mean to build for a decade when the ground moves every six months? The old equation of smarts plus ten years of work no longer holds. The answer is less about predicting the next model than about designing a company that can be rebuilt around it.",
@@ -1407,6 +1395,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://amongstfamilies.substack.com/p/ai-psychosis-how-do-you-build-for"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-23",
+    "section": "Headlines & Trends",
+    "title": "What did the agents actually ship?",
+    "url": "https://buildingandexploring.substack.com/p/what-did-the-agents-actually-ship?utm_source=tldrfounders",
+    "summary": "Michael Spragg reviews a year of agentic coding write-ups and starts with a meetup where fewer than 10% of the room had given an agent access to anything that mattered. The three late-2026 accounts he lands on are the evidence: Stripe's Minions went from about 1,300 merged pull requests a week in February to roughly 9,000 by November, close to 20% of all pull requests, and Slack's internal agent Speck merged over 5,000 in the first week of December, more than half the total. He also tracks which tools the stories named, with Claude Code in 8 of 2025's 21 accounts against Cursor's 6.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://buildingandexploring.substack.com/p/what-did-the-agents-actually-ship"
    },
    {
     "newsletter": "founders",
@@ -1484,18 +1484,6 @@
     "newsletter": "founders",
     "date": "2026-12-23",
     "section": "Miscellaneous",
-    "title": "Stakeholder Inclusion",
-    "url": "https://blog.ravi-mehta.com/p/stakeholder-inclusion?utm_source=tldrfounders",
-    "summary": "Stakeholder inclusion is the ability to build relations with the right stakeholders, understand their requirements, and create the alignment needed to deliver the best possible product. The trick is to bring the right people into the loop without having too many cooks in the kitchen. Find out what they see, what they need, and what worries them. The goal of stakeholder inclusion is alignment, not consensus, which means everyone understands and is willing to support the decision, even if they don't agree with it.",
-    "read_minutes": 23,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.ravi-mehta.com/p/stakeholder-inclusion"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-23",
-    "section": "Miscellaneous",
     "title": "An hour saved is not a pound earned",
     "url": "https://matthopkins.com/business/ai-hours-saved-not-money-earned?utm_source=tldrfounders",
     "summary": "AI can save your team hours without saving your company money. In one example, AI cuts the time needed to make 40 client reports from 80 hours to 20. However, a senior person's 30-minute review of each report takes back 20 hours, leaving 40 saved. For an agency founder, those hours can help the bottom line if used to take on more work or delay a hire. Time saved is not profit by itself.",
@@ -1503,6 +1491,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://matthopkins.com/business/ai-hours-saved-not-money-earned"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-23",
+    "section": "Miscellaneous",
+    "title": "Stakeholder Inclusion",
+    "url": "https://blog.ravi-mehta.com/p/stakeholder-inclusion?utm_source=tldrfounders",
+    "summary": "Stakeholder inclusion is the ability to build relations with the right stakeholders, understand their requirements, and create the alignment needed to deliver the best possible product. The trick is to bring the right people into the loop without having too many cooks in the kitchen. Find out what they see, what they need, and what worries them. The goal of stakeholder inclusion is alignment, not consensus, which means everyone understands and is willing to support the decision, even if they don't agree with it.",
+    "read_minutes": 23,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.ravi-mehta.com/p/stakeholder-inclusion"
    },
    {
     "newsletter": "founders",
@@ -1532,18 +1532,6 @@
     "newsletter": "founders",
     "date": "2026-12-23",
     "section": "Quick Links",
-    "title": "When it breaks…",
-    "url": "https://seths.blog/2026/12/when-it-breaks?utm_source=tldrfounders",
-    "summary": "A reminder to plan and budget for the moments your product or service fails.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://seths.blog/2026/12/when-it-breaks"
-   },
-   {
-    "newsletter": "founders",
-    "date": "2026-12-23",
-    "section": "Quick Links",
     "title": "AI lead qualification: what my agents can judge about a lead, and what they can't",
     "url": "https://otsokarvinen.fi/blog/ai-lead-qualification?utm_source=tldrfounders",
     "summary": "A guide to using AI to research sales leads before a call, and where it still falls short.",
@@ -1563,6 +1551,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://kellblog.com/sure-theyre-both-in-the-icp-but-are-they-in-the-same-market"
+   },
+   {
+    "newsletter": "founders",
+    "date": "2026-12-23",
+    "section": "Quick Links",
+    "title": "When it breaks…",
+    "url": "https://seths.blog/2026/12/when-it-breaks?utm_source=tldrfounders",
+    "summary": "A reminder to plan and budget for the moments your product or service fails.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://seths.blog/2026/12/when-it-breaks"
    }
   ],
   "crypto": [
@@ -1618,18 +1618,6 @@
     "newsletter": "crypto",
     "date": "2026-12-23",
     "section": "Guides & Resources",
-    "title": "ETH Fell 75%. Big Money Still Added About 3 Million ETH",
-    "url": "https://threadreaderapp.com/thread/2134687890089152629.html?utm_source=tldrcrypto",
-    "summary": "ETH dropped 75% from its $4,955.90 peak on August 24, 2025, to a $1,240.75 low on December 5, 2026, yet US spot ETH ETFs kept $10.62B in cumulative net inflows as of December 18, equal to 70% of their $15.11B October 2025 peak. Over the same stretch, ETH treasury firm Bitmine (BMNR) expanded its holdings 3.6x from 1,713,899 ETH to 6,109,405 ETH (4.99% of supply, with 5,227,037 ETH staked), offsetting an estimated 1.35M ETH in ETF outflows for a net addition of about 3.04M ETH. One risk stands out in the filings: Bitmine sits 5,595 ETH short of its 6,115,000 ETH 5% cap, and its pace slowed from 101,901 ETH in late April to 7,578 ETH last week.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2134687890089152629.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-23",
-    "section": "Guides & Resources",
     "title": "Bitcoin Needs No Rushed Post-Quantum Upgrade While Satoshi's 1.1M BTC Holds",
     "url": "https://threadreaderapp.com/thread/2134680474912236026.html?utm_source=tldrcrypto",
     "summary": "Satoshi Nakamoto's stash of about 1.1M BTC, valued near $50B across 21,954 public keys, has remained unbroken for almost 18 years, acting as Bitcoin's largest cryptographic bounty and warning beacon. Citing physical energy limits and economics, Michael Saylor wrote that classical computers cannot break Bitcoin's cryptography while practical quantum threats remain theoretical. He urged Bitcoin developers to avoid panic-driven hard forks and instead favor optional, non-hard-fork post-quantum additions.",
@@ -1637,6 +1625,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2134680474912236026.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-23",
+    "section": "Guides & Resources",
+    "title": "ETH Fell 75%. Big Money Still Added About 3 Million ETH",
+    "url": "https://threadreaderapp.com/thread/2134687890089152629.html?utm_source=tldrcrypto",
+    "summary": "ETH dropped 75% from its $4,955.90 peak on August 24, 2025, to a $1,240.75 low on December 5, 2026, yet US spot ETH ETFs kept $10.62B in cumulative net inflows as of December 18, equal to 70% of their $15.11B October 2025 peak. Over the same stretch, ETH treasury firm Bitmine (BMNR) expanded its holdings 3.6x from 1,713,899 ETH to 6,109,405 ETH (4.99% of supply, with 5,227,037 ETH staked), offsetting an estimated 1.35M ETH in ETF outflows for a net addition of about 3.04M ETH. One risk stands out in the filings: Bitmine sits 5,595 ETH short of its 6,115,000 ETH 5% cap, and its pace slowed from 101,901 ETH in late April to 7,578 ETH last week.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2134687890089152629.html"
    },
    {
     "newsletter": "crypto",
@@ -1800,18 +1800,6 @@
     "newsletter": "it",
     "date": "2026-12-23",
     "section": "Launches & Partnerships",
-    "title": "Box expands Claude integration for enterprise workflows",
-    "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/box-adds-anthropic-plugin-to-let-agents-into-enterprises?utm_source=tldrit",
-    "summary": "Box has expanded its partnership with Anthropic to let authorized AI agents access, review, and create enterprise content directly through Claude. The updated plugin supports multi-step workflows through the Model Context Protocol.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://itpro.com/artificial-intelligence/agentic-ai/box-adds-anthropic-plugin-to-let-agents-into-enterprises"
-   },
-   {
-    "newsletter": "it",
-    "date": "2026-12-23",
-    "section": "Launches & Partnerships",
     "title": "Introducing Verified ZDR",
     "url": "https://openrouter.ai/blog/announcements/verified-zdr/?utm_source=tldrit",
     "summary": "OpenRouter is launching Verified ZDR, a new tier that routes requests only to providers meeting additional data-retention safeguards. The service is available across 127 models at launch. Providers qualify through quarterly independent audits or a stringent third-party risk review, with continuous testing also applied to every Verified endpoint.",
@@ -1835,14 +1823,14 @@
    {
     "newsletter": "it",
     "date": "2026-12-23",
-    "section": "Miscellaneous",
-    "title": "Google launches one million AI sandboxes in under 28 seconds",
-    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month?utm_source=tldrit",
-    "summary": "Google Cloud demonstrated one million concurrent sandboxes launching in under 28 seconds on a single Kubernetes cluster without failures. GKE customers can also now scale clusters to 5,000 nodes without filing a support ticket.",
-    "read_minutes": 6,
+    "section": "Launches & Partnerships",
+    "title": "Box expands Claude integration for enterprise workflows",
+    "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/box-adds-anthropic-plugin-to-let-agents-into-enterprises?utm_source=tldrit",
+    "summary": "Box has expanded its partnership with Anthropic to let authorized AI agents access, review, and create enterprise content directly through Claude. The updated plugin supports multi-step workflows through the Model Context Protocol.",
+    "read_minutes": 3,
     "kind": null,
     "sponsored": false,
-    "key": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month"
+    "key": "https://itpro.com/artificial-intelligence/agentic-ai/box-adds-anthropic-plugin-to-let-agents-into-enterprises"
    },
    {
     "newsletter": "it",
@@ -1867,6 +1855,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action"
+   },
+   {
+    "newsletter": "it",
+    "date": "2026-12-23",
+    "section": "Miscellaneous",
+    "title": "Google launches one million AI sandboxes in under 28 seconds",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month?utm_source=tldrit",
+    "summary": "Google Cloud demonstrated one million concurrent sandboxes launching in under 28 seconds on a single Kubernetes cluster without failures. GKE customers can also now scale clusters to 5,000 nodes without filing a support ticket.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month"
    },
    {
     "newsletter": "it",
@@ -1922,18 +1922,6 @@
     "newsletter": "hardware",
     "date": "2026-12-23",
     "section": "Engineering and Applications",
-    "title": "AMD EPYC 9006 SP8 server CPUs now in production",
-    "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html?utm_source=tldrhardware",
-    "summary": "AMD says its EPYC 9006 SP8 server CPUs are in production, with the lead 128-core part ready and partner platforms shipping in the first half of 2027. The Zen 6 line runs 8 to 128 cores at 130W to 400W, carries up to 128 PCIe Gen 6 lanes per socket, and supports DDR5-8000 or MRDIMM-12800, which AMD puts at up to 33% more peak memory bandwidth per socket than EPYC 9005 on DDR5-6400. AMD pitches a dual-socket 9746 at up to 50% more performance per server dollar than a dual Xeon 6980P, and markets the thread density for CPU-based agent sandboxes.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
-   },
-   {
-    "newsletter": "hardware",
-    "date": "2026-12-23",
-    "section": "Engineering and Applications",
     "title": "Figure's \"Loop\" Runs Real-World RL Across 400 Humanoids Under One Roof",
     "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale?utm_source=tldrhardware",
     "summary": "Figure built a facility where 400 of its humanoids wash dishes and load dishwashers around the clock. Every five minutes, each robot uploads its successes and failures to a shared store. Figure fine-tunes its largest models on that data and pushes the updated policies back over the air. Groups of robots can A/B test learning algorithms and reward schemes, and the identical stations give enough statistical power to separate real gains from noise.",
@@ -1941,6 +1929,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+   },
+   {
+    "newsletter": "hardware",
+    "date": "2026-12-23",
+    "section": "Engineering and Applications",
+    "title": "AMD EPYC 9006 SP8 server CPUs now in production",
+    "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html?utm_source=tldrhardware",
+    "summary": "AMD says its EPYC 9006 SP8 server CPUs are in production, with the lead 128-core part ready and partner platforms shipping in the first half of 2027. The Zen 6 line runs 8 to 128 cores at 130W to 400W, carries up to 128 PCIe Gen 6 lanes per socket, and supports DDR5-8000 or MRDIMM-12800, which AMD puts at up to 33% more peak memory bandwidth per socket than EPYC 9005 on DDR5-6400. AMD pitches a dual-socket 9746 at up to 50% more performance per server dollar than a dual Xeon 6980P, and markets the thread density for CPU-based agent sandboxes.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
    },
    {
     "newsletter": "hardware",
