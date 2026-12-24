@@ -1594,18 +1594,6 @@
     "newsletter": "crypto",
     "date": "2026-12-23",
     "section": "Innovation & Launches",
-    "title": "How MegaETH's Inference Market Stacks Up",
-    "url": "https://threadreaderapp.com/thread/2133784101480022399.html?utm_source=tldrcrypto",
-    "summary": "MEGA, the organization once known as the MegaETH Foundation, launched Gray, an AI inference market where anonymous sellers offer Claude, GPT, and DeepSeek models through one account at a 5% platform fee. Gray's optional desktop app scrubs passwords, keys, and personal data on a user's machine before routing prompts through a sealed gateway, and offers 60% to 80% discounts off list prices across nine Claude and GPT models, including Claude Opus 5.5 at $1.19 per million input tokens versus $1.84 on rival AntSeed and $4 from Anthropic. Most of Gray's discounts come from a single seller, and MEGA still controls fraud rulings and holds seller earnings. Alongside Gray, MegaETH unveiled ChipIn, an onchain market for financing and reselling GPU-time contracts.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2133784101480022399.html"
-   },
-   {
-    "newsletter": "crypto",
-    "date": "2026-12-23",
-    "section": "Innovation & Launches",
     "title": "MoonPay says cards complete its stablecoin stack for neobanks",
     "url": "https://threadreaderapp.com/thread/2135425966038004092.html?utm_source=tldrcrypto",
     "summary": "MoonPay Cards was the missing piece of a single-integration stack: on- and off-ramps with virtual accounts, embedded wallets and trading, branded stablecoins, and now Visa cards run end to end by MoonPay. Flutterwave, Mesh, SquareFi, and Nuvion are the first card partners. Volume across Visa's 225+ stablecoin card programs is up almost 200% year over year, and card usage isn't tied to BTC or stock prices.",
@@ -1613,6 +1601,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2135425966038004092.html"
+   },
+   {
+    "newsletter": "crypto",
+    "date": "2026-12-23",
+    "section": "Innovation & Launches",
+    "title": "How MegaETH's Inference Market Stacks Up",
+    "url": "https://threadreaderapp.com/thread/2133784101480022399.html?utm_source=tldrcrypto",
+    "summary": "MEGA, the organization once known as the MegaETH Foundation, launched Gray, an AI inference market where anonymous sellers offer Claude, GPT, and DeepSeek models through one account at a 5% platform fee. Gray's optional desktop app scrubs passwords, keys, and personal data on a user's machine before routing prompts through a sealed gateway, and offers 60% to 80% discounts off list prices across nine Claude and GPT models, including Claude Opus 5.5 at $1.19 per million input tokens versus $1.84 on rival AntSeed and $4 from Anthropic. Most of Gray's discounts come from a single seller, and MEGA still controls fraud rulings and holds seller earnings. Alongside Gray, MegaETH unveiled ChipIn, an onchain market for financing and reselling GPU-time contracts.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2133784101480022399.html"
    },
    {
     "newsletter": "crypto",
