@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-24",
+ "issues": {
+  "tech": [
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "",
+    "title": "You own chip stocks. An export rule changed overnight. Would you know by morning?",
+    "url": "https://join.sabcor.co/?utm_source=tldr&utm_medium=newsletter&utm_campaign=Primary12242026&utm_content=header_you_own_chip&utm_term=2026-12-24_tldr",
+    "summary": "Most investors find out from the price. SABCOR INDEX tracks world events as they break and matches them to your holdings in My Exposure. If an event is likely to affect a position you own, you get one alert, with the reasoning, before the market opens. No noise, no predictions. Christmas offer: lifetime access for $699, paid once, instead of $990 a year. Ends December 31. Try the free demo.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://join.sabcor.co/"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Big Tech & Startups",
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer?utm_source=tldrnewsletter",
+    "summary": "Tesla has delivered its first Cybercab to an external customer. The company is selling the two-seater robotaxi, which lacks a steering wheel or pedals, to select private buyers for $29,990, with an additional $299 monthly subscription. The vehicles can only operate in restricted areas. Federal regulators are still investigating whether the Cybercab meets vehicle safety standards.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Big Tech & Startups",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/?utm_source=tldrnewsletter",
+    "summary": "OpenAI CEO Sam Altman has called on the US government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. Other AI company leaders have also agreed that it is necessary to slow the pace of AI advancement, but note that doing so will require coordination among frontier labs and global governments. Altman's proposed agency would oversee the most capable AI labs and ensure that their systems abide by common capability limits and meet safety case requirements. The agency would eventually place limits on how smart AI can be relative to people to ensure that people stay in control of the future.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Science & Futuristic Technology",
+    "title": "Neuralink Completes First Surgery of LINK Pivotal Study",
+    "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/?utm_source=tldrnewsletter",
+    "summary": "The first participant in Neuralink's LINK Pivotal study has received their implant. The study will work with participants with amyotrophic lateral sclerosis (ALS) to explore how telepathic computer control can help restore independence in their daily lives. The procedure was performed by surgeons at The Miami Project to Cure Paralysis and the Department of Neurological Surgery at the University of Miami Miller School of Medicine.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Science & Futuristic Technology",
+    "title": "The strange death of intellectual life",
+    "url": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual?utm_source=tldrnewsletter",
+    "summary": "AI will deplete and eventually destroy human intellectual life. Models keep improving at a rate that surpasses some of the most bullish forecasts. The technology's impacts on the fields of software development and mathematics have been devastating. The pursuit of human excellence is shuddering to a halt, and it is perplexing how some prominent intellectuals seem indifferent or are even celebrating our impending intellectual obsolescence.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://aporiamagazine.com/p/the-strange-death-of-intellectual"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Programming, Design & Data Science",
+    "title": "Put your product in front of 8 million tech professionals. Preview your ad first.",
+    "url": "https://advertise.tldr.tech/ad-builder/?utm_source=tldr&utm_medium=newsletter&utm_campaign=secondary12242026&sp=lblfe4Zq_J_rWVl0ExXOtb1x",
+    "summary": "Enter your website, pick who you want to reach and choose your goal, from pipeline to event sign-ups. Our Ad Builder writes your ad and shows it in a real TLDR issue, so you see it as readers will. Get pricing and book your campaign there too.",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://advertise.tldr.tech/ad-builder"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Programming, Design & Data Science",
+    "title": "The future of frontend will be malleable software",
+    "url": "https://alexop.dev/posts/the-future-of-frontends/?utm_source=tldrnewsletter",
+    "summary": "Malleable software is software that users can add features to. This allows customers to build custom features that the developer never thought of adding. This post looks at how this idea could be implemented in a web store. It shows how developers can go straight from a customer conversation to a working change using a software factory.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://alexop.dev/posts/the-future-of-frontends"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Programming, Design & Data Science",
+    "title": "My favorite software in 2026",
+    "url": "https://luke.hsiao.dev/blog/favorite-software-2026/?utm_source=tldrnewsletter",
+    "summary": "Engineers are always refining the tools in their toolboxes. This post contains a list of tools recommended by Luke Hsiao, a software engineer who has previously worked at Google and Nvidia. He writes a similar post every year. This year's theme is agent-era tooling.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://luke.hsiao.dev/blog/favorite-software-2026"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Miscellaneous",
+    "title": "Field Notes on Amazon's Writing Culture, Six-Month Update",
+    "url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/?utm_source=tldrnewsletter",
+    "summary": "AI adoption has not resulted in the production cornucopia that AI labs have promised. Speed is not a substitute for quality in decision-making outcomes. This applies even more so in the knowledge labor space. Workplace slop and its cognitive effects put everyone into decision debt as poorly informed and insufficiently thought-through decisions compound. This drives a negative flywheel where a saturated information environment drives poor engagement with work products, which drives lower-quality work products, which then feeds into further poor engagement.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Miscellaneous",
+    "title": "Capabilities, replacement, and power",
+    "url": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power?utm_source=tldrnewsletter",
+    "summary": "Capability is the wrong lens through which to consider replacement. It really depends on who has a say in shaping the outcomes of cognitive work and who is merely subject to it. AI systems can already do most of the cognitive work that humans do today. Discussions of capability and replacement are inescapably tied to politics.",
+    "read_minutes": 28,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Quick Links",
+    "title": "fframes",
+    "url": "https://github.com/dmtrKovalenko/fframes?utm_source=tldrnewsletter",
+    "summary": "fframes is a framework for rendering videos from code where every frame is an SVG tree returned by a Rust function.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/dmtrKovalenko/fframes"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Quick Links",
+    "title": "My skills were getting in the way",
+    "url": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way?utm_source=tldrnewsletter",
+    "summary": "A lot of older skills and rules made for previous generations of AI models are now obsolete and may actually be getting in the way.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Quick Links",
+    "title": "AI Labs Are Fighting Commoditization (With Politics)",
+    "url": "https://weightythoughts.com/p/ai-labs-are-fighting-commoditization?utm_source=tldrnewsletter",
+    "summary": "AI labs are trying to secure their own future at the cost of a worse future for society overall.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://weightythoughts.com/p/ai-labs-are-fighting-commoditization"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Quick Links",
+    "title": "Words are Power, Words are Code",
+    "url": "https://docs.google.com/document/d/1cF24Rja1ZaV03KUS27XVI4jzGfe7lCC5ObUg7FZ5gek/edit?tab=t.h8ahs57343en#heading=h.pjusd1iqfkkw&utm_source=tldrnewsletter",
+    "summary": "Valuable people are getting better at ignoring AI-generated slop.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://docs.google.com/document/d/1cF24Rja1ZaV03KUS27XVI4jzGfe7lCC5ObUg7FZ5gek/edit?tab=t.h8ahs57343en"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Quick Links",
+    "title": "On AI Reverse Engineering",
+    "url": "https://blog.mozilla.ai/on-ai-reverse-engineering?utm_source=tldrnewsletter",
+    "summary": "It is possible to do reverse engineering with local models like Inkling 2 Mini or Qwen4-35B-A3B.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.mozilla.ai/on-ai-reverse-engineering"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-24",
+    "section": "Quick Links",
+    "title": "How we moved from AWS to Hetzner in three weeks",
+    "url": "https://eaternity.org/blog/aws-to-hetzner-in-three-weeks/?utm_source=tldrnewsletter",
+    "summary": "Eaternity's move from AWS to Hetzner will save an estimated 84% on its bill.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://eaternity.org/blog/aws-to-hetzner-in-three-weeks"
+   }
+  ]
+ }
+}
