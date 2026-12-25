@@ -102,30 +102,6 @@
     "newsletter": "tech",
     "date": "2026-12-25",
     "section": "Quick Links",
-    "title": "Why isn't there a Spotify for movies?",
-    "url": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/?utm_source=tldrnewsletter",
-    "summary": "Wianu is a macOS app that brings together streaming services in one place with a watch list, a shared Continue Watching section, and a search that shows where a particular movie or TV show is available.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://timwehrle.de/writing/why-isnt-there-a-spotify-for-movies"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-25",
-    "section": "Quick Links",
-    "title": "Amazon Made One of the Year's Buzziest Movies—Then Refused to Release It",
-    "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
-    "summary": "Amazon CEO Andy Jassy told Amazon Studios to get rid of a film it made about Sam Altman, the CEO of OpenAI, an important partner company, because it portrayed him as dishonest and manipulative.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-25",
-    "section": "Quick Links",
     "title": "Meta staff warned its AI could cost publishers traffic, filing says",
     "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing?utm_source=tldrnewsletter",
     "summary": "Meta's staff are aware that the company is profiting from publishers' content without sharing the benefits.",
@@ -169,6 +145,30 @@
     "kind": null,
     "sponsored": false,
     "key": "https://manton.org/2026/12/24/the-app-store-and-the.html"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "Why isn't there a Spotify for movies?",
+    "url": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/?utm_source=tldrnewsletter",
+    "summary": "Wianu is a macOS app that brings together streaming services in one place with a watch list, a shared Continue Watching section, and a search that shows where a particular movie or TV show is available.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://timwehrle.de/writing/why-isnt-there-a-spotify-for-movies"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "Amazon Made One of the Year's Buzziest Movies—Then Refused to Release It",
+    "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
+    "summary": "Amazon CEO Andy Jassy told Amazon Studios to get rid of a film it made about Sam Altman, the CEO of OpenAI, an important partner company, because it portrayed him as dishonest and manipulative.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink"
    }
   ],
   "ai": [
