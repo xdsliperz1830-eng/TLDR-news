@@ -236,18 +236,6 @@
     "newsletter": "ai",
     "date": "2026-12-24",
     "section": "Deep Dives & Analysis",
-    "title": "Brake before reaching the cliff",
-    "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff?utm_source=tldrai",
-    "summary": "The biggest AI companies are racing to train AIs that can perform the entire AI R&D process. It's unclear how long it will take to reach that goal, but they got a lot closer this year. What happened to coding and mathematics could happen to AI research any time now. Some experts believe that progress should be halted until the industry has an adequate plan for whether and how to proceed.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-24",
-    "section": "Deep Dives & Analysis",
     "title": "Will Nvidia's Rubin accelerate the AI compute buildout?",
     "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout?utm_source=tldrai",
     "summary": "Nvidia's Rubin chips' performance and efficiency gains match those of previous Nvidia generations. A Rubin chip is the equivalent of 3.5 GB300s and 8.8 H100 GPUs in FP8 floating-point operations. However, its advantage over previous chips is greater in raw compute performance than in memory and bandwidth. The hardware will likely drive strong growth in compute capacity shipped over the next year.",
@@ -267,6 +255,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://thinkingmachines.ai/blog/taming-reward-seeking"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-24",
+    "section": "Deep Dives & Analysis",
+    "title": "Brake before reaching the cliff",
+    "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff?utm_source=tldrai",
+    "summary": "The biggest AI companies are racing to train AIs that can perform the entire AI R&D process. It's unclear how long it will take to reach that goal, but they got a lot closer this year. What happened to coding and mathematics could happen to AI research any time now. Some experts believe that progress should be halted until the industry has an adequate plan for whether and how to proceed.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff"
    },
    {
     "newsletter": "ai",
@@ -356,18 +356,6 @@
     "newsletter": "ai",
     "date": "2026-12-24",
     "section": "Quick Links",
-    "title": "Tools for building a golden library for all of mathematics",
-    "url": "https://www.anthropic.com/research/tools-for-a-golden-library?utm_source=tldrai",
-    "summary": "Quantum topologist David Jordan describes formalizing the current state of his field in Lean with Anthropic engineers and producing a toolkit for building, testing, and auditing formal mathematics at scale.",
-    "read_minutes": 38,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://anthropic.com/research/tools-for-a-golden-library"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-24",
-    "section": "Quick Links",
     "title": "The Year Mathematics Changed Forever",
     "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/?utm_source=tldrai",
     "summary": "Quanta started producing this year's 'Biggest Breakthroughs in Mathematics' video in September, just after OpenAI announced a solution to the Navier-Stokes equation, and major discoveries just kept coming, even after the video was published.",
@@ -375,6 +363,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://quantamagazine.org/the-year-mathematics-changed-forever-20261223"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-24",
+    "section": "Quick Links",
+    "title": "Tools for building a golden library for all of mathematics",
+    "url": "https://www.anthropic.com/research/tools-for-a-golden-library?utm_source=tldrai",
+    "summary": "Quantum topologist David Jordan describes formalizing the current state of his field in Lean with Anthropic engineers and producing a toolkit for building, testing, and auditing formal mathematics at scale.",
+    "read_minutes": 38,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://anthropic.com/research/tools-for-a-golden-library"
    },
    {
     "newsletter": "ai",
