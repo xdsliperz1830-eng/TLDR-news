@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-25",
+ "issues": {
+  "tech": [
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Big Tech & Startups",
+    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+    "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other&utm_source=tldrnewsletter",
+    "summary": "Billions of dollars' worth of debt collateralized by GPU chips is currently being sold on public markets and held by institutional investors and pension funds. The viability of these loans broadly depends on whether the GPU chips that underpin them maintain their value when sold on secondary markets. If they do not, many could be left holding worthless bonds. There is still sharp demand for secondhand chips, but many of the secondary-market deals that inspire optimism are for small amounts of GPUs.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Big Tech & Startups",
+    "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A&utm_source=tldrnewsletter",
+    "summary": "OpenAI has resumed the internal use of an experimental model that it stopped due to safety concerns. The company has added new safety checks and will resume using the model under tighter restrictions. The incident adds to concerns that the top AI developers are building a technology that they can't predict or fully control. Lawmakers and AI employees have called for tech firms to slow the pace of development and take greater precautions to prevent their systems from causing catastrophic harm.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Science & Futuristic Technology",
+    "title": "One of the most intricate planetary missions ever stung by its own complexity",
+    "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/?utm_source=tldrnewsletter",
+    "summary": "BepiColombo, the second robotic mission to enter orbit around Mercury, has reached its destination after a quarter century of development and interplanetary flight time. The dual-spacecraft mission will study Mercury's landscapes, surface composition, and atmosphere. One of the orbiters failed to jettison its sunshield. Fortunately, most of the orbiter's science instruments are on the opposite side of the spacecraft. The European Space Agency is working to establish a new course of action and will provide an update by mid-January at the latest.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Science & Futuristic Technology",
+    "title": "Humanoid Robots Take a Step Back From Legs",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot?utm_source=tldrnewsletter",
+    "summary": "Some robotics companies are building robots with human-like upper bodies and wheeled bases instead of legs and feet due to the cost and complexity of developing legged robots. Legged robots are more versatile but require larger batteries and are inherently unstable. Wheeled robots are well-suited to predictable environments like factories and warehouses. The capability trade-off could yield more near-term scalability.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Programming, Design & Data Science",
+    "title": "Can we “prove” a browser spec?",
+    "url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/?utm_source=tldrnewsletter",
+    "summary": "Browsers are incredibly meticulously documented and rigorously defined software projects. Formalizing these specs can reveal odd edge cases, new browser bugs, and inconsistencies in the spec itself. A developer tried formalizing the spec in IndexedDB with Claude and found several browser bugs and spec inconsistencies. Some of the bugs were already known, and many were low-severity.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Programming, Design & Data Science",
+    "title": "Rust in 2027: Runtime safety as the new normal",
+    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/?utm_source=tldrnewsletter",
+    "summary": "Rust's goal in 2027 should be to make proven runtime safety the new normal. This is a much higher level of safety than what the language currently guarantees. This post looks at runtime safety and what is currently possible with tools. Whether the Rust community should just pick an existing tool or implement changes within the language is still up for debate.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Miscellaneous",
+    "title": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns",
+    "url": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink?utm_source=tldrnewsletter",
+    "summary": "President Trump plans to sign legislation to restrict the export of advanced chips to US adversaries. The President has previously shared reservations about the bill, saying it would harm the US chip industry and potentially trigger a trade war with China. He says the US wants to sell chips around the world, but also wants to guard the country's elite chips. The US and China recently announced a six-month extension of a trade truce that is narrowly focused on trade and doesn't cover export controls.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Miscellaneous",
+    "title": "The best marketing I saw in December was fonts",
+    "url": "https://clementrog.com/marketing-2027?utm_source=tldrnewsletter",
+    "summary": "Several people recently released custom fonts with novel features, like the ability to highlight spam-like phrases in text. These fonts were released on personal accounts, but those people all had a company behind them. People who use Vercel write code - someone there made a font that colors it; Resend sends emails - someone there made a font that looks for spam; and Context.dev gives web pages to AI agents - its font looks for what AI writes too often. The releases weren't tied to company accounts, but people who like the fonts will look up who made them.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://clementrog.com/marketing-2027"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "The App Store and the end of software scarcity",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html?utm_source=tldrnewsletter",
+    "summary": "The App Store needs to be reinvented for the AI era as the cost of development is going to plummet, and the market for commercial apps is about to implode.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://manton.org/2026/12/24/the-app-store-and-the.html"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "Why isn't there a Spotify for movies?",
+    "url": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/?utm_source=tldrnewsletter",
+    "summary": "Wianu is a macOS app that brings together streaming services in one place with a watch list, a shared Continue Watching section, and a search that shows where a particular movie or TV show is available.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://timwehrle.de/writing/why-isnt-there-a-spotify-for-movies"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "Amazon Made One of the Year's Buzziest Movies—Then Refused to Release It",
+    "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
+    "summary": "Amazon CEO Andy Jassy told Amazon Studios to get rid of a film it made about Sam Altman, the CEO of OpenAI, an important partner company, because it portrayed him as dishonest and manipulative.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&reflink=desktopwebshare_permalink"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "Meta staff warned its AI could cost publishers traffic, filing says",
+    "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing?utm_source=tldrnewsletter",
+    "summary": "Meta's staff are aware that the company is profiting from publishers' content without sharing the benefits.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "Your job is to automate",
+    "url": "https://flaviocopes.com/your-job-is-to-automate/?utm_source=tldrnewsletter",
+    "summary": "Software has always been about automating manual work for other people.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://flaviocopes.com/your-job-is-to-automate"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "Open source, by invitation",
+    "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/?utm_source=tldrnewsletter",
+    "summary": "More and more open source projects are moving to a 'not open-contribution' setup.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://lemire.me/blog/2026/12/24/open-source-by-invitation"
+   }
+  ]
+ }
+}
