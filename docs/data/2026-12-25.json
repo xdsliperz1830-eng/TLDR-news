@@ -102,18 +102,6 @@
     "newsletter": "tech",
     "date": "2026-12-25",
     "section": "Quick Links",
-    "title": "The App Store and the end of software scarcity",
-    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html?utm_source=tldrnewsletter",
-    "summary": "The App Store needs to be reinvented for the AI era as the cost of development is going to plummet, and the market for commercial apps is about to implode.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://manton.org/2026/12/24/the-app-store-and-the.html"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-25",
-    "section": "Quick Links",
     "title": "Why isn't there a Spotify for movies?",
     "url": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/?utm_source=tldrnewsletter",
     "summary": "Wianu is a macOS app that brings together streaming services in one place with a watch list, a shared Continue Watching section, and a search that shows where a particular movie or TV show is available.",
@@ -169,6 +157,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://lemire.me/blog/2026/12/24/open-source-by-invitation"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-25",
+    "section": "Quick Links",
+    "title": "The App Store and the end of software scarcity",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html?utm_source=tldrnewsletter",
+    "summary": "The App Store needs to be reinvented for the AI era as the cost of development is going to plummet, and the market for commercial apps is about to implode.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://manton.org/2026/12/24/the-app-store-and-the.html"
    }
   ]
  }
