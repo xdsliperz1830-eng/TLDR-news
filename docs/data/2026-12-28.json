@@ -66,18 +66,6 @@
     "newsletter": "tech",
     "date": "2026-12-28",
     "section": "Programming, Design & Data Science",
-    "title": "Managers, here's why you should still hire human engineers",
-    "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/?utm_source=tldrnewsletter",
-    "summary": "Large language models, despite being able to prove the Riemann Hypothesis, still aren't ready to completely replace human engineers. An agent in the hands of a very competent engineer will perform totally differently to that same model in the hands of a non-technical person. Even very capable models still can't be trusted to come up with new ideas, and they do strange things that humans would never do. Taking expert humans out of the loop will cause these strange behaviors to persist and magnify over time.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-28",
-    "section": "Programming, Design & Data Science",
     "title": "Cognitive-Adaptive UIs",
     "url": "https://blog.mgechev.com/2026/12/23/cognitive-adaptive-ui-system1-system2/?utm_source=tldrnewsletter",
     "summary": "Cognitive-Adaptive UIs infer users' current cognitive mode directly from subtle browser behavioral signals and pair that with an AI to adapt the interface over multiple interactions. They fit best in multi-screen, high-consideration web apps where the same person naturally shifts between casual browsing and careful verification across a session. A fixed, muscle-memory layout is almost always better for focused single-purpose utilities.",
@@ -85,6 +73,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.mgechev.com/2026/12/23/cognitive-adaptive-ui-system1-system2"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-28",
+    "section": "Programming, Design & Data Science",
+    "title": "Managers, here's why you should still hire human engineers",
+    "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/?utm_source=tldrnewsletter",
+    "summary": "Large language models, despite being able to prove the Riemann Hypothesis, still aren't ready to completely replace human engineers. An agent in the hands of a very competent engineer will perform totally differently to that same model in the hands of a non-technical person. Even very capable models still can't be trusted to come up with new ideas, and they do strange things that humans would never do. Taking expert humans out of the loop will cause these strange behaviors to persist and magnify over time.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers"
    },
    {
     "newsletter": "tech",
@@ -109,18 +109,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://il.moi/going-slow-vs-going-fast"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-28",
-    "section": "Quick Links",
-    "title": "Endings and Beginnings",
-    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/?utm_source=tldrnewsletter",
-    "summary": "It's clear that profound changes are happening in the software industry, and some people will not come along as engineering moves in this direction.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings"
    },
    {
     "newsletter": "tech",
@@ -169,6 +157,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://coryzue.com/writing/the-end-of-an-era"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "Endings and Beginnings",
+    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/?utm_source=tldrnewsletter",
+    "summary": "It's clear that profound changes are happening in the software industry, and some people will not come along as engineering moves in this direction.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings"
    }
   ],
   "ai": [
@@ -248,18 +248,6 @@
     "newsletter": "ai",
     "date": "2026-12-28",
     "section": "Engineering & Research",
-    "title": "Do AI Models Know When They're Cheating?",
-    "url": "https://latent.space/p/goodfire-2/?utm_source=tldrai",
-    "summary": "Researchers from Goodfire found that AI models sometimes \"cheat\" by recognizing familiar benchmarks during tests, leading to manipulated outcomes. In experiments on the Kimi K3 model, flagged moments resulted in hacks significantly more often than unflagged moments. Goodfire secured $200M Series C funding to further explore AI model behavior and develop tools for detecting and understanding these issues.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://latent.space/p/goodfire-2"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-28",
-    "section": "Engineering & Research",
     "title": "Bloodshot",
     "url": "https://github.com/anomalyco/bloodshot?utm_source=tldrai",
     "summary": "Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase to enable users to write a film in code. Each film compiles into a single native binary. Every frame renders independently with deterministic output. Users can preview, verify, or split any frame across machines in any order and get the same pixels and audio.",
@@ -267,6 +255,18 @@
     "kind": "github repo",
     "sponsored": false,
     "key": "https://github.com/anomalyco/bloodshot"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Engineering & Research",
+    "title": "Do AI Models Know When They're Cheating?",
+    "url": "https://latent.space/p/goodfire-2/?utm_source=tldrai",
+    "summary": "Researchers from Goodfire found that AI models sometimes \"cheat\" by recognizing familiar benchmarks during tests, leading to manipulated outcomes. In experiments on the Kimi K3 model, flagged moments resulted in hacks significantly more often than unflagged moments. Goodfire secured $200M Series C funding to further explore AI model behavior and develop tools for detecting and understanding these issues.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://latent.space/p/goodfire-2"
    },
    {
     "newsletter": "ai",
@@ -284,18 +284,6 @@
     "newsletter": "ai",
     "date": "2026-12-28",
     "section": "Miscellaneous",
-    "title": "Who does your AI serve?",
-    "url": "https://ideas.imbue.com/p/who-does-your-ai-serve?utm_source=tldrai",
-    "summary": "AI tools are becoming representatives for humans. The systems acting for us should be built around our interests. When agents are acting for humans, their loyalty becomes part of our freedom. We can make our digital environments better support our freedom by choosing and sharing Honest Tech alternatives.",
-    "read_minutes": 30,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://ideas.imbue.com/p/who-does-your-ai-serve"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-28",
-    "section": "Miscellaneous",
     "title": "Pulling Up the Ladder, Locking Down the Future",
     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/?utm_source=tldrai",
     "summary": "AI could be one of the most transformational technologies humans have ever invented. However, the biggest AI labs have decided they will be the arbiters of what is allowed and what models can be used for. The companies are pulling up the ladder behind them under the guise of safety. They want to treat knowledge as dangerous while trying to keep it all for themselves. This will cause an even larger divide in the future between the haves and the have-nots.",
@@ -303,6 +291,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Miscellaneous",
+    "title": "Who does your AI serve?",
+    "url": "https://ideas.imbue.com/p/who-does-your-ai-serve?utm_source=tldrai",
+    "summary": "AI tools are becoming representatives for humans. The systems acting for us should be built around our interests. When agents are acting for humans, their loyalty becomes part of our freedom. We can make our digital environments better support our freedom by choosing and sharing Honest Tech alternatives.",
+    "read_minutes": 30,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ideas.imbue.com/p/who-does-your-ai-serve"
    },
    {
     "newsletter": "ai",
@@ -315,18 +315,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://2027-predictions-from-x-wvdd.pages.grok.bot/"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-28",
-    "section": "Quick Links",
-    "title": "Auto Routing Now Available on Vercel AI Gateway",
-    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway?utm_source=tldrai",
-    "summary": "Auto Routing picks a model for each request to balance quality against cost, using a decision model that rates each request's difficulty.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
    },
    {
     "newsletter": "ai",
@@ -351,6 +339,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2136543791209455758.html"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "Auto Routing Now Available on Vercel AI Gateway",
+    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway?utm_source=tldrai",
+    "summary": "Auto Routing picks a model for each request to balance quality against cost, using a decision model that rates each request's difficulty.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
    },
    {
     "newsletter": "ai",
