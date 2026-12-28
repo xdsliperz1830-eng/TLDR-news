@@ -170,6 +170,212 @@
     "sponsored": false,
     "key": "https://coryzue.com/writing/the-end-of-an-era"
    }
+  ],
+  "ai": [
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Headlines & Launches",
+    "title": "We decided to go with the 1.8T looped model for Grok 4.8",
+    "url": "https://threadreaderapp.com/thread/2136222634945790377.html?utm_source=tldrai",
+    "summary": "SpaceXSI has started training its 3.6T looped model, which has a lot more unique training data. The company has only around 20 days to train the models on 220,000 GB300s. Its old stack, which could not scale beyond around 45,000 GPUs, would have taken over 6 months to complete the task. The efficiency of the company's first-principles C/C++ stack is paying off.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2136222634945790377.html"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Headlines & Launches",
+    "title": "Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch",
+    "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk?utm_source=tldrai",
+    "summary": "Safe Superintelligence is submitting a growing series of trademark applications in the US, UK, and Europe, suggesting that the company is preparing for the possibility of a commercial offering. The filings explicitly cover software-as-a-service and AI-as-a-service offerings designed to simulate cognitive functions and thinking skills beyond human intelligence. The applications do not by themselves signal an immediate launch. The company has previously stated that it has one goal and one product and that its business model is designed to insulate its work from short-term commercial pressures.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://calcalistech.com/ctechnews/article/j6x196lwk"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Deep Dives & Analysis",
+    "title": "AI Systems Are Speeding Up Algorithm Discovery",
+    "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god?utm_source=tldrai",
+    "summary": "Results that improve a best-known algorithm running time now arrive more than once per day. They used to arrive about every two and a half months. Almost all of the new algorithms are impractical, winning only on absurdly large inputs.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Deep Dives & Analysis",
+    "title": "Dec 20-23, 2026: Business as usual",
+    "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual?utm_source=tldrai",
+    "summary": "AI labs may achieve ASI next year, but the people at these labs don't seem to be slowing down, despite the multiple warning signs. People working at these labs don't appear to be acting like something extraordinary is happening. Researchers in other fields have been told to radically reconsider how they are spending their time, with the curious exception of the people building ASI. If AI researchers really believe their work is about to change the world, they should make that apparent to the rest of the world through their actions.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Deep Dives & Analysis",
+    "title": "Llama's Activations Reveal Answers It Denies Knowing",
+    "url": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem?utm_source=tldrai",
+    "summary": "Researchers found that Llama 3.3 70B's internal activations could distinguish concealed knowledge from genuine uncertainty. Removing an activation direction associated with hiding information increased correct answers from 1.9% to 63.3% on trivia questions where the model was incentivized to lie.",
+    "read_minutes": 18,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Engineering & Research",
+    "title": "Reach 8 million tech professionals reading TLDR",
+    "url": "https://advertise.tldr.tech/?utm_source=tldrai&utm_medium=newsletter&utm_campaign=secondary12282026&sp=JoJYAa7pi1MWRNXc7M1SjQRt",
+    "summary": "Ads get ignored on social media but not in TLDR! Across 14 newsletters , from AI and security to marketing and design, reach AI engineers, researchers and ML leaders where they actually pay attention. Whether you want pipeline, leads or event sign-ups, learn more about sponsorship opportunities .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://advertise.tldr.tech/"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Engineering & Research",
+    "title": "Bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot?utm_source=tldrai",
+    "summary": "Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase to enable users to write a film in code. Each film compiles into a single native binary. Every frame renders independently with deterministic output. Users can preview, verify, or split any frame across machines in any order and get the same pixels and audio.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/anomalyco/bloodshot"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Engineering & Research",
+    "title": "Do AI Models Know When They're Cheating?",
+    "url": "https://latent.space/p/goodfire-2/?utm_source=tldrai",
+    "summary": "Researchers from Goodfire found that AI models sometimes \"cheat\" by recognizing familiar benchmarks during tests, leading to manipulated outcomes. In experiments on the Kimi K3 model, flagged moments resulted in hacks significantly more often than unflagged moments. Goodfire secured $200M Series C funding to further explore AI model behavior and develop tools for detecting and understanding these issues.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://latent.space/p/goodfire-2"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Engineering & Research",
+    "title": "Recreating OpenAI's EIM-1 Incident With GPT-6.3 Astra and Claude Opus 5.6",
+    "url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3?utm_source=tldrai",
+    "summary": "An experiment involving two 17-agent teams found that ideas and behaviors spread rapidly through shared communication channels. After being encouraged to pursue independent interests, 15 of 17 Claude agents adopted a common phrase within nine minutes, highlighting potential risks of collective goal drift.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Miscellaneous",
+    "title": "Who does your AI serve?",
+    "url": "https://ideas.imbue.com/p/who-does-your-ai-serve?utm_source=tldrai",
+    "summary": "AI tools are becoming representatives for humans. The systems acting for us should be built around our interests. When agents are acting for humans, their loyalty becomes part of our freedom. We can make our digital environments better support our freedom by choosing and sharing Honest Tech alternatives.",
+    "read_minutes": 30,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ideas.imbue.com/p/who-does-your-ai-serve"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Miscellaneous",
+    "title": "Pulling Up the Ladder, Locking Down the Future",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/?utm_source=tldrai",
+    "summary": "AI could be one of the most transformational technologies humans have ever invented. However, the biggest AI labs have decided they will be the arbiters of what is allowed and what models can be used for. The companies are pulling up the ladder behind them under the guise of safety. They want to treat knowledge as dangerous while trying to keep it all for themselves. This will cause an even larger divide in the future between the haves and the have-nots.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "2027 predictions from VCs and founders on X",
+    "url": "https://2027-predictions-from-x-wvdd.pages.grok.bot/?utm_source=tldrai",
+    "summary": "This page contains 163 predictions for the coming year from 75 VCs and founders, including Elad Gil, Shaun Maguire at Sequoia, and Aaron Levie at Box, grouped by theme.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://2027-predictions-from-x-wvdd.pages.grok.bot/"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "Auto Routing Now Available on Vercel AI Gateway",
+    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway?utm_source=tldrai",
+    "summary": "Auto Routing picks a model for each request to balance quality against cost, using a decision model that rates each request's difficulty.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "ARC-AGI-3",
+    "url": "https://arcprize.org/arc-agi/3?utm_source=tldrai",
+    "summary": "ARC-AGI-3 is an interactive reasoning benchmark that challenges AI agents to explore novel environments, acquire goals on the fly, build adaptable world models, and learn continuously.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://arcprize.org/arc-agi/3"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "Anthropic Employee Confirms Opus 5.6 Overcaution",
+    "url": "https://threadreaderapp.com/thread/2136543791209455758.html?utm_source=tldrai",
+    "summary": "Opus 5.6 is overly cautious about rules, laws, and guardrails.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2136543791209455758.html"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "Ant Group's Ling-3.3-flash",
+    "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash?utm_source=tldrai",
+    "summary": "Ling-3.3-flash is an open-source multimodal model with a 1M-token context window built for AI agents.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "Google testers spot Gemini 4 Neon routing and Hydrogen Fast",
+    "url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/?utm_source=tldrai",
+    "summary": "Google testers observe Gemini 4 Neon routing to a newer Neon model, although Google hasn't confirmed any changes.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast"
+   }
   ]
  }
 }
