@@ -90,18 +90,6 @@
     "newsletter": "tech",
     "date": "2026-12-28",
     "section": "Miscellaneous",
-    "title": "Going slow vs going fast",
-    "url": "https://www.il.moi/going-slow-vs-going-fast/?utm_source=tldrnewsletter",
-    "summary": "Going fast is obvious: fast is what you've been told you have to do everywhere, all the time. Some of the most fruitful periods of your life can come from slowing down and learning things that don't have an immediate benefit. Slowing down allows you to explore things you are curious about. Once you've committed to a decision, go fast, but go slow between the chapters of your life.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://il.moi/going-slow-vs-going-fast"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-28",
-    "section": "Miscellaneous",
     "title": "End Of An Era",
     "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era?utm_source=tldrnewsletter",
     "summary": "Traditional software is about to collapse. The last bastion will be creative projects like games, where taste, storytelling, and audience matter. It's no longer safe or smart to share what you're working on ahead of time. Competitors are using AI to scrape all the products in their categories and using the data to inform their products. Planning for the future, dreaming bigger, and building up a whole new set of skills will be the only way to survive the softwarepocalypse.",
@@ -113,14 +101,14 @@
    {
     "newsletter": "tech",
     "date": "2026-12-28",
-    "section": "Quick Links",
-    "title": "Fabric",
-    "url": "https://stevekrouse.com/fabric?utm_source=tldrnewsletter",
-    "summary": "Fabric is a protocol for malleable software that allows developers to build apps with friends and agents, and keep changing those apps while they use them.",
-    "read_minutes": 8,
+    "section": "Miscellaneous",
+    "title": "Going slow vs going fast",
+    "url": "https://www.il.moi/going-slow-vs-going-fast/?utm_source=tldrnewsletter",
+    "summary": "Going fast is obvious: fast is what you've been told you have to do everywhere, all the time. Some of the most fruitful periods of your life can come from slowing down and learning things that don't have an immediate benefit. Slowing down allows you to explore things you are curious about. Once you've committed to a decision, go fast, but go slow between the chapters of your life.",
+    "read_minutes": 3,
     "kind": null,
     "sponsored": false,
-    "key": "https://stevekrouse.com/fabric"
+    "key": "https://il.moi/going-slow-vs-going-fast"
    },
    {
     "newsletter": "tech",
@@ -133,18 +121,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-28",
-    "section": "Quick Links",
-    "title": "The end of an era",
-    "url": "https://www.coryzue.com/writing/the-end-of-an-era/?utm_source=tldrnewsletter",
-    "summary": "Indie hacking today often means finding a trend and grabbing as much cash as possible before AI destroys the category, and the successful hackers are the ones who don't mind using AI to put more slop into the world.",
-    "read_minutes": 13,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://coryzue.com/writing/the-end-of-an-era"
    },
    {
     "newsletter": "tech",
@@ -169,6 +145,30 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2136994379936256395.html"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "Fabric",
+    "url": "https://stevekrouse.com/fabric?utm_source=tldrnewsletter",
+    "summary": "Fabric is a protocol for malleable software that allows developers to build apps with friends and agents, and keep changing those apps while they use them.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://stevekrouse.com/fabric"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-28",
+    "section": "Quick Links",
+    "title": "The end of an era",
+    "url": "https://www.coryzue.com/writing/the-end-of-an-era/?utm_source=tldrnewsletter",
+    "summary": "Indie hacking today often means finding a trend and grabbing as much cash as possible before AI destroys the category, and the successful hackers are the ones who don't mind using AI to put more slop into the world.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://coryzue.com/writing/the-end-of-an-era"
    }
   ]
  }
