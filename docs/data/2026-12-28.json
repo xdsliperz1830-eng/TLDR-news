@@ -248,18 +248,6 @@
     "newsletter": "ai",
     "date": "2026-12-28",
     "section": "Engineering & Research",
-    "title": "Bloodshot",
-    "url": "https://github.com/anomalyco/bloodshot?utm_source=tldrai",
-    "summary": "Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase to enable users to write a film in code. Each film compiles into a single native binary. Every frame renders independently with deterministic output. Users can preview, verify, or split any frame across machines in any order and get the same pixels and audio.",
-    "read_minutes": null,
-    "kind": "github repo",
-    "sponsored": false,
-    "key": "https://github.com/anomalyco/bloodshot"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-28",
-    "section": "Engineering & Research",
     "title": "Do AI Models Know When They're Cheating?",
     "url": "https://latent.space/p/goodfire-2/?utm_source=tldrai",
     "summary": "Researchers from Goodfire found that AI models sometimes \"cheat\" by recognizing familiar benchmarks during tests, leading to manipulated outcomes. In experiments on the Kimi K3 model, flagged moments resulted in hacks significantly more often than unflagged moments. Goodfire secured $200M Series C funding to further explore AI model behavior and develop tools for detecting and understanding these issues.",
@@ -267,6 +255,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://latent.space/p/goodfire-2"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-28",
+    "section": "Engineering & Research",
+    "title": "Bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot?utm_source=tldrai",
+    "summary": "Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase to enable users to write a film in code. Each film compiles into a single native binary. Every frame renders independently with deterministic output. Users can preview, verify, or split any frame across machines in any order and get the same pixels and audio.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/anomalyco/bloodshot"
    },
    {
     "newsletter": "ai",
