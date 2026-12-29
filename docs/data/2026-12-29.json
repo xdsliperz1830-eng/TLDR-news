@@ -150,18 +150,6 @@
     "newsletter": "tech",
     "date": "2026-12-29",
     "section": "Quick Links",
-    "title": "A techno-optimist's musings ahead of 2027",
-    "url": "https://ashe.ai/blog/on-the-strangeness/?utm_source=tldrnewsletter",
-    "summary": "2027 will be the year in which we realize new forms of expansion and understanding as old systems break down and we build new and better systems.",
-    "read_minutes": 14,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://ashe.ai/blog/on-the-strangeness"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-29",
-    "section": "Quick Links",
     "title": "TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)",
     "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrnewsletter",
     "summary": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions .",
@@ -205,6 +193,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.alexmaccaw.com/the-ai-is-here"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "A techno-optimist's musings ahead of 2027",
+    "url": "https://ashe.ai/blog/on-the-strangeness/?utm_source=tldrnewsletter",
+    "summary": "2027 will be the year in which we realize new forms of expansion and understanding as old systems break down and we build new and better systems.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ashe.ai/blog/on-the-strangeness"
    }
   ]
  }
