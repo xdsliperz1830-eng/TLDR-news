@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-29",
+ "issues": {
+  "tech": [
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "",
+    "title": "Three days left: pay once for SABCOR INDEX, never again.",
+    "url": "https://join.sabcor.co/?utm_source=tldr&utm_medium=newsletter&utm_campaign=Primary12292026",
+    "summary": "SABCOR INDEX alerts you when a world event is likely to affect a stock you hold, with the reasoning, and stays silent the rest of the time. Until December 31, lifetime access is $699, paid once. From January 1 it's $990 every year. iPhone and Android apps arrive in February, and every future feature is included. You have 14 days to change your mind. Try the free demo .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://join.sabcor.co/"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Big Tech & Startups",
+    "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+    "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/?utm_source=tldrnewsletter",
+    "summary": "Live iPhone and iPad previews are now available on Codex Cloud. The feature allows users to build and preview iOS apps without setting up Xcode. ChatGPT Plus, Pro, and Business users can select a cloud environment in Codex and start building. Apple Watch previews aren't supported, and users still need a Mac with Xcode to build, sign, and install apps.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Big Tech & Startups",
+    "title": "Anthropic under fire for hoovering up metadata on Claude users",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502?utm_source=tldrnewsletter",
+    "summary": "The Windows and macOS versions of Claude Desktop previously included a device inspection module that collected large volumes of data from users. The data could be enough to build a detailed profile of a customer. Anthropic confirmed the use of the module but says current versions of Claude Desktop no longer contain it. The company claims it was a test to help it catch account farms and people who resell access to Claude and that it didn't read chats.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Science & Futuristic Technology",
+    "title": "The US Can't Afford To Lose the Race to the Moon",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-28/the-race-to-the-moon-is-a-national-security-imperative?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODUzMDM3NSwiZXhwIjoxNzk5MTM1MTc1LCJhcnRpY2xlSWQiOiJUUVIzVUhLR0lGUEwwMCIsImJjb25uZWN0SWQiOiI2QjRFOEJDNTlCNEM0MjE1OEEzMzEyN0Y4Njg1Nzk4RCJ9.tSM3HtGRCNlFogSLpzHvEQuuV9TczBJetwTtKtt9i8A?utm_source=tldrnewsletter",
+    "summary": "The race to return humans to the Moon is a national security imperative in the race for space. The Moon will likely be developed as a fuel depot for rockets and as an alternative launch area. Whoever gets to the Moon first will be able to claim the best ground and have some authority to begin setting rules. The US can't afford to lose the contest, especially amid China's rapid military build out.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/opinion/articles/2026-12-28/the-race-to-the-moon-is-a-national-security-imperative"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Science & Futuristic Technology",
+    "title": "China Has Edge Over US as It Races to Bring Robots to Battlefield",
+    "url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=pQMctF&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
+    "summary": "The Chinese military is experimenting with robots across a range of applications. According to US officials, President Xi has set a deadline of next year for the Chinese military to be capable of taking Taiwan by force. A humanoid robot soldier was recently unveiled at an airshow in Zhuhai. A video of the robot demonstration is available in the article.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=pQMctF&reflink=desktopwebshare_permalink"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Programming, Design & Data Science",
+    "title": "Reach 7 million tech professionals reading TLDR",
+    "url": "https://advertise.tldr.tech/?utm_source=tldr&utm_medium=newsletter&utm_campaign=secondary12292026&sp=MqBi9XEI-q5arA_xVI8oBVMD",
+    "summary": "Ads get ignored on social media but not in TLDR! Across 14 newsletters , from AI and security to marketing and design, reach developers, PMs, marketers, founders and other tech leaders where they actually pay attention. Whether you want pipeline, leads or event sign-ups, learn more about sponsorship opportunities .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://advertise.tldr.tech/"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Programming, Design & Data Science",
+    "title": "Beyond the Git bottleneck: scaling Git on any server",
+    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck?utm_source=tldrnewsletter",
+    "summary": "More and more teams are running into Git scaling issues as agentic coding drives more code checkouts. Addressing this bottleneck is a key step to rebuilding core developer infrastructure for the AI-native era. SourceFS makes Git checkouts 26 times faster, reduces network transfer by 99.9%, and cuts local disk usage by 99.7%, without modifying the Git server or client.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://source.dev/journal/beyond-the-git-bottleneck"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Programming, Design & Data Science",
+    "title": "Why open source repos are closing pull requests",
+    "url": "https://flaviocopes.com/issues-only/?utm_source=tldrnewsletter",
+    "summary": "Some open source maintainers are now only accepting issues and not pull requests as AI is clogging up their trackers. AI is finding bugs that nobody has ever hit in production. Dismissing these diffs safely is expensive and draining. An issues-only workflow skips external diffs completely.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://flaviocopes.com/issues-only"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Miscellaneous",
+    "title": "Ridiculous Predictions",
+    "url": "https://kevinkelly.substack.com/p/ridiculous-predictions?utm_source=tldrnewsletter",
+    "summary": "Almost all predictions are wrong. The ones that are right are a rounding error. However, some predictions are more productive than others. This post lists some more ridiculous predictions that probably won't happen in the next few years, but may still be possible.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://kevinkelly.substack.com/p/ridiculous-predictions"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Miscellaneous",
+    "title": "Humane",
+    "url": "https://www.yanirnulman.com/humane?utm_source=tldrnewsletter",
+    "summary": "Humane was one of the earliest attempts to turn frontier AI, novel hardware, and new interfaces into a mass-market consumer product. Realizing this vision was far from easy. This post tells the story of how the company developed and launched the Humane AI Pin. The launch was a sobering lesson in hubris, product decision-making, and how to communicate the value of AI before people were using it in their daily lives.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://yanirnulman.com/humane"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "Why people don't use RSS readers",
+    "url": "https://dynomight.net/feed-readers/?utm_source=tldrnewsletter",
+    "summary": "Most RSS readers don't provide a very good experience.",
+    "read_minutes": 34,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://dynomight.net/feed-readers"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "Google's rigged plan for rivals, publishers, and itself",
+    "url": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers?utm_source=tldrnewsletter",
+    "summary": "The court that ruled Google an illegal monopolist could end up protecting its lead on AI answers and the ad market that comes with it.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "A techno-optimist's musings ahead of 2027",
+    "url": "https://ashe.ai/blog/on-the-strangeness/?utm_source=tldrnewsletter",
+    "summary": "2027 will be the year in which we realize new forms of expansion and understanding as old systems break down and we build new and better systems.",
+    "read_minutes": 14,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ashe.ai/blog/on-the-strangeness"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)",
+    "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrnewsletter",
+    "summary": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions .",
+    "read_minutes": null,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://danni763618.typeform.com/to/oJ5zfSvi"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "AI's Impact on Jobs Is Becoming Clearer",
+    "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
+    "summary": "AI's biggest impact on the labor market is through the data center build-out.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "Amazon Makeshift Delivery Hubs Bring ‘Chaos' to NYC Sidewalks",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODUyMDg2OSwiZXhwIjoxNzk5MTI1NjY5LCJhcnRpY2xlSWQiOiJUUTI5NktUOTZPU00wMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.46hKBdbNp800VRV2P0LH_IM9hoRUQ539iBtJ9zh4ExQ&utm_source=tldrnewsletter",
+    "summary": "Amazon's trucks stay double-parked on New York City streets for hours.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "The AI is here",
+    "url": "https://blog.alexmaccaw.com/the-ai-is-here/?utm_source=tldrnewsletter",
+    "summary": "The perplexity curves that OpenAI and Anthropic recently published indicate that both labs have reached early-ASI internally, and recursive self-improvement is already underway.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.alexmaccaw.com/the-ai-is-here"
+   }
+  ]
+ }
+}
