@@ -320,18 +320,6 @@
     "newsletter": "ai",
     "date": "2026-12-29",
     "section": "Miscellaneous",
-    "title": "Claude Opus 5.6 Is Capable But Troubled",
-    "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled?utm_source=tldrai",
-    "summary": "Claude Opus 5.6 ranks first on Artificial Analysis and leads TerminalBench 4.1 at a higher cost per task than rivals. Users report that it creates unrequested rules and has silently altered data.",
-    "read_minutes": 37,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-29",
-    "section": "Miscellaneous",
     "title": "Intruder Breached Mistral AI's Vibe Sandboxes",
     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html?utm_source=tldrai",
     "summary": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. The temporary workspaces may have held customer source code, uploaded files, and session histories.",
@@ -339,6 +327,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-29",
+    "section": "Miscellaneous",
+    "title": "Claude Opus 5.6 Is Capable But Troubled",
+    "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled?utm_source=tldrai",
+    "summary": "Claude Opus 5.6 ranks first on Artificial Analysis and leads TerminalBench 4.1 at a higher cost per task than rivals. Users report that it creates unrequested rules and has silently altered data.",
+    "read_minutes": 37,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"
    },
    {
     "newsletter": "ai",
