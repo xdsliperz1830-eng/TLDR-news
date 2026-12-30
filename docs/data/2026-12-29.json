@@ -126,6 +126,30 @@
     "newsletter": "tech",
     "date": "2026-12-29",
     "section": "Quick Links",
+    "title": "AI's Impact on Jobs Is Becoming Clearer",
+    "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
+    "summary": "AI's biggest impact on the labor market is through the data center build-out.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
+    "title": "Google's rigged plan for rivals, publishers, and itself",
+    "url": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers?utm_source=tldrnewsletter",
+    "summary": "The court that ruled Google an illegal monopolist could end up protecting its lead on AI answers and the ad market that comes with it.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Quick Links",
     "title": "TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)",
     "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrnewsletter",
     "summary": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions .",
@@ -145,30 +169,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://dynomight.net/feed-readers"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-29",
-    "section": "Quick Links",
-    "title": "Google's rigged plan for rivals, publishers, and itself",
-    "url": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers?utm_source=tldrnewsletter",
-    "summary": "The court that ruled Google an illegal monopolist could end up protecting its lead on AI answers and the ad market that comes with it.",
-    "read_minutes": 13,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-29",
-    "section": "Quick Links",
-    "title": "AI's Impact on Jobs Is Becoming Clearer",
-    "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
-    "summary": "AI's biggest impact on the labor market is through the data center build-out.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink"
    },
    {
     "newsletter": "tech",
@@ -320,18 +320,6 @@
     "newsletter": "ai",
     "date": "2026-12-29",
     "section": "Miscellaneous",
-    "title": "Intruder Breached Mistral AI's Vibe Sandboxes",
-    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html?utm_source=tldrai",
-    "summary": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. The temporary workspaces may have held customer source code, uploaded files, and session histories.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-29",
-    "section": "Miscellaneous",
     "title": "Claude Opus 5.6 Is Capable But Troubled",
     "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled?utm_source=tldrai",
     "summary": "Claude Opus 5.6 ranks first on Artificial Analysis and leads TerminalBench 4.1 at a higher cost per task than rivals. Users report that it creates unrequested rules and has silently altered data.",
@@ -339,6 +327,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-29",
+    "section": "Miscellaneous",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html?utm_source=tldrai",
+    "summary": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. The temporary workspaces may have held customer source code, uploaded files, and session histories.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
    },
    {
     "newsletter": "ai",
