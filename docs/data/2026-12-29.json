@@ -78,6 +78,18 @@
     "newsletter": "tech",
     "date": "2026-12-29",
     "section": "Programming, Design & Data Science",
+    "title": "Why open source repos are closing pull requests",
+    "url": "https://flaviocopes.com/issues-only/?utm_source=tldrnewsletter",
+    "summary": "Some open source maintainers are now only accepting issues and not pull requests as AI is clogging up their trackers. AI is finding bugs that nobody has ever hit in production. Dismissing these diffs safely is expensive and draining. An issues-only workflow skips external diffs completely.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://flaviocopes.com/issues-only"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-29",
+    "section": "Programming, Design & Data Science",
     "title": "Beyond the Git bottleneck: scaling Git on any server",
     "url": "https://www.source.dev/journal/beyond-the-git-bottleneck?utm_source=tldrnewsletter",
     "summary": "More and more teams are running into Git scaling issues as agentic coding drives more code checkouts. Addressing this bottleneck is a key step to rebuilding core developer infrastructure for the AI-native era. SourceFS makes Git checkouts 26 times faster, reduces network transfer by 99.9%, and cuts local disk usage by 99.7%, without modifying the Git server or client.",
@@ -89,14 +101,14 @@
    {
     "newsletter": "tech",
     "date": "2026-12-29",
-    "section": "Programming, Design & Data Science",
-    "title": "Why open source repos are closing pull requests",
-    "url": "https://flaviocopes.com/issues-only/?utm_source=tldrnewsletter",
-    "summary": "Some open source maintainers are now only accepting issues and not pull requests as AI is clogging up their trackers. AI is finding bugs that nobody has ever hit in production. Dismissing these diffs safely is expensive and draining. An issues-only workflow skips external diffs completely.",
-    "read_minutes": 8,
+    "section": "Miscellaneous",
+    "title": "Humane",
+    "url": "https://www.yanirnulman.com/humane?utm_source=tldrnewsletter",
+    "summary": "Humane was one of the earliest attempts to turn frontier AI, novel hardware, and new interfaces into a mass-market consumer product. Realizing this vision was far from easy. This post tells the story of how the company developed and launched the Humane AI Pin. The launch was a sobering lesson in hubris, product decision-making, and how to communicate the value of AI before people were using it in their daily lives.",
+    "read_minutes": 11,
     "kind": null,
     "sponsored": false,
-    "key": "https://flaviocopes.com/issues-only"
+    "key": "https://yanirnulman.com/humane"
    },
    {
     "newsletter": "tech",
@@ -113,14 +125,14 @@
    {
     "newsletter": "tech",
     "date": "2026-12-29",
-    "section": "Miscellaneous",
-    "title": "Humane",
-    "url": "https://www.yanirnulman.com/humane?utm_source=tldrnewsletter",
-    "summary": "Humane was one of the earliest attempts to turn frontier AI, novel hardware, and new interfaces into a mass-market consumer product. Realizing this vision was far from easy. This post tells the story of how the company developed and launched the Humane AI Pin. The launch was a sobering lesson in hubris, product decision-making, and how to communicate the value of AI before people were using it in their daily lives.",
-    "read_minutes": 11,
+    "section": "Quick Links",
+    "title": "TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)",
+    "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrnewsletter",
+    "summary": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions .",
+    "read_minutes": null,
     "kind": null,
     "sponsored": false,
-    "key": "https://yanirnulman.com/humane"
+    "key": "https://danni763618.typeform.com/to/oJ5zfSvi"
    },
    {
     "newsletter": "tech",
@@ -145,18 +157,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-29",
-    "section": "Quick Links",
-    "title": "TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)",
-    "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrnewsletter",
-    "summary": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions .",
-    "read_minutes": null,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://danni763618.typeform.com/to/oJ5zfSvi"
    },
    {
     "newsletter": "tech",
@@ -224,18 +224,6 @@
     "newsletter": "ai",
     "date": "2026-12-29",
     "section": "Headlines & Launches",
-    "title": "Inside the Mind of a DeepSeek Engineer",
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer?utm_source=tldrai",
-    "summary": "Liu Shengyu, a researcher at DeepSeek who specializes in kernel development and optimization, recently published a year-end reflection that shares a window into how the Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all. The essay reflects on how AI might reshape human society, the 'Big Sleep Theory', and why he has chosen to stay at DeepSeek despite the technology steadily rendering his own expertise obsolete. This post contains an AI-assisted English translation of the essay.",
-    "read_minutes": 18,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-29",
-    "section": "Headlines & Launches",
     "title": "Amazon Bedrock Introduces Managed Agents for OpenAI",
     "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview?utm_source=tldrai",
     "summary": "AWS launched a preview of managed agents that run OpenAI's Codex harness on Amazon Bedrock. Bedrock handles inference and session persistence while customers retain control over tool execution, infrastructure, and permissions.",
@@ -247,14 +235,26 @@
    {
     "newsletter": "ai",
     "date": "2026-12-29",
-    "section": "Deep Dives & Analysis",
-    "title": "Do Language Models Report What They Actually Want?",
-    "url": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want?utm_source=tldrai",
-    "summary": "Across 150 task pairs, Gemma-3-27B's stated preferences matched its actual choices over 75% of the time. Steering its internal preference axis reversed both in over 80% of cases, suggesting a shared mechanism drives self-reported preferences and behavior.",
-    "read_minutes": 4,
+    "section": "Headlines & Launches",
+    "title": "Inside the Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer?utm_source=tldrai",
+    "summary": "Liu Shengyu, a researcher at DeepSeek who specializes in kernel development and optimization, recently published a year-end reflection that shares a window into how the Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all. The essay reflects on how AI might reshape human society, the 'Big Sleep Theory', and why he has chosen to stay at DeepSeek despite the technology steadily rendering his own expertise obsolete. This post contains an AI-assisted English translation of the essay.",
+    "read_minutes": 18,
     "kind": null,
     "sponsored": false,
-    "key": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want"
+    "key": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-29",
+    "section": "Deep Dives & Analysis",
+    "title": "As AI becomes easier to build...",
+    "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build?utm_source=tldrai",
+    "summary": "Building strong AI models is no longer a thing only well-funded labs are capable of. In the near future, domain experts will be able to build their own models from scratch, bringing intelligence to where knowledge lives. Anthropic's decision to restrict pre-training research will make it harder for emerging competitors to erode the AI lab's moat. The companies whose success was built on openly shared scientific research, open-source software, and huge amounts of human-generated knowledge, most of it taken without compensating its creators, are now restricting access to the capabilities that could enable others to follow in their footsteps.",
+    "read_minutes": 18,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build"
    },
    {
     "newsletter": "ai",
@@ -272,13 +272,13 @@
     "newsletter": "ai",
     "date": "2026-12-29",
     "section": "Deep Dives & Analysis",
-    "title": "As AI becomes easier to build...",
-    "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build?utm_source=tldrai",
-    "summary": "Building strong AI models is no longer a thing only well-funded labs are capable of. In the near future, domain experts will be able to build their own models from scratch, bringing intelligence to where knowledge lives. Anthropic's decision to restrict pre-training research will make it harder for emerging competitors to erode the AI lab's moat. The companies whose success was built on openly shared scientific research, open-source software, and huge amounts of human-generated knowledge, most of it taken without compensating its creators, are now restricting access to the capabilities that could enable others to follow in their footsteps.",
-    "read_minutes": 18,
+    "title": "Do Language Models Report What They Actually Want?",
+    "url": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want?utm_source=tldrai",
+    "summary": "Across 150 task pairs, Gemma-3-27B's stated preferences matched its actual choices over 75% of the time. Steering its internal preference axis reversed both in over 80% of cases, suggesting a shared mechanism drives self-reported preferences and behavior.",
+    "read_minutes": 4,
     "kind": null,
     "sponsored": false,
-    "key": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build"
+    "key": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want"
    },
    {
     "newsletter": "ai",
