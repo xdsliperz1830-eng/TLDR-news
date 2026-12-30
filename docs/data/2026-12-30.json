@@ -18,18 +18,6 @@
     "newsletter": "tech",
     "date": "2026-12-30",
     "section": "Big Tech & Startups",
-    "title": "Google's Labs Group Is ‘Chasing the Future' to Find Its Next Big AI Hit",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNzc1OSwiZXhwIjoxNzk5MjEyNTU5LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.P2bZdCAKVq7Ml8JVQNPLq8IWpQTSFwaDgtK0sQeK0W4&utm_source=tldrnewsletter",
-    "summary": "Google's Labs Group is becoming an increasingly important part of the company's future success. The division lets Google gamble and make dozens of small bets without breaking the bank. Employees within Google Labs are chasing the future: trying to figure out where they think the world is going to go, and working backwards to build those products today. While Google has forged some of the most important breakthroughs in AI, it has struggled to turn those advances into hit products. The company is working to close those gaps with a slew of new agentic products.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-30",
-    "section": "Big Tech & Startups",
     "title": "Google Says Hackers Stole Code From Two Gemini Models",
     "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?st=EUwwau&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
     "summary": "Copies of code from two of Google's Gemini AI models were stolen by unidentified attackers last week. The attacker used a vulnerability involving an employee credential to obtain code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google has not specified what code was accessed and whether the hackers obtained the model weights. Both models are considered to be capable models, particularly in coding. If the hackers have access to the model's weights, they could potentially modify them to remove safeguards limiting how they can be used.",
@@ -37,6 +25,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?st=EUwwau&reflink=desktopwebshare_permalink"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-30",
+    "section": "Big Tech & Startups",
+    "title": "Google's Labs Group Is ‘Chasing the Future' to Find Its Next Big AI Hit",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNzc1OSwiZXhwIjoxNzk5MjEyNTU5LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.P2bZdCAKVq7Ml8JVQNPLq8IWpQTSFwaDgtK0sQeK0W4&utm_source=tldrnewsletter",
+    "summary": "Google's Labs Group is becoming an increasingly important part of the company's future success. The division lets Google gamble and make dozens of small bets without breaking the bank. Employees within Google Labs are chasing the future: trying to figure out where they think the world is going to go, and working backwards to build those products today. While Google has forged some of the most important breakthroughs in AI, it has struggled to turn those advances into hit products. The company is working to close those gaps with a slew of new agentic products.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products"
    },
    {
     "newsletter": "tech",
@@ -138,6 +138,18 @@
     "newsletter": "tech",
     "date": "2026-12-30",
     "section": "Quick Links",
+    "title": "‘Good Enough' AI Will Rattle the Top Labs in 2027",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-29/2027-ai-good-enough-will-rattle-top-labs-like-anthropic-and-openai?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNTc4MSwiZXhwIjoxNzk5MjEwNTgxLCJhcnRpY2xlSWQiOiJUUVNYNDVUM0JaTTgwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.a3swdaRlQ92zNzREghegKYEVbLQMDD0GL5h9JbZdrGw&utm_source=tldrnewsletter",
+    "summary": "Broad demand for the frontier AI might be smaller than expected, as pure capability does not translate directly into a moat.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/opinion/articles/2026-12-29/2027-ai-good-enough-will-rattle-top-labs-like-anthropic-and-openai"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-30",
+    "section": "Quick Links",
     "title": "Why is everyone excited to be unemployed?",
     "url": "https://foal.neocities.org/post/llm_programming?utm_source=tldrnewsletter",
     "summary": "The current arrangement between employers and employees is not as advantageous to employers as they would like.",
@@ -181,18 +193,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://optimizedbyotto.com/post/three-levels-of-ai-independence"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-30",
-    "section": "Quick Links",
-    "title": "‘Good Enough' AI Will Rattle the Top Labs in 2027",
-    "url": "https://www.bloomberg.com/opinion/articles/2026-12-29/2027-ai-good-enough-will-rattle-top-labs-like-anthropic-and-openai?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNTc4MSwiZXhwIjoxNzk5MjEwNTgxLCJhcnRpY2xlSWQiOiJUUVNYNDVUM0JaTTgwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.a3swdaRlQ92zNzREghegKYEVbLQMDD0GL5h9JbZdrGw&utm_source=tldrnewsletter",
-    "summary": "Broad demand for the frontier AI might be smaller than expected, as pure capability does not translate directly into a moat.",
-    "read_minutes": 6,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://bloomberg.com/opinion/articles/2026-12-29/2027-ai-good-enough-will-rattle-top-labs-like-anthropic-and-openai"
    },
    {
     "newsletter": "tech",
