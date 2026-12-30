@@ -224,18 +224,6 @@
     "newsletter": "ai",
     "date": "2026-12-30",
     "section": "Headlines & Launches",
-    "title": "15 Predictions for AI in 2027",
-    "url": "https://threadreaderapp.com/thread/2137942334503370810.html?utm_source=tldrai",
-    "summary": "Microsoft AI CEO (and co-founder and former head of applied AI at DeepMind) Mustafa Suleyman says that in the next year, everyone working in AI will have to do things that will feel very unnatural. This will require a deeply open mind, egos set to one side, and an extreme focus on prioritizing the mission of safety above all else. The industry will have to cooperate in unprecedented ways and do things that look anti-commercial in the short term. This post outlines Suleyman's predictions for the next 12 months.",
-    "read_minutes": 8,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2137942334503370810.html"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-30",
-    "section": "Headlines & Launches",
     "title": "Google Reports Unauthorized Exfiltration From a Testing Environment",
     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/?utm_source=tldrai",
     "summary": "Google says an attacker broke into a standalone cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker exploited a vulnerability involving an employee credential.",
@@ -243,6 +231,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-30",
+    "section": "Headlines & Launches",
+    "title": "15 Predictions for AI in 2027",
+    "url": "https://threadreaderapp.com/thread/2137942334503370810.html?utm_source=tldrai",
+    "summary": "Microsoft AI CEO (and co-founder and former head of applied AI at DeepMind) Mustafa Suleyman says that in the next year, everyone working in AI will have to do things that will feel very unnatural. This will require a deeply open mind, egos set to one side, and an extreme focus on prioritizing the mission of safety above all else. The industry will have to cooperate in unprecedented ways and do things that look anti-commercial in the short term. This post outlines Suleyman's predictions for the next 12 months.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2137942334503370810.html"
    },
    {
     "newsletter": "ai",
@@ -332,18 +332,6 @@
     "newsletter": "ai",
     "date": "2026-12-30",
     "section": "Quick Links",
-    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/?utm_source=tldrai",
-    "summary": "Meta's chief AI officer, Alexandr Wang, says that AI will be better than people at building businesses, and predicts that governments will redistribute the enormous wealth that AI creates.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-30",
-    "section": "Quick Links",
     "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
     "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai?utm_source=tldrai",
     "summary": "Moore Threads says the S180 offers 57.6 TFLOPS of theoretical FP32 performance, as well as 920 TFLOPS of dense FP4 for AI.",
@@ -351,6 +339,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-30",
+    "section": "Quick Links",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/?utm_source=tldrai",
+    "summary": "Meta's chief AI officer, Alexandr Wang, says that AI will be better than people at building businesses, and predicts that governments will redistribute the enormous wealth that AI creates.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
    },
    {
     "newsletter": "ai",
@@ -368,18 +368,6 @@
     "newsletter": "ai",
     "date": "2026-12-30",
     "section": "Quick Links",
-    "title": "Giving Coding Agents Their Own GitHub Identity",
-    "url": "https://www.alexghr.me/blog/coding-agent-identity?utm_source=tldrai",
-    "summary": "A developer gave coding agents a separate GitHub account and SSH key so teammates can tell who pushed a branch or opened a pull request.",
-    "read_minutes": 4,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://alexghr.me/blog/coding-agent-identity"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-30",
-    "section": "Quick Links",
     "title": "How AI21 Tests Reward Graders Before Training",
     "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training?utm_source=tldrai",
     "summary": "AI21 pairs an agent that tries to earn credit without solving a task with another that revises the grader to close each loophole.",
@@ -387,6 +375,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://ai21.com/blog/find-reward-hacks-before-rl-training"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-30",
+    "section": "Quick Links",
+    "title": "Giving Coding Agents Their Own GitHub Identity",
+    "url": "https://www.alexghr.me/blog/coding-agent-identity?utm_source=tldrai",
+    "summary": "A developer gave coding agents a separate GitHub account and SSH key so teammates can tell who pushed a branch or opened a pull request.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://alexghr.me/blog/coding-agent-identity"
    },
    {
     "newsletter": "ai",
