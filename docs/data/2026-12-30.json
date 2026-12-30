@@ -332,6 +332,18 @@
     "newsletter": "ai",
     "date": "2026-12-30",
     "section": "Quick Links",
+    "title": "Agent-Aware Scheduling in vLLM-Router",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling?utm_source=tldrai",
+    "summary": "vLLM-Router, the routing layer for vLLM inference clusters, can now schedule a coding agent's whole multi-turn session as one program.",
+    "read_minutes": 30,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-30",
+    "section": "Quick Links",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/?utm_source=tldrai",
     "summary": "Meta's chief AI officer, Alexandr Wang, says that AI will be better than people at building businesses, and predicts that governments will redistribute the enormous wealth that AI creates.",
@@ -351,18 +363,6 @@
     "kind": null,
     "sponsored": false,
     "key": "https://tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-30",
-    "section": "Quick Links",
-    "title": "Agent-Aware Scheduling in vLLM-Router",
-    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling?utm_source=tldrai",
-    "summary": "vLLM-Router, the routing layer for vLLM inference clusters, can now schedule a coding agent's whole multi-turn session as one program.",
-    "read_minutes": 30,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
    },
    {
     "newsletter": "ai",
