@@ -42,18 +42,6 @@
     "newsletter": "tech",
     "date": "2026-12-30",
     "section": "Science & Futuristic Technology",
-    "title": "SpaceX Asks to Launch Satellite Network for Moon Communications",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNzczOSwiZXhwIjoxNzk5MjEyNTM5LCJhcnRpY2xlSWQiOiJUUVRERFdLSVVQUzUwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.Z0zZ2wj_n2Yg_l3Y9uDEJ1SmlblcZ_H9Sk93PQLyBr4&utm_source=tldrnewsletter",
-    "summary": "SpaceX has filed an application for a license with the US FCC to request permission to launch a new satellite network around the Moon. The company plans to launch up to 288 satellites into the Moon's orbit to provide communication services for operations on and near the lunar surface. It also plans to launch 317 satellites into cislunar space to provide communications for crews traveling from the Earth to the Moon. The 605-spacecraft satellite network will allow the US to accelerate space exploration.",
-    "read_minutes": 2,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-30",
-    "section": "Science & Futuristic Technology",
     "title": "What AI Needs Next",
     "url": "https://www.mixtureofexperts.co/p/what-ai-needs-next?utm_source=tldrnewsletter",
     "summary": "Models are currently ahead of everything around them. The slower-moving parts are where the companies of the next few years will get built. These fields include checking models' work, reorganizing companies for the AI era, deploying AI in the physical world, building power, and patching new security threats. The companies that fill these needs will shape the future.",
@@ -61,6 +49,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://mixtureofexperts.co/p/what-ai-needs-next"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-30",
+    "section": "Science & Futuristic Technology",
+    "title": "SpaceX Asks to Launch Satellite Network for Moon Communications",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwNzczOSwiZXhwIjoxNzk5MjEyNTM5LCJhcnRpY2xlSWQiOiJUUVRERFdLSVVQUzUwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.Z0zZ2wj_n2Yg_l3Y9uDEJ1SmlblcZ_H9Sk93PQLyBr4&utm_source=tldrnewsletter",
+    "summary": "SpaceX has filed an application for a license with the US FCC to request permission to launch a new satellite network around the Moon. The company plans to launch up to 288 satellites into the Moon's orbit to provide communication services for operations on and near the lunar surface. It also plans to launch 317 satellites into cislunar space to provide communications for crews traveling from the Earth to the Moon. The 605-spacecraft satellite network will allow the US to accelerate space exploration.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications"
    },
    {
     "newsletter": "tech",
