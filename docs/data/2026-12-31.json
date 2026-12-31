@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-31",
+ "issues": {
+  "tech": [
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "",
+    "title": "Reach 7 million tech professionals reading TLDR",
+    "url": "https://advertise.tldr.tech/?utm_source=tldr&utm_medium=newsletter&utm_campaign=primary12312026&sp=UkJCkxywwEr4D1l19DU94VBy",
+    "summary": "Ads get ignored on social media but not in TLDR! Reach developers, PMs, marketers, founders and other tech leaders where they actually pay attention. Learn more about sponsorship opportunities .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://advertise.tldr.tech/"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Big Tech & Startups",
+    "title": "OpenAI's chip guru considers going ‘full vertical'",
+    "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical?utm_source=tldrnewsletter",
+    "summary": "OpenAI's Jalapeño chips represent a crucial step for the company. The in-house chip allows OpenAI to bring down the cost of inference and increase its margins. However, the chips are useless unless they can be powered and efficiently networked together. Faster and more energy-efficient optical connections are gaining traction in OpenAI's new data center builds. Its chips are also increasingly being designed around high-bandwidth memory.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Big Tech & Startups",
+    "title": "Musk Says SpaceX's Anthropic Access Restored After Dispute",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODY5NjA1MywiZXhwIjoxNzk5MzAwODUzLCJhcnRpY2xlSWQiOiJUUVY3QzNLSkg2VjQwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.fH6tfbPMb1ZgA4rIv13lINM6hkI7bqrVQ5br3GytqFE&utm_source=tldrnewsletter",
+    "summary": "SpaceX and Anthropic have resolved their differences over access to Anthropic's AI models. SpaceX had earlier shut off its employees' access to Anthropic's models after Anthropic complained that SpaceX's engineers were covertly using the technology to develop their own competing products. A report recently revealed that Grok engineers used Anthropic to improve their own models for more than a year. Elon Musk said that the number of Anthropic's coding examples Grok used for training was 'microscopic' and 'irrelevant'.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Science & Futuristic Technology",
+    "title": "Do we still need preprints?",
+    "url": "https://moritz.so/thoughts/future-information-exchange/?utm_source=tldrnewsletter",
+    "summary": "Most fields could be formalized by 2030. At this point, it may no longer make sense to publish a preprint for formalized fields. The sheer volume of breakthroughs will mean that fewer and fewer people will have the time and mental capacity to read and understand the full text. The people who would read the preprint could just have an agent tailor an explanation to their preferences based on the formal source.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://moritz.so/thoughts/future-information-exchange"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Science & Futuristic Technology",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/?utm_source=tldrnewsletter",
+    "summary": "Mathematical discoveries made by AI labs have put some widely used encryption algorithms at risk. The named algorithms are DSA, deprecated Diffie-Hellman groups, Elliptic Curve Pairing-based cryptography, and cryptography based on Prime Field Elliptic Curves other than P-384 and P-521. DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography have been described as the most vulnerable and should be mitigated immediately. There is no information about the weaknesses, how practical an attack would be, or any reported exploitation.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Programming, Design & Data Science",
+    "title": "TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)",
+    "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrnewsletter",
+    "summary": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions .",
+    "read_minutes": null,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://danni763618.typeform.com/to/oJ5zfSvi"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Programming, Design & Data Science",
+    "title": "Break or die",
+    "url": "https://fzakaria.com/2026/12/30/break-or-die?utm_source=tldrnewsletter",
+    "summary": "Language ecosystems are usually built by an incredibly small group of dedicated contributors. AI has made it easier for people to contribute, so projects must be willing to break and evolve continuously to adapt. Languages have become a commodity. Users will be expected to adapt continuously and leverage AI and automation to keep up with the rapid pace of change.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://fzakaria.com/2026/12/30/break-or-die"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Programming, Design & Data Science",
+    "title": "The Faster I can Build, the Slower I need to Write",
+    "url": "https://olshansky.info/tix/2026-12-23-we-are-entering-the-software-singularity?utm_source=tldrnewsletter",
+    "summary": "In a world where everything can be done quickly, there's value in slowing down. Sometimes it's better to write and take notes by hand, and get away from screens. Writing can force you to slow down, reflect on what you've read, and clarify your thinking. Rebuilding existing products or compounding is easy, but creating something new, with all that ambiguity, is still difficult.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://olshansky.info/tix/2026-12-23-we-are-entering-the-software-singularity"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Miscellaneous",
+    "title": "Nobody asked for this AI future",
+    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future?utm_source=tldrnewsletter",
+    "summary": "Alexandr Wang, the chief AI officer at Meta, recently made controversial remarks about humanity's inevitable disempowerment. These views are widespread in Silicon Valley - Wang only admitted to a politically inconvenient truth. The overwhelming majority of people don't want the world the frontier labs claim to be bringing in, even with the supposed upsides. This is a real political problem, not just a PR issue.",
+    "read_minutes": 15,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://natesilver.net/p/nobody-asked-for-this-ai-future"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Miscellaneous",
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html?utm_source=tldrnewsletter",
+    "summary": "It is trivial to write a program that generates RSS. Hosting doesn't require a sizable piece of server software. Notifications are specifically opt-in, and there's no way for people to ping you. Replying to a post involves writing a considered response on your own blog.",
+    "read_minutes": 6,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Quick Links",
+    "title": "tgk: Terminal Graphics Kit",
+    "url": "https://github.com/terminal-graphics/tgk?utm_source=tldrnewsletter",
+    "summary": "tgk brings real, interactive, animated graphics, with extremely high performance, into the terminal.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/terminal-graphics/tgk"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Quick Links",
+    "title": "AI is taking away my vacation",
+    "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation?utm_source=tldrnewsletter",
+    "summary": "Taking a break means risking being left behind.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Quick Links",
+    "title": "Wet Pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels?utm_source=tldrnewsletter",
+    "summary": "The Wet Pixels AI skill enables agents to make any kind of pixel-art game in Godot or any other engine.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/DeadInternetStudios/wet-pixels"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Quick Links",
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/?utm_source=tldrnewsletter",
+    "summary": "The native Windows build of Ladybird, which uses the same engine as on macOS and Linux, integrates with various Windows services like spell checking and media controls.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ladybird.org/posts/windows-alpha"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Quick Links",
+    "title": "Michael's Python and Tech Predictions for 2027",
+    "url": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/?utm_source=tldrnewsletter",
+    "summary": "Python will increase in popularity, more developers will choose to use AI coding agents, CVEs and other critical bugs will diminish, free-threaded Python will barely have gained adoption, the AI bubble won't pop, and hyperscale clouds will host relatively fewer web apps.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Quick Links",
+    "title": "Mozilla says Europe's DMA helped Firefox gain 8 million users",
+    "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/?utm_source=tldrnewsletter",
+    "summary": "Firefox holds a 5% share of the browser market in Europe, where it is required to display a browser choice screen, and a 3% share in the US.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users"
+   }
+  ]
+ }
+}

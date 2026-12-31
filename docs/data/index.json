@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T22:45:04+00:00",
- "fingerprint": "edd893f2537272f2",
+ "updated": "2026-12-31T12:11:00+00:00",
+ "fingerprint": "6eac0f8eb8c9bd7c",
  "newsletters": {
   "tech": "TLDR",
   "ai": "TLDR AI",
@@ -18,6 +18,7 @@
   "hardware": "TLDR Hardware"
  },
  "days": [
+  "2026-12-31",
   "2026-12-30",
   "2026-12-29",
   "2026-12-28",
