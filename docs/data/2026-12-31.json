@@ -174,18 +174,6 @@
     "newsletter": "tech",
     "date": "2026-12-31",
     "section": "Quick Links",
-    "title": "Michael's Python and Tech Predictions for 2027",
-    "url": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/?utm_source=tldrnewsletter",
-    "summary": "Python will increase in popularity, more developers will choose to use AI coding agents, CVEs and other critical bugs will diminish, free-threaded Python will barely have gained adoption, the AI bubble won't pop, and hyperscale clouds will host relatively fewer web apps.",
-    "read_minutes": 9,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2026-12-31",
-    "section": "Quick Links",
     "title": "Mozilla says Europe's DMA helped Firefox gain 8 million users",
     "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/?utm_source=tldrnewsletter",
     "summary": "Firefox holds a 5% share of the browser market in Europe, where it is required to display a browser choice screen, and a 3% share in the US.",
@@ -193,6 +181,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2026-12-31",
+    "section": "Quick Links",
+    "title": "Michael's Python and Tech Predictions for 2027",
+    "url": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/?utm_source=tldrnewsletter",
+    "summary": "Python will increase in popularity, more developers will choose to use AI coding agents, CVEs and other critical bugs will diminish, free-threaded Python will barely have gained adoption, the AI bubble won't pop, and hyperscale clouds will host relatively fewer web apps.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027"
    }
   ]
  }
