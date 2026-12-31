@@ -344,18 +344,6 @@
     "newsletter": "ai",
     "date": "2026-12-31",
     "section": "Quick Links",
-    "title": "Almost every model on the Intelligence vs Time per Task frontier was released in the last month",
-    "url": "https://threadreaderapp.com/thread/2138440325429616781.html?utm_source=tldrai",
-    "summary": "Anthropic, OpenAI, and Google are on the Pareto frontier, with GPT-6 Luna being the fastest.",
-    "read_minutes": 1,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://threadreaderapp.com/thread/2138440325429616781.html"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-31",
-    "section": "Quick Links",
     "title": "What is a pause for?",
     "url": "https://www.greaterwrong.com/posts/xk6mwCddkQbyGEpAM/what-is-a-pause-for?utm_source=tldrai",
     "summary": "A pause should give alignment research and policy time to catch up.",
@@ -387,6 +375,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://flaviocopes.com/research-visuals"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-31",
+    "section": "Quick Links",
+    "title": "Almost every model on the Intelligence vs Time per Task frontier was released in the last month",
+    "url": "https://threadreaderapp.com/thread/2138440325429616781.html?utm_source=tldrai",
+    "summary": "Anthropic, OpenAI, and Google are on the Pareto frontier, with GPT-6 Luna being the fastest.",
+    "read_minutes": 1,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2138440325429616781.html"
    }
   ]
  }
