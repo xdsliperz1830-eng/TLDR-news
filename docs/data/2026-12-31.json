@@ -284,18 +284,6 @@
     "newsletter": "ai",
     "date": "2026-12-31",
     "section": "Engineering & Research",
-    "title": "Qwen-Audio-4-Live Listens While It Speaks",
-    "url": "https://www.qwencloud.com/models/qwen-audio-4-live?utm_source=tldrai",
-    "summary": "Alibaba's new voice model lets users interrupt a reply to change a request or add instructions. It uses pauses, intonation, and conversational context to distinguish an interruption from a hesitation or a quick acknowledgment.",
-    "read_minutes": 3,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://qwencloud.com/models/qwen-audio-4-live"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2026-12-31",
-    "section": "Engineering & Research",
     "title": "Ant's LLaDA Drafts Tokens in Parallel",
     "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview?utm_source=tldrai",
     "summary": "LLaDA3.0-Air-Preview drafts several tokens at once and checks them in a single pass without a separate draft model. Ant Group reports that the open vision-language model ran 3.27 times as fast on general tasks as it did generating one token at a time.",
@@ -307,14 +295,14 @@
    {
     "newsletter": "ai",
     "date": "2026-12-31",
-    "section": "Miscellaneous",
-    "title": "2027 AI predictions",
-    "url": "https://cocohearts.substack.com/p/2027-ai-predictions?utm_source=tldrai",
-    "summary": "2027 is when the compute buildout, RSI, and government intervention will all collide. The top five frontier labs will each reach 10 gigawatts of Blackwell-equivalent compute built or operated by the end of 2027. Full virtual coworkers will arrive in mid-2027, and the junior hiring freeze will spread past tech. There will likely be one major cybersecurity attack in 2027, but defense will hold overall thanks to proactive redteaming, a relatively small critical software surface, and increasingly widespread formal verification.",
-    "read_minutes": 7,
+    "section": "Engineering & Research",
+    "title": "Qwen-Audio-4-Live Listens While It Speaks",
+    "url": "https://www.qwencloud.com/models/qwen-audio-4-live?utm_source=tldrai",
+    "summary": "Alibaba's new voice model lets users interrupt a reply to change a request or add instructions. It uses pauses, intonation, and conversational context to distinguish an interruption from a hesitation or a quick acknowledgment.",
+    "read_minutes": 3,
     "kind": null,
     "sponsored": false,
-    "key": "https://cocohearts.substack.com/p/2027-ai-predictions"
+    "key": "https://qwencloud.com/models/qwen-audio-4-live"
    },
    {
     "newsletter": "ai",
@@ -327,6 +315,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://aspiringforintelligence.substack.com/p/predictions-for-2027"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2026-12-31",
+    "section": "Miscellaneous",
+    "title": "2027 AI predictions",
+    "url": "https://cocohearts.substack.com/p/2027-ai-predictions?utm_source=tldrai",
+    "summary": "2027 is when the compute buildout, RSI, and government intervention will all collide. The top five frontier labs will each reach 10 gigawatts of Blackwell-equivalent compute built or operated by the end of 2027. Full virtual coworkers will arrive in mid-2027, and the junior hiring freeze will spread past tech. There will likely be one major cybersecurity attack in 2027, but defense will hold overall thanks to proactive redteaming, a relatively small critical software surface, and increasingly widespread formal verification.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://cocohearts.substack.com/p/2027-ai-predictions"
    },
    {
     "newsletter": "ai",
