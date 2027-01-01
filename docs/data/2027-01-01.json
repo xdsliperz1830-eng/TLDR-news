@@ -1,0 +1,199 @@
+{
+ "date": "2027-01-01",
+ "issues": {
+  "tech": [
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "",
+    "title": "Reach 7 million tech professionals reading TLDR",
+    "url": "https://advertise.tldr.tech/?utm_source=tldr&utm_medium=newsletter&utm_campaign=primary01012027&sp=e9u_mZv0VFzfADIZjo4Gm-Fn",
+    "summary": "Ads get ignored on social media but not in TLDR! Every weekday, developers, PMs, marketers, founders and other tech leaders open TLDR to catch up on what matters in tech. Across 14 newsletters , from AI, security and crypto to marketing, design and product, you can reach the exact audience you want to sell to. Reach them where they actually pay attention. Whether you want pipeline, leads, event sign-ups or awareness, our team will help you pick the newsletters and placements that fit. Learn more about sponsorship opportunities .",
+    "read_minutes": null,
+    "kind": "sponsor",
+    "sponsored": true,
+    "key": "https://advertise.tldr.tech/"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Big Tech & Startups",
+    "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+    "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/?utm_source=tldrnewsletter",
+    "summary": "Tesla has released a 159-second video showing the Optimus Gen 3 handling autonomous tasks, such as playing soccer, navigating outdoor environments, and moving furniture, without teleoperation. The demonstration shows the robot completing tasks with purely onboard cameras and AI compute. The team is currently recruiting engineers. The video is available in the article.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://teslarati.com/tesla-optimus-gen-3-autonomous"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Big Tech & Startups",
+    "title": "SpaceXSI launches Grok 5 in closed beta and Ultra users",
+    "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/?utm_source=tldrnewsletter",
+    "summary": "Grok 5 is designed for coding, engineering, and knowledge work. API access, discounted during the beta, is limited to select enterprise teams. The 1.8-trillion-parameter model was trained in 11 days on 220,000 Nvidia GPUs using SpaceXSI's new C++ training system. SpaceXSI says the model can assist with legitimate cybersecurity, machine learning, and game development work while blocking requests that could cause serious harm.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Science & Futuristic Technology",
+    "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODc3OTA1NSwiZXhwIjoxNzk5MzgzODU1LCJhcnRpY2xlSWQiOiJUUVg0T0JLSkg2VjcwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.qbNEvsEc188w1lX5Zdeq7XBpiMmSNpdcBYUZmQ4CHXE&utm_source=tldrnewsletter",
+    "summary": "The US FCC has issued an approval for Starcloud to operate as many as 88,000 data center satellites. Starcloud, based in Redmond, Washington, raised $250 million from investors, including Nvidia, in August. The startup was the first to use an Nvidia H100 chip in space. It has booked launches with Rocket Lab and Firefly Aerospace.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Science & Futuristic Technology",
+    "title": "Notes on Industrial Robotics in 2027",
+    "url": "https://urlahmed.com/2026/12/31/notes-on-industrial-robotics-in-2027/?utm_source=tldrnewsletter",
+    "summary": "2027 is going to be the year of robotics. Industrial throughput is becoming the main bottleneck in robotics. China will close the gap in software by the end of the year, well before companies in the US can create a supply chain like the one that exists in China. US developers using Chinese manufacturing are providing Chinese manufacturers and their suppliers the experience of making robotic components on a scale that will be difficult for anyone else to match. It will be much easier for China to develop robot armies working in parallel, which will drive down robotic labor prices further.",
+    "read_minutes": 12,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://urlahmed.com/2026/12/31/notes-on-industrial-robotics-in-2027"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Programming, Design & Data Science",
+    "title": "TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)",
+    "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrnewsletter",
+    "summary": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions .",
+    "read_minutes": null,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://danni763618.typeform.com/to/oJ5zfSvi"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Programming, Design & Data Science",
+    "title": "2027 Software Availability Predictions",
+    "url": "https://surfingcomplexity.blog/2026/12/31/2027-software-availability-predictions/?utm_source=tldrnewsletter",
+    "summary": "2027 will see an increase in software outages driven by security issues. Formal verification won't make a dent in availability, and AI-generated code won't move availability in either direction. There will be more internal dev infra incidents due to increased velocity. Non-code-gen AI use cases will drive novel incidents.",
+    "read_minutes": 3,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://surfingcomplexity.blog/2026/12/31/2027-software-availability-predictions"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Programming, Design & Data Science",
+    "title": "My Predictions for 2027",
+    "url": "https://danielmiessler.com/blog/predictions-2027?utm_source=tldrnewsletter",
+    "summary": "This year will be the year where AI shakes up everything, from software to cybersecurity, to the wider economy and more. Companies need to prepare for AI attacks and get really good at end-to-end problem solving. A lot of people want to make things, but they should focus on problems as much as solutions. Start thinking about what problems your skills and abilities make you capable of solving.",
+    "read_minutes": 31,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://danielmiessler.com/blog/predictions-2027"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Miscellaneous",
+    "title": "On the twilight of the last normal year",
+    "url": "https://steveklabnik.com/writing/on-the-twilight-of-the-last-normal-year/?utm_source=tldrnewsletter",
+    "summary": "2026 was a year where everything needed to be re-evaluated. Some of the old ways of doing things no longer make sense. Figuring out what needs to change or stay the same is still something businesses are working on. 2026 was pretty unusual, but next year will feel like 10 times this year, especially due to recursive self-improvement.",
+    "read_minutes": 16,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://steveklabnik.com/writing/on-the-twilight-of-the-last-normal-year"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Miscellaneous",
+    "title": "The Biggest US Public Companies Have Become Job Destroyers",
+    "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?st=xHM4Un&reflink=desktopwebshare_permalink&utm_source=tldrnewsletter",
+    "summary": "S&P 500 companies collectively employed over 5% fewer people at the end of November than at the start of the year. Many of these companies are not replacing people when they leave and are only hiring when necessary. The steepest job losses were at the largest publicly traded companies. Office jobs have become scarcer, with middle managers the prime targets for layoffs. Non-white-collar hiring has dropped, and entry-level jobs have dried up by the millions. Employers will have had years of experience with AI replacing workers by the next recession, so many jobs are expected to not return.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?st=xHM4Un&reflink=desktopwebshare_permalink"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/?utm_source=tldrnewsletter",
+    "summary": "Technology changes the way people work, and some jobs do disappear, but new ones are created too.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "A few predictions for 2027",
+    "url": "https://ex.rs/a-few-predictions-for-2027/?utm_source=tldrnewsletter",
+    "summary": "A list of more controversial and risky calls that depart from the consensus.",
+    "read_minutes": 8,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://ex.rs/a-few-predictions-for-2027"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "Five AI Questions for the Eve of 2027",
+    "url": "https://www.writingruxandrabio.com/p/five-ai-questions-for-the-eve-of?utm_source=tldrnewsletter",
+    "summary": "The AI positive visions of the AI revolution conspicuously lack concern for the elevation of human beings.",
+    "read_minutes": 28,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://writingruxandrabio.com/p/five-ai-questions-for-the-eve-of"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "What I learnt from a year of building apps: I don't want to build apps",
+    "url": "https://edconway.substack.com/p/what-i-learnt-from-a-year-of-building?utm_source=tldrnewsletter",
+    "summary": "Not everyone wants to wrestle with UX, backend, and syncing issues.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://edconway.substack.com/p/what-i-learnt-from-a-year-of-building"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "China Set to Start With Measured Retaliation to US Chip Move",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODc3OTA0OSwiZXhwIjoxNzk5MzgzODQ5LCJhcnRpY2xlSWQiOiJUUVNHWDNLSzNOWTgwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.vudA0gfBaNBN7FHV9cFS5kXsigMt8VKJcSJd85AHM-s&utm_source=tldrnewsletter",
+    "summary": "The phased rollout of US chip restrictions gives Chinese officials room to calibrate their response.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "My 2027 Bingo Card",
+    "url": "https://willmacaskill.substack.com/p/my-2027-bingo-card?utm_source=tldrnewsletter",
+    "summary": "AI capabilities will improve much faster than in recent years, the US government will get heavily involved in frontier AI development, and there will still be limited impact on the overall economy and a substantial chance of 'AI bearish' outcomes.",
+    "read_minutes": 13,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://willmacaskill.substack.com/p/my-2027-bingo-card"
+   }
+  ]
+ }
+}
