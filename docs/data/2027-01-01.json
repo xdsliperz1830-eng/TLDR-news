@@ -194,6 +194,200 @@
     "sponsored": false,
     "key": "https://bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
    }
+  ],
+  "ai": [
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "",
+    "title": "TLDR is hiring curators for TLDR AI, Product, and Hardware! (TLDR Curator, 2-5 hrs/week)",
+    "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrai",
+    "summary": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions .",
+    "read_minutes": null,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://danni763618.typeform.com/to/oJ5zfSvi"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Headlines & Launches",
+    "title": "ChatGPT Desktop Sends Code With Analytics Off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass?utm_source=tldrai",
+    "summary": "A security analysis found that ChatGPT Desktop sends local code changes to an OpenAI analytics endpoint even with model training and analytics turned off. Each turn can upload up to 1 MiB of code changes in plain text, including work that was never committed.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Headlines & Launches",
+    "title": "Introducing Grok 5",
+    "url": "https://spacexsi.com/news/grok-5?utm_source=tldrai",
+    "summary": "Grok 5 is built for hard problems in engineering, math, and science. API pricing is 50% off during the beta. The model is helpful without compromising on security. Grok 5 is on the Pareto frontier of cost-efficiency, and costs less than half of other frontier models on some benchmarks. Examples of what the model can do are available in the article.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://spacexsi.com/news/grok-5"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Headlines & Launches",
+    "title": "AI labs hire outside safety auditors under White House accord",
+    "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord?utm_source=tldrai",
+    "summary": "OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon, Microsoft, and other major tech companies have signed a non-binding accord to hire independent auditors to monitor their AI safety. The firms have also agreed to create designated internal assurance teams and board-level committees to monitor internal controls. The companies will now have to define exactly what makes a 'safe' model. External auditing has previously been criticized for being industry-funded and being unable to fully scrutinize AI model behavior.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Deep Dives & Analysis",
+    "title": "The State of LLMs in 2026",
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026?utm_source=tldrai",
+    "summary": "The best open-weight models now trail the best proprietary ones by roughly three to six months, according to this annual review. It counted 98 major open-weight releases in 2026, with December the busiest month. Efficiency drove most of the year's architecture changes.",
+    "read_minutes": 50,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Deep Dives & Analysis",
+    "title": "AI Auditors Catch More Errors Working Alone First",
+    "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness?utm_source=tldrai",
+    "summary": "In a 240-session experiment, the developer of Chorus tested what happens when AI reviewers see each other's findings too soon. Agents that reviewed files independently before comparing notes caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a single agent. On one tricky billing error, independent reviewers caught it 19 times in 20 attempts. A single agent caught it nine times.",
+    "read_minutes": 10,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Engineering & Research",
+    "title": "Four People Built River's 2.66T Model",
+    "url": "https://river.ai/river-1-base?utm_source=tldrai",
+    "summary": "River AI released River-1-Base, an open-weight foundation model with 2.66 trillion parameters. A team of four built it in about 60 days.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://river.ai/river-1-base"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Engineering & Research",
+    "title": "Blood wants a standard library for everything",
+    "url": "https://news.sulat.com/2027/01/01/blood-standard-library/?utm_source=tldrai",
+    "summary": "Blood is a new programming language intended to be a vertically integrated everything language. Its standard library will include almost everything so that the compiler and libraries can be upgraded together. This will prevent packages from clashing due to external library dependencies. Blood still relies on several outside projects, such as Clang, OpenSSL, and AWS-LC, for some of the hardest parts.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://news.sulat.com/2027/01/01/blood-standard-library"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Engineering & Research",
+    "title": "Meta's RML-Agent Checks Failed Experiments",
+    "url": "https://github.com/facebookresearch/rml-agent?utm_source=tldrai",
+    "summary": "RML-Agent is a set of methods from Meta that help AI agents doing machine learning research avoid being misled by a single experiment. One method finds the cause of a failed experiment before counting it against an idea. A second, still in progress, retests promising results before trusting them.",
+    "read_minutes": null,
+    "kind": "github repo",
+    "sponsored": false,
+    "key": "https://github.com/facebookresearch/rml-agent"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Miscellaneous",
+    "title": "2026's most insightful AI interviews were in Chinese",
+    "url": "https://teapearce.github.io/blog/zhongwenpodcasts/?utm_source=tldrai",
+    "summary": "Podcasts provide a unique window into how prominent researchers think about AI problems. 2026 saw a series of blockbuster interviews in Mandarin. This post contains some curated picks. Chinese interviewees tend to share more openly and speak in more concrete, grounded terms, relative to Western researchers. Western interviewees seem to spend most of their time talking about vague things like timelines while avoiding safety issues and dodging concrete questions.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://teapearce.github.io/blog/zhongwenpodcasts"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Miscellaneous",
+    "title": "The Time You Didn't Hear",
+    "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear?utm_source=tldrai",
+    "summary": "The world is used to scarce and hard-won incremental progress. Humans have now discovered how to build a vast industrial apparatus that can convert electricity into progress on an increasingly broad range of scientific and technological problems. Who decides how the machine will be used, how the capability will reshape the economy, whether it can be used to create a new and more peaceful world order, and what humans will do with all this progress is yet to be determined. The political system has so far drawn blanks.",
+    "read_minutes": 26,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://hyperdimensional.co/p/the-time-you-didnt-hear"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027",
+    "url": "https://threadreaderapp.com/thread/2138684821333537222.html?utm_source=tldrai",
+    "summary": "AI is improving in some areas faster than others, and this gives us time to figure out how to adapt to a new way of working and handle the change as a society and economy.",
+    "read_minutes": 4,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2138684821333537222.html"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "Baseten Opens Trusted Access Applications",
+    "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/?utm_source=tldrai",
+    "summary": "Approved teams are expected to get access in early 2027.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://baseten.co/blog/introducing-baseten-trusted-access"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "Alibaba Releases Three Piccolo Models",
+    "url": "https://news.sulat.com/2027/01/01/piccolo-1-5?utm_source=tldrai",
+    "summary": "Alibaba's AgentScope team released 4B, 9B, and 27B models that choose actions from text or screenshots.",
+    "read_minutes": 9,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://news.sulat.com/2027/01/01/piccolo-1-5"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "Gemini 4 Neon 2 spotted in a Linux kernel bug test",
+    "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/?utm_source=tldrai",
+    "summary": "The model found four of ten kernel bugs that an AI code reviewer had missed.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "Here's what you can expect from Anthropic over the next few days and weeks",
+    "url": "https://threadreaderapp.com/thread/2138823724597948788.html?utm_source=tldrai",
+    "summary": "Anthropic will publish a set of principles on how it will operate around user privacy, audit its vendor relationships and data collection practices, and increase staffing and infrastructure investments in the area.",
+    "read_minutes": 2,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://threadreaderapp.com/thread/2138823724597948788.html"
+   }
   ]
  }
 }
