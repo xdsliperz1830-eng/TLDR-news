@@ -284,18 +284,6 @@
     "newsletter": "ai",
     "date": "2027-01-01",
     "section": "Engineering & Research",
-    "title": "Blood wants a standard library for everything",
-    "url": "https://news.sulat.com/2027/01/01/blood-standard-library/?utm_source=tldrai",
-    "summary": "Blood is a new programming language intended to be a vertically integrated everything language. Its standard library will include almost everything so that the compiler and libraries can be upgraded together. This will prevent packages from clashing due to external library dependencies. Blood still relies on several outside projects, such as Clang, OpenSSL, and AWS-LC, for some of the hardest parts.",
-    "read_minutes": 11,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://news.sulat.com/2027/01/01/blood-standard-library"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2027-01-01",
-    "section": "Engineering & Research",
     "title": "Meta's RML-Agent Checks Failed Experiments",
     "url": "https://github.com/facebookresearch/rml-agent?utm_source=tldrai",
     "summary": "RML-Agent is a set of methods from Meta that help AI agents doing machine learning research avoid being misled by a single experiment. One method finds the cause of a failed experiment before counting it against an idea. A second, still in progress, retests promising results before trusting them.",
@@ -303,6 +291,18 @@
     "kind": "github repo",
     "sponsored": false,
     "key": "https://github.com/facebookresearch/rml-agent"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Engineering & Research",
+    "title": "Blood wants a standard library for everything",
+    "url": "https://news.sulat.com/2027/01/01/blood-standard-library/?utm_source=tldrai",
+    "summary": "Blood is a new programming language intended to be a vertically integrated everything language. Its standard library will include almost everything so that the compiler and libraries can be upgraded together. This will prevent packages from clashing due to external library dependencies. Blood still relies on several outside projects, such as Clang, OpenSSL, and AWS-LC, for some of the hardest parts.",
+    "read_minutes": 11,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://news.sulat.com/2027/01/01/blood-standard-library"
    },
    {
     "newsletter": "ai",
