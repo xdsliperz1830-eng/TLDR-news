@@ -174,18 +174,6 @@
     "newsletter": "tech",
     "date": "2027-01-01",
     "section": "Quick Links",
-    "title": "China Set to Start With Measured Retaliation to US Chip Move",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODc3OTA0OSwiZXhwIjoxNzk5MzgzODQ5LCJhcnRpY2xlSWQiOiJUUVNHWDNLSzNOWTgwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.vudA0gfBaNBN7FHV9cFS5kXsigMt8VKJcSJd85AHM-s&utm_source=tldrnewsletter",
-    "summary": "The phased rollout of US chip restrictions gives Chinese officials room to calibrate their response.",
-    "read_minutes": 7,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
-   },
-   {
-    "newsletter": "tech",
-    "date": "2027-01-01",
-    "section": "Quick Links",
     "title": "My 2027 Bingo Card",
     "url": "https://willmacaskill.substack.com/p/my-2027-bingo-card?utm_source=tldrnewsletter",
     "summary": "AI capabilities will improve much faster than in recent years, the US government will get heavily involved in frontier AI development, and there will still be limited impact on the overall economy and a substantial chance of 'AI bearish' outcomes.",
@@ -193,6 +181,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://willmacaskill.substack.com/p/my-2027-bingo-card"
+   },
+   {
+    "newsletter": "tech",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "China Set to Start With Measured Retaliation to US Chip Move",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODc3OTA0OSwiZXhwIjoxNzk5MzgzODQ5LCJhcnRpY2xlSWQiOiJUUVNHWDNLSzNOWTgwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.vudA0gfBaNBN7FHV9cFS5kXsigMt8VKJcSJd85AHM-s&utm_source=tldrnewsletter",
+    "summary": "The phased rollout of US chip restrictions gives Chinese officials room to calibrate their response.",
+    "read_minutes": 7,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
    }
   ]
  }
