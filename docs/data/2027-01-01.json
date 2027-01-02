@@ -344,18 +344,6 @@
     "newsletter": "ai",
     "date": "2027-01-01",
     "section": "Quick Links",
-    "title": "Baseten Opens Trusted Access Applications",
-    "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/?utm_source=tldrai",
-    "summary": "Approved teams are expected to get access in early 2027.",
-    "read_minutes": 5,
-    "kind": null,
-    "sponsored": false,
-    "key": "https://baseten.co/blog/introducing-baseten-trusted-access"
-   },
-   {
-    "newsletter": "ai",
-    "date": "2027-01-01",
-    "section": "Quick Links",
     "title": "Alibaba Releases Three Piccolo Models",
     "url": "https://news.sulat.com/2027/01/01/piccolo-1-5?utm_source=tldrai",
     "summary": "Alibaba's AgentScope team released 4B, 9B, and 27B models that choose actions from text or screenshots.",
@@ -387,6 +375,18 @@
     "kind": null,
     "sponsored": false,
     "key": "https://threadreaderapp.com/thread/2138823724597948788.html"
+   },
+   {
+    "newsletter": "ai",
+    "date": "2027-01-01",
+    "section": "Quick Links",
+    "title": "Baseten Opens Trusted Access Applications",
+    "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/?utm_source=tldrai",
+    "summary": "Approved teams are expected to get access in early 2027.",
+    "read_minutes": 5,
+    "kind": null,
+    "sponsored": false,
+    "key": "https://baseten.co/blog/introducing-baseten-trusted-access"
    }
   ]
  }
